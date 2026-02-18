@@ -1,0 +1,739 @@
+[inst #1] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #2] nop 
+[inst #3] nop 
+[inst #4] ori $8,$1,0
+Register Write to Reg: 0x08 Val: 0x10010000
+[inst #5] nop 
+[inst #6] nop 
+[inst #7] lw $9,0($8)
+Register Write to Reg: 0x09 Val: 0x0000000C
+[inst #8] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #9] nop 
+[inst #10] nop 
+[inst #11] ori $10,$1,0
+Register Write to Reg: 0x0A Val: 0x10010000
+[inst #12] nop 
+[inst #13] nop 
+[inst #14] addi $11,$0,1
+Register Write to Reg: 0x0B Val: 0x00000001
+[inst #15] beq $9,$0,15
+[inst #16] nop 
+[inst #17] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #18] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x0000000C
+[inst #19] nop 
+[inst #20] nop 
+[inst #21] beq $13,$0,5
+[inst #22] nop 
+[inst #23] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000001
+[inst #24] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x0000000B
+[inst #25] j 4194384
+[inst #26] beq $13,$0,5
+[inst #27] nop 
+[inst #28] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #29] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x0000000A
+[inst #30] j 4194384
+[inst #31] beq $13,$0,5
+[inst #32] nop 
+[inst #33] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000003
+[inst #34] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000009
+[inst #35] j 4194384
+[inst #36] beq $13,$0,5
+[inst #37] nop 
+[inst #38] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000004
+[inst #39] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #40] j 4194384
+[inst #41] beq $13,$0,5
+[inst #42] nop 
+[inst #43] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #44] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000007
+[inst #45] j 4194384
+[inst #46] beq $13,$0,5
+[inst #47] nop 
+[inst #48] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000006
+[inst #49] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000006
+[inst #50] j 4194384
+[inst #51] beq $13,$0,5
+[inst #52] nop 
+[inst #53] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000007
+[inst #54] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #55] j 4194384
+[inst #56] beq $13,$0,5
+[inst #57] nop 
+[inst #58] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #59] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #60] j 4194384
+[inst #61] beq $13,$0,5
+[inst #62] nop 
+[inst #63] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000009
+[inst #64] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #65] j 4194384
+[inst #66] beq $13,$0,5
+[inst #67] nop 
+[inst #68] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000000A
+[inst #69] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #70] j 4194384
+[inst #71] beq $13,$0,5
+[inst #72] nop 
+[inst #73] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000000B
+[inst #74] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #75] j 4194384
+[inst #76] beq $13,$0,5
+[inst #77] nop 
+[inst #78] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000000C
+[inst #79] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #80] j 4194384
+[inst #81] beq $13,$0,5
+[inst #82] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x0000000C
+[inst #83] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x0000000B
+[inst #84] j 4194360
+[inst #85] beq $9,$0,15
+[inst #86] nop 
+[inst #87] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #88] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x0000000B
+[inst #89] nop 
+[inst #90] nop 
+[inst #91] beq $13,$0,5
+[inst #92] nop 
+[inst #93] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000000C
+[inst #94] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x0000000A
+[inst #95] j 4194384
+[inst #96] beq $13,$0,5
+[inst #97] nop 
+[inst #98] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000018
+[inst #99] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000009
+[inst #100] j 4194384
+[inst #101] beq $13,$0,5
+[inst #102] nop 
+[inst #103] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000024
+[inst #104] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #105] j 4194384
+[inst #106] beq $13,$0,5
+[inst #107] nop 
+[inst #108] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000030
+[inst #109] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000007
+[inst #110] j 4194384
+[inst #111] beq $13,$0,5
+[inst #112] nop 
+[inst #113] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000003C
+[inst #114] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000006
+[inst #115] j 4194384
+[inst #116] beq $13,$0,5
+[inst #117] nop 
+[inst #118] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000048
+[inst #119] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #120] j 4194384
+[inst #121] beq $13,$0,5
+[inst #122] nop 
+[inst #123] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000054
+[inst #124] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #125] j 4194384
+[inst #126] beq $13,$0,5
+[inst #127] nop 
+[inst #128] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000060
+[inst #129] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #130] j 4194384
+[inst #131] beq $13,$0,5
+[inst #132] nop 
+[inst #133] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000006C
+[inst #134] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #135] j 4194384
+[inst #136] beq $13,$0,5
+[inst #137] nop 
+[inst #138] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000078
+[inst #139] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #140] j 4194384
+[inst #141] beq $13,$0,5
+[inst #142] nop 
+[inst #143] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000084
+[inst #144] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #145] j 4194384
+[inst #146] beq $13,$0,5
+[inst #147] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x00000084
+[inst #148] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x0000000A
+[inst #149] j 4194360
+[inst #150] beq $9,$0,15
+[inst #151] nop 
+[inst #152] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #153] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x0000000A
+[inst #154] nop 
+[inst #155] nop 
+[inst #156] beq $13,$0,5
+[inst #157] nop 
+[inst #158] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000084
+[inst #159] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000009
+[inst #160] j 4194384
+[inst #161] beq $13,$0,5
+[inst #162] nop 
+[inst #163] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000108
+[inst #164] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #165] j 4194384
+[inst #166] beq $13,$0,5
+[inst #167] nop 
+[inst #168] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000018C
+[inst #169] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000007
+[inst #170] j 4194384
+[inst #171] beq $13,$0,5
+[inst #172] nop 
+[inst #173] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000210
+[inst #174] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000006
+[inst #175] j 4194384
+[inst #176] beq $13,$0,5
+[inst #177] nop 
+[inst #178] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000294
+[inst #179] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #180] j 4194384
+[inst #181] beq $13,$0,5
+[inst #182] nop 
+[inst #183] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000318
+[inst #184] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #185] j 4194384
+[inst #186] beq $13,$0,5
+[inst #187] nop 
+[inst #188] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000039C
+[inst #189] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #190] j 4194384
+[inst #191] beq $13,$0,5
+[inst #192] nop 
+[inst #193] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000420
+[inst #194] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #195] j 4194384
+[inst #196] beq $13,$0,5
+[inst #197] nop 
+[inst #198] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x000004A4
+[inst #199] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #200] j 4194384
+[inst #201] beq $13,$0,5
+[inst #202] nop 
+[inst #203] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000528
+[inst #204] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #205] j 4194384
+[inst #206] beq $13,$0,5
+[inst #207] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x00000528
+[inst #208] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000009
+[inst #209] j 4194360
+[inst #210] beq $9,$0,15
+[inst #211] nop 
+[inst #212] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #213] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000009
+[inst #214] nop 
+[inst #215] nop 
+[inst #216] beq $13,$0,5
+[inst #217] nop 
+[inst #218] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000528
+[inst #219] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #220] j 4194384
+[inst #221] beq $13,$0,5
+[inst #222] nop 
+[inst #223] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000A50
+[inst #224] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000007
+[inst #225] j 4194384
+[inst #226] beq $13,$0,5
+[inst #227] nop 
+[inst #228] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00000F78
+[inst #229] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000006
+[inst #230] j 4194384
+[inst #231] beq $13,$0,5
+[inst #232] nop 
+[inst #233] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x000014A0
+[inst #234] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #235] j 4194384
+[inst #236] beq $13,$0,5
+[inst #237] nop 
+[inst #238] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x000019C8
+[inst #239] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #240] j 4194384
+[inst #241] beq $13,$0,5
+[inst #242] nop 
+[inst #243] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00001EF0
+[inst #244] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #245] j 4194384
+[inst #246] beq $13,$0,5
+[inst #247] nop 
+[inst #248] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00002418
+[inst #249] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #250] j 4194384
+[inst #251] beq $13,$0,5
+[inst #252] nop 
+[inst #253] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00002940
+[inst #254] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #255] j 4194384
+[inst #256] beq $13,$0,5
+[inst #257] nop 
+[inst #258] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00002E68
+[inst #259] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #260] j 4194384
+[inst #261] beq $13,$0,5
+[inst #262] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x00002E68
+[inst #263] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000008
+[inst #264] j 4194360
+[inst #265] beq $9,$0,15
+[inst #266] nop 
+[inst #267] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #268] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #269] nop 
+[inst #270] nop 
+[inst #271] beq $13,$0,5
+[inst #272] nop 
+[inst #273] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00002E68
+[inst #274] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000007
+[inst #275] j 4194384
+[inst #276] beq $13,$0,5
+[inst #277] nop 
+[inst #278] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00005CD0
+[inst #279] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000006
+[inst #280] j 4194384
+[inst #281] beq $13,$0,5
+[inst #282] nop 
+[inst #283] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00008B38
+[inst #284] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #285] j 4194384
+[inst #286] beq $13,$0,5
+[inst #287] nop 
+[inst #288] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000B9A0
+[inst #289] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #290] j 4194384
+[inst #291] beq $13,$0,5
+[inst #292] nop 
+[inst #293] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0000E808
+[inst #294] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #295] j 4194384
+[inst #296] beq $13,$0,5
+[inst #297] nop 
+[inst #298] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00011670
+[inst #299] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #300] j 4194384
+[inst #301] beq $13,$0,5
+[inst #302] nop 
+[inst #303] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x000144D8
+[inst #304] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #305] j 4194384
+[inst #306] beq $13,$0,5
+[inst #307] nop 
+[inst #308] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00017340
+[inst #309] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #310] j 4194384
+[inst #311] beq $13,$0,5
+[inst #312] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x00017340
+[inst #313] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000007
+[inst #314] j 4194360
+[inst #315] beq $9,$0,15
+[inst #316] nop 
+[inst #317] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #318] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000007
+[inst #319] nop 
+[inst #320] nop 
+[inst #321] beq $13,$0,5
+[inst #322] nop 
+[inst #323] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00017340
+[inst #324] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000006
+[inst #325] j 4194384
+[inst #326] beq $13,$0,5
+[inst #327] nop 
+[inst #328] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0002E680
+[inst #329] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #330] j 4194384
+[inst #331] beq $13,$0,5
+[inst #332] nop 
+[inst #333] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x000459C0
+[inst #334] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #335] j 4194384
+[inst #336] beq $13,$0,5
+[inst #337] nop 
+[inst #338] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0005CD00
+[inst #339] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #340] j 4194384
+[inst #341] beq $13,$0,5
+[inst #342] nop 
+[inst #343] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00074040
+[inst #344] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #345] j 4194384
+[inst #346] beq $13,$0,5
+[inst #347] nop 
+[inst #348] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0008B380
+[inst #349] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #350] j 4194384
+[inst #351] beq $13,$0,5
+[inst #352] nop 
+[inst #353] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x000A26C0
+[inst #354] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #355] j 4194384
+[inst #356] beq $13,$0,5
+[inst #357] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x000A26C0
+[inst #358] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000006
+[inst #359] j 4194360
+[inst #360] beq $9,$0,15
+[inst #361] nop 
+[inst #362] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #363] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000006
+[inst #364] nop 
+[inst #365] nop 
+[inst #366] beq $13,$0,5
+[inst #367] nop 
+[inst #368] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x000A26C0
+[inst #369] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #370] j 4194384
+[inst #371] beq $13,$0,5
+[inst #372] nop 
+[inst #373] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00144D80
+[inst #374] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #375] j 4194384
+[inst #376] beq $13,$0,5
+[inst #377] nop 
+[inst #378] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x001E7440
+[inst #379] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #380] j 4194384
+[inst #381] beq $13,$0,5
+[inst #382] nop 
+[inst #383] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00289B00
+[inst #384] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #385] j 4194384
+[inst #386] beq $13,$0,5
+[inst #387] nop 
+[inst #388] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0032C1C0
+[inst #389] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #390] j 4194384
+[inst #391] beq $13,$0,5
+[inst #392] nop 
+[inst #393] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x003CE880
+[inst #394] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #395] j 4194384
+[inst #396] beq $13,$0,5
+[inst #397] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x003CE880
+[inst #398] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000005
+[inst #399] j 4194360
+[inst #400] beq $9,$0,15
+[inst #401] nop 
+[inst #402] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #403] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #404] nop 
+[inst #405] nop 
+[inst #406] beq $13,$0,5
+[inst #407] nop 
+[inst #408] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x003CE880
+[inst #409] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #410] j 4194384
+[inst #411] beq $13,$0,5
+[inst #412] nop 
+[inst #413] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0079D100
+[inst #414] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #415] j 4194384
+[inst #416] beq $13,$0,5
+[inst #417] nop 
+[inst #418] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00B6B980
+[inst #419] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #420] j 4194384
+[inst #421] beq $13,$0,5
+[inst #422] nop 
+[inst #423] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x00F3A200
+[inst #424] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #425] j 4194384
+[inst #426] beq $13,$0,5
+[inst #427] nop 
+[inst #428] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x01308A80
+[inst #429] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #430] j 4194384
+[inst #431] beq $13,$0,5
+[inst #432] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x01308A80
+[inst #433] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000004
+[inst #434] j 4194360
+[inst #435] beq $9,$0,15
+[inst #436] nop 
+[inst #437] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #438] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #439] nop 
+[inst #440] nop 
+[inst #441] beq $13,$0,5
+[inst #442] nop 
+[inst #443] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x01308A80
+[inst #444] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #445] j 4194384
+[inst #446] beq $13,$0,5
+[inst #447] nop 
+[inst #448] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x02611500
+[inst #449] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #450] j 4194384
+[inst #451] beq $13,$0,5
+[inst #452] nop 
+[inst #453] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x03919F80
+[inst #454] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #455] j 4194384
+[inst #456] beq $13,$0,5
+[inst #457] nop 
+[inst #458] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x04C22A00
+[inst #459] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #460] j 4194384
+[inst #461] beq $13,$0,5
+[inst #462] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x04C22A00
+[inst #463] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000003
+[inst #464] j 4194360
+[inst #465] beq $9,$0,15
+[inst #466] nop 
+[inst #467] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #468] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000003
+[inst #469] nop 
+[inst #470] nop 
+[inst #471] beq $13,$0,5
+[inst #472] nop 
+[inst #473] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x04C22A00
+[inst #474] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #475] j 4194384
+[inst #476] beq $13,$0,5
+[inst #477] nop 
+[inst #478] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x09845400
+[inst #479] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #480] j 4194384
+[inst #481] beq $13,$0,5
+[inst #482] nop 
+[inst #483] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0E467E00
+[inst #484] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #485] j 4194384
+[inst #486] beq $13,$0,5
+[inst #487] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x0E467E00
+[inst #488] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000002
+[inst #489] j 4194360
+[inst #490] beq $9,$0,15
+[inst #491] nop 
+[inst #492] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #493] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000002
+[inst #494] nop 
+[inst #495] nop 
+[inst #496] beq $13,$0,5
+[inst #497] nop 
+[inst #498] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x0E467E00
+[inst #499] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #500] j 4194384
+[inst #501] beq $13,$0,5
+[inst #502] nop 
+[inst #503] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x1C8CFC00
+[inst #504] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #505] j 4194384
+[inst #506] beq $13,$0,5
+[inst #507] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x1C8CFC00
+[inst #508] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000001
+[inst #509] j 4194360
+[inst #510] beq $9,$0,15
+[inst #511] nop 
+[inst #512] addi $12,$0,0
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #513] add $13,$9,$0
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #514] nop 
+[inst #515] nop 
+[inst #516] beq $13,$0,5
+[inst #517] nop 
+[inst #518] add $12,$12,$11
+Register Write to Reg: 0x0C Val: 0x1C8CFC00
+[inst #519] addi $13,$13,-1
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #520] j 4194384
+[inst #521] beq $13,$0,5
+[inst #522] add $11,$12,$0
+Register Write to Reg: 0x0B Val: 0x1C8CFC00
+[inst #523] addi $9,$9,-1
+Register Write to Reg: 0x09 Val: 0x00000000
+[inst #524] j 4194360
+[inst #525] beq $9,$0,15
+[inst #526] sw $11,0($10)
+Memory Write to Addr: 0x10010000 Val: 0x1C8CFC00
+[inst #527] halt 
+

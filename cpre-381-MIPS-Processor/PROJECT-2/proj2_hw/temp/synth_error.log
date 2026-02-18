@@ -1,0 +1,473 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Wed Dec  4 10:43:54 2024
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off toolflow -c toolflow
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/and32bit.vhd
+    Info (12022): Found design unit 1: and32bit-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/and32bit.vhd Line: 12
+    Info (12023): Found entity 1: and32bit File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/and32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/nor32bit.vhd
+    Info (12022): Found design unit 1: nor32bit-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/nor32bit.vhd Line: 12
+    Info (12023): Found entity 1: nor32bit File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/nor32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/or32bit.vhd
+    Info (12022): Found design unit 1: or32bit-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/or32bit.vhd Line: 12
+    Info (12023): Found entity 1: or32bit File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/or32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/xor32bit.vhd
+    Info (12022): Found design unit 1: xor32bit-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/xor32bit.vhd Line: 12
+    Info (12023): Found entity 1: xor32bit File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/32bitBasics/xor32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd
+    Info (12022): Found design unit 1: ALU-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 22
+    Info (12023): Found entity 1: ALU File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 7
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/barrelshift.vhd
+    Info (12022): Found design unit 1: barrel_shifter-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/barrelshift.vhd Line: 17
+    Info (12023): Found entity 1: barrel_shifter File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/barrelshift.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift1.vhd
+    Info (12022): Found design unit 1: bitShift1-behavioral File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift1.vhd Line: 15
+    Info (12023): Found entity 1: bitShift1 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift1.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift16.vhd
+    Info (12022): Found design unit 1: bitShift16-behavioral File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift16.vhd Line: 14
+    Info (12023): Found entity 1: bitShift16 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift16.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift2.vhd
+    Info (12022): Found design unit 1: bitShift2-behavioral File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift2.vhd Line: 16
+    Info (12023): Found entity 1: bitShift2 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift2.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift4.vhd
+    Info (12022): Found design unit 1: bitShift4-behavioral File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift4.vhd Line: 15
+    Info (12023): Found entity 1: bitShift4 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift4.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift8.vhd
+    Info (12022): Found design unit 1: bitShift8-behavioral File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift8.vhd Line: 15
+    Info (12023): Found entity 1: bitShift8 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift8.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/tb_barrelshift.vhd
+    Info (12022): Found design unit 1: tb_barrel_shifter-behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/tb_barrelshift.vhd Line: 9
+    Info (12023): Found entity 1: tb_barrel_shifter File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/tb_barrelshift.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/DecodeExecute.vhd
+    Info (12022): Found design unit 1: DecodeExecute-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/DecodeExecute.vhd Line: 38
+    Info (12023): Found entity 1: DecodeExecute File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/DecodeExecute.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ExecuteMemory.vhd
+    Info (12022): Found design unit 1: ExecuteMemory-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ExecuteMemory.vhd Line: 34
+    Info (12023): Found entity 1: ExecuteMemory File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ExecuteMemory.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Extender.vhd
+    Info (12022): Found design unit 1: Extender-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Extender.vhd Line: 14
+    Info (12023): Found entity 1: Extender File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Extender.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/FetchDecode.vhd
+    Info (12022): Found design unit 1: FetchDecode-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/FetchDecode.vhd Line: 16
+    Info (12023): Found entity 1: FetchDecode File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/FetchDecode.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ForwardingUnit.vhd
+    Info (12022): Found design unit 1: ForwardingUnit-mixed File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ForwardingUnit.vhd Line: 23
+    Info (12023): Found entity 1: ForwardingUnit File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ForwardingUnit.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/HazardDetectionUnit.vhd
+    Info (12022): Found design unit 1: HazardDetectionUnit-Behavioral File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/HazardDetectionUnit.vhd Line: 38
+    Info (12023): Found entity 1: HazardDetectionUnit File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/HazardDetectionUnit.vhd Line: 24
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/HazardDetectionUnit_tb.vhd
+    Info (12022): Found design unit 1: HazardDetectionUnit_tb-Behavioral File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/HazardDetectionUnit_tb.vhd Line: 11
+    Info (12023): Found entity 1: HazardDetectionUnit_tb File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/HazardDetectionUnit_tb.vhd Line: 8
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/MemoryWriteback.vhd
+    Info (12022): Found design unit 1: MemoryWriteback-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/MemoryWriteback.vhd Line: 23
+    Info (12023): Found entity 1: MemoryWriteback File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/MemoryWriteback.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/NBitAddSub.vhd
+    Info (12022): Found design unit 1: NbitAddSub-mixed File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/NBitAddSub.vhd Line: 23
+    Info (12023): Found entity 1: NbitAddSub File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/NBitAddSub.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/N_bit_register.vhd
+    Info (12022): Found design unit 1: N_bit_register-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/N_bit_register.vhd Line: 17
+    Info (12023): Found entity 1: N_bit_register File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/N_bit_register.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/NbitAdder.vhd
+    Info (12022): Found design unit 1: NbitAdder-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/NbitAdder.vhd Line: 21
+    Info (12023): Found entity 1: NbitAdder File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/NbitAdder.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ProgramCounter.vhd
+    Info (12022): Found design unit 1: ProgramCounter-mixed File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ProgramCounter.vhd Line: 14
+    Info (12023): Found entity 1: ProgramCounter File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ProgramCounter.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/RegisterFile.vhd
+    Info (12022): Found design unit 1: RegisterFile-Structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/RegisterFile.vhd Line: 20
+    Info (12023): Found entity 1: RegisterFile File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/RegisterFile.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Syscall_Handler.vhd
+    Info (12022): Found design unit 1: Syscall_Handler-behavioral File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Syscall_Handler.vhd Line: 18
+    Info (12023): Found entity 1: Syscall_Handler File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Syscall_Handler.vhd Line: 7
+Info (15248): File "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/barrelshift.vhd" is a duplicate of already analyzed file "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/barrelshift.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/barrelshift.vhd
+Info (15248): File "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift1.vhd" is a duplicate of already analyzed file "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift1.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift1.vhd
+Info (15248): File "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift16.vhd" is a duplicate of already analyzed file "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift16.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift16.vhd
+Info (15248): File "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift2.vhd" is a duplicate of already analyzed file "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift2.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift2.vhd
+Info (15248): File "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift4.vhd" is a duplicate of already analyzed file "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift4.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift4.vhd
+Info (15248): File "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift8.vhd" is a duplicate of already analyzed file "/home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/bitShift8.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/bitShift8.vhd
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/controlflow.vhd
+    Info (12022): Found design unit 1: controlunit-Behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/controlflow.vhd Line: 27
+    Info (12023): Found entity 1: controlunit File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/controlflow.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/decoder_5to32.vhd
+    Info (12022): Found design unit 1: decoder_5to32-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/decoder_5to32.vhd Line: 13
+    Info (12023): Found entity 1: decoder_5to32 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/decoder_5to32.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/dffg.vhd
+    Info (12022): Found design unit 1: dffg-mixed File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/dffg.vhd Line: 33
+    Info (12023): Found entity 1: dffg File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/dffg.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/fetchV2.vhd
+    Info (12022): Found design unit 1: fetchV2-mixed File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/fetchV2.vhd Line: 17
+    Info (12023): Found entity 1: fetchV2 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/fetchV2.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux2t1.vhd
+    Info (12022): Found design unit 1: mux2t1-behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux2t1.vhd Line: 13
+    Info (12023): Found entity 1: mux2t1 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux2t1.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux2t1_N.vhd
+    Info (12022): Found design unit 1: mux2t1_N-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux2t1_N.vhd Line: 30
+    Info (12023): Found entity 1: mux2t1_N File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux2t1_N.vhd Line: 21
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux3t1.vhd
+    Info (12022): Found design unit 1: mux3t1-behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux3t1.vhd Line: 14
+    Info (12023): Found entity 1: mux3t1 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux3t1.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux3t1_N.vhd
+    Info (12022): Found design unit 1: mux3t1_N-structural File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux3t1_N.vhd Line: 31
+    Info (12023): Found entity 1: mux3t1_N File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux3t1_N.vhd Line: 21
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/org2.vhd
+    Info (12022): Found design unit 1: org2-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/org2.vhd Line: 31
+    Info (12023): Found entity 1: org2 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/org2.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/shift_left_2.vhd
+    Info (12022): Found design unit 1: shift_left_2-behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/shift_left_2.vhd Line: 18
+    Info (12023): Found entity 1: shift_left_2 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/shift_left_2.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/andg2.vhd
+    Info (12022): Found design unit 1: andg2-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/andg2.vhd Line: 31
+    Info (12023): Found entity 1: andg2 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/andg2.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/fullAdder.vhd
+    Info (12022): Found design unit 1: fullAdder-structure File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/fullAdder.vhd Line: 28
+    Info (12023): Found entity 1: fullAdder File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/fullAdder.vhd Line: 18
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/invg.vhd
+    Info (12022): Found design unit 1: invg-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/invg.vhd Line: 30
+    Info (12023): Found entity 1: invg File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/invg.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_ALU.vhd
+    Info (12022): Found design unit 1: tb_ALU-behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_ALU.vhd Line: 8
+    Info (12023): Found entity 1: tb_ALU File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_ALU.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_controlflow.vhd
+    Info (12022): Found design unit 1: tb_controlflow-behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_controlflow.vhd Line: 8
+    Info (12023): Found entity 1: tb_controlflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_controlflow.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_fetchV2.vhd
+    Info (12022): Found design unit 1: tb_fetchV2-behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_fetchV2.vhd Line: 9
+    Info (12023): Found entity 1: tb_fetchV2 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/tb_fetchV2.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/xorg2.vhd
+    Info (12022): Found design unit 1: xorg2-dataflow File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/xorg2.vhd Line: 31
+    Info (12023): Found entity 1: xorg2 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/xorg2.vhd Line: 23
+Info (12021): Found 2 design units, including 0 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/MIPS_types.vhd
+    Info (12022): Found design unit 1: MIPS_types File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/MIPS_types.vhd Line: 15
+    Info (12022): Found design unit 2: MIPS_types-body File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/MIPS_types.vhd Line: 29
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd
+    Info (12022): Found design unit 1: MIPS_Processor-mixed File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 36
+    Info (12023): Found entity 1: MIPS_Processor File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 24
+Info (12021): Found 2 design units, including 1 entities, in source file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/mem.vhd
+    Info (12022): Found design unit 1: mem-rtl File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/mem.vhd Line: 27
+    Info (12023): Found entity 1: mem File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/mem.vhd Line: 8
+Info (12127): Elaborating entity "MIPS_Processor" for the top level hierarchy
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(52): object "s_IDEXRegWrAddr4" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 52
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(64): object "s_Ovfl" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 64
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(346): object "s_IDEXReadData1" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 346
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(348): object "s_IDEXReadData2" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 348
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(359): object "s_IDEXSignExtImm1" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 359
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(362): object "s_PCPlus8" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 362
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(368): object "s_PCNext" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 368
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(370): object "s_IDEXPCNext1" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 370
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(377): object "s_IDEXInstrOut" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 377
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(381): object "s_cOut" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 381
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(408): object "s_IDEXPCSrc1" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 408
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(409): object "s_PCSrc2" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 409
+Warning (10036): Verilog HDL or VHDL warning at MIPS_Processor.vhd(419): object "s_PCWrite_CU" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 419
+Warning (10631): VHDL Process Statement warning at MIPS_Processor.vhd(581): inferring latch(es) for signal or variable "s_CtrlWB", which holds its previous value in one or more paths through the process File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 581
+Info (10041): Inferred latch for "s_CtrlWB[3]" at MIPS_Processor.vhd(581) File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 581
+Info (12128): Elaborating entity "mux2t1_N" for hierarchy "mux2t1_N:Mux_PCFeedback" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 472
+Info (12128): Elaborating entity "mux2t1" for hierarchy "mux2t1_N:Mux_PCFeedback|mux2t1:\G_NBit_MUX:0:MUXI" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux2t1_N.vhd Line: 43
+Info (12128): Elaborating entity "ProgramCounter" for hierarchy "ProgramCounter:pc_inst" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 482
+Info (12128): Elaborating entity "dffg" for hierarchy "ProgramCounter:pc_inst|dffg:\G_NBit_REG:0:RegI" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ProgramCounter.vhd Line: 28
+Info (12128): Elaborating entity "mem" for hierarchy "mem:IMem" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 496
+Info (12128): Elaborating entity "FetchDecode" for hierarchy "FetchDecode:IFID" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 546
+Info (12128): Elaborating entity "controlunit" for hierarchy "controlunit:Control_Unit" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 559
+Info (12128): Elaborating entity "Syscall_Handler" for hierarchy "Syscall_Handler:SysHandler" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 606
+Warning (10036): Verilog HDL or VHDL warning at Syscall_Handler.vhd(26): object "test" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Syscall_Handler.vhd Line: 26
+Info (12128): Elaborating entity "mux2t1_N" for hierarchy "mux2t1_N:SysCallMux2" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 615
+Info (12128): Elaborating entity "RegisterFile" for hierarchy "RegisterFile:Reg_File" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 629
+Info (12128): Elaborating entity "decoder_5to32" for hierarchy "RegisterFile:Reg_File|decoder_5to32:decoder_inst" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/RegisterFile.vhd Line: 52
+Info (12128): Elaborating entity "N_bit_register" for hierarchy "RegisterFile:Reg_File|N_bit_register:\gen_regs:1:reg_inst" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/RegisterFile.vhd Line: 66
+Info (12128): Elaborating entity "mux2t1_N" for hierarchy "mux2t1_N:Mux_RegDst" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 643
+Info (12128): Elaborating entity "Extender" for hierarchy "Extender:Sign_Extender" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 653
+Info (12128): Elaborating entity "bitShift2" for hierarchy "bitShift2:bShift1" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 661
+Info (12128): Elaborating entity "NbitAdder" for hierarchy "NbitAdder:IFIDAdder" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 670
+Warning (10541): VHDL Signal Declaration warning at NbitAdder.vhd(17): used implicit default value for signal "o_Cout" because signal was never assigned a value or an explicit default value. Use of implicit default value may introduce unintended design optimizations. File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/NbitAdder.vhd Line: 17
+Info (12128): Elaborating entity "fullAdder" for hierarchy "NbitAdder:IFIDAdder|fullAdder:\G_NBit_ADDER:0:AdderI" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/NbitAdder.vhd Line: 38
+Info (12128): Elaborating entity "xorg2" for hierarchy "NbitAdder:IFIDAdder|fullAdder:\G_NBit_ADDER:0:AdderI|xorg2:g_Xor1" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/fullAdder.vhd Line: 69
+Info (12128): Elaborating entity "andg2" for hierarchy "NbitAdder:IFIDAdder|fullAdder:\G_NBit_ADDER:0:AdderI|andg2:g_And1" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/fullAdder.vhd Line: 74
+Info (12128): Elaborating entity "org2" for hierarchy "NbitAdder:IFIDAdder|fullAdder:\G_NBit_ADDER:0:AdderI|org2:g_Or" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/smallerComps/fullAdder.vhd Line: 99
+Info (12128): Elaborating entity "mux2t1_N" for hierarchy "mux2t1_N:MUX_CTRLWB" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 763
+Info (12128): Elaborating entity "mux2t1_N" for hierarchy "mux2t1_N:MUX_CTRLMEM" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 772
+Info (12128): Elaborating entity "mux2t1_N" for hierarchy "mux2t1_N:MUX_CTRLEX" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 781
+Info (12128): Elaborating entity "DecodeExecute" for hierarchy "DecodeExecute:IDEX" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 853
+Info (12128): Elaborating entity "ALU" for hierarchy "ALU:ALU_Inst" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 891
+Warning (10036): Verilog HDL or VHDL warning at ALU.vhd(82): object "o_false" assigned a value but never read File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 82
+Warning (10492): VHDL Process Statement warning at ALU.vhd(213): signal "i_A" is read inside the Process Statement but isn't in the Process Statement's sensitivity list File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 213
+Warning (10492): VHDL Process Statement warning at ALU.vhd(213): signal "i_B" is read inside the Process Statement but isn't in the Process Statement's sensitivity list File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 213
+Info (12128): Elaborating entity "NbitAddSub" for hierarchy "ALU:ALU_Inst|NbitAddSub:GAdd" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 92
+Info (12128): Elaborating entity "and32bit" for hierarchy "ALU:ALU_Inst|and32bit:GAnd" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 114
+Info (12128): Elaborating entity "or32bit" for hierarchy "ALU:ALU_Inst|or32bit:GOr" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 121
+Info (12128): Elaborating entity "xor32bit" for hierarchy "ALU:ALU_Inst|xor32bit:GXor" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 128
+Info (12128): Elaborating entity "nor32bit" for hierarchy "ALU:ALU_Inst|nor32bit:GNor" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 135
+Info (12128): Elaborating entity "barrel_shifter" for hierarchy "ALU:ALU_Inst|barrel_shifter:GSll" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/ALU.vhd Line: 142
+Info (12128): Elaborating entity "bitShift1" for hierarchy "ALU:ALU_Inst|barrel_shifter:GSll|bitShift1:GbitShift1" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/barrelshift.vhd Line: 81
+Info (12128): Elaborating entity "bitShift4" for hierarchy "ALU:ALU_Inst|barrel_shifter:GSll|bitShift4:GbitShift4" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/barrelshift.vhd Line: 101
+Info (12128): Elaborating entity "bitShift8" for hierarchy "ALU:ALU_Inst|barrel_shifter:GSll|bitShift8:GbitShift8" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/barrelshift.vhd Line: 111
+Info (12128): Elaborating entity "bitShift16" for hierarchy "ALU:ALU_Inst|barrel_shifter:GSll|bitShift16:GbitShift16" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/Barrelshifter/barrelshift.vhd Line: 121
+Info (12128): Elaborating entity "ExecuteMemory" for hierarchy "ExecuteMemory:EXMEM" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 905
+Info (12128): Elaborating entity "MemoryWriteback" for hierarchy "MemoryWriteback:MEMWB" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 946
+Info (12128): Elaborating entity "HazardDetectionUnit" for hierarchy "HazardDetectionUnit:HDU" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 987
+Info (12128): Elaborating entity "ForwardingUnit" for hierarchy "ForwardingUnit:ForwardingUnit_inst" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 1016
+Info (12128): Elaborating entity "mux3t1_N" for hierarchy "mux3t1_N:ForwardMUXA_inst" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 1031
+Info (12128): Elaborating entity "mux3t1" for hierarchy "mux3t1_N:ForwardMUXA_inst|mux3t1:\G_NBit_MUX:0:MUXI" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/Components/mux3t1_N.vhd Line: 45
+Warning (276027): Inferred dual-clock RAM node "mem:IMem|ram_rtl_0" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design.
+Info (19000): Inferred 2 megafunctions from design logic
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "mem:DMem|ram_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to SINGLE_PORT
+        Info (286033): Parameter WIDTH_A set to 32
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 1024
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_PORT_A set to OLD_DATA
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "mem:IMem|ram_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 32
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 1024
+        Info (286033): Parameter WIDTH_B set to 32
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 1024
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK1
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+Info (12130): Elaborated megafunction instantiation "mem:DMem|altsyncram:ram_rtl_0"
+Info (12133): Instantiated megafunction "mem:DMem|altsyncram:ram_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "SINGLE_PORT"
+    Info (12134): Parameter "WIDTH_A" = "32"
+    Info (12134): Parameter "WIDTHAD_A" = "10"
+    Info (12134): Parameter "NUMWORDS_A" = "1024"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_PORT_A" = "OLD_DATA"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_eg81.tdf
+    Info (12023): Found entity 1: altsyncram_eg81 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_eg81.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "mem:IMem|altsyncram:ram_rtl_0"
+Info (12133): Instantiated megafunction "mem:IMem|altsyncram:ram_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "32"
+    Info (12134): Parameter "WIDTHAD_A" = "10"
+    Info (12134): Parameter "NUMWORDS_A" = "1024"
+    Info (12134): Parameter "WIDTH_B" = "32"
+    Info (12134): Parameter "WIDTHAD_B" = "10"
+    Info (12134): Parameter "NUMWORDS_B" = "1024"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK1"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_02e1.tdf
+    Info (12023): Found entity 1: altsyncram_02e1 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 28
+Warning (13012): Latch s_CtrlWB[3] has unsafe behavior File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 581
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal mem:IMem|ram~43 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/mem.vhd Line: 35
+Info (286030): Timing-Driven Synthesis is running
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Warning (21074): Design contains 22 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "iInstAddr[0]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[1]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[12]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[13]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[14]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[15]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[16]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[17]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[18]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[19]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[20]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[21]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[22]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[23]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[24]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[25]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[26]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[27]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[28]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[29]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[30]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[31]" File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 29
+Info (21057): Implemented 4204 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 67 input pins
+    Info (21059): Implemented 32 output pins
+    Info (21061): Implemented 4041 logic cells
+    Info (21064): Implemented 64 RAM segments
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 46 warnings
+    Info: Peak virtual memory: 831 megabytes
+    Info: Processing ended: Wed Dec  4 10:44:08 2024
+    Info: Elapsed time: 00:00:14
+    Info: Total CPU time (on all processors): 00:00:19
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Wed Dec  4 10:44:08 2024
+Info: Command: quartus_fit --read_settings_files=on --write_settings_files=off toolflow -c toolflow
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = toolflow
+Info: Revision = toolflow
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info (119006): Selected device EP4CE115F29C7 for design "toolflow"
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info (176445): Device EP4CE40F29C7 is compatible
+    Info (176445): Device EP4CE40F29I7 is compatible
+    Info (176445): Device EP4CE30F29C7 is compatible
+    Info (176445): Device EP4CE30F29I7 is compatible
+    Info (176445): Device EP4CE55F29C7 is compatible
+    Info (176445): Device EP4CE55F29I7 is compatible
+    Info (176445): Device EP4CE75F29C7 is compatible
+    Info (176445): Device EP4CE75F29I7 is compatible
+    Info (176445): Device EP4CE115F29I7 is compatible
+Info (169124): Fitter converted 5 user pins into dedicated programming pins
+    Info (169125): Pin ~ALTERA_ASDO_DATA1~ is reserved at location F4
+    Info (169125): Pin ~ALTERA_FLASH_nCE_nCSO~ is reserved at location E2
+    Info (169125): Pin ~ALTERA_DCLK~ is reserved at location P3
+    Info (169125): Pin ~ALTERA_DATA0~ is reserved at location N7
+    Info (169125): Pin ~ALTERA_nCEO~ is reserved at location P28
+Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Info (176045): Design uses memory blocks. Violating setup or hold times of memory block address registers for either read or write operations could cause memory contents to be corrupted. Make sure that all memory block address registers meet the setup and hold time requirements.
+Critical Warning (169085): No exact pin location assignment(s) for 99 pins of 99 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report.
+Warning (335093): The Timing Analyzer is analyzing 1 combinational loops as latches. For more details, run the Check Timing command in the Timing Analyzer or view the "User-Specified and Inferred Latches" table in the Analysis & Synthesis report.
+Info (332104): Reading SDC File: 'toolflow.sdc'
+Warning (332060): Node: mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0~portb_address_reg0 was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch s_CtrlWB[3] is being clocked by mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0~portb_address_reg0
+Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info (332111): Found 1 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):   20.000         iCLK
+Info (176353): Automatically promoted node s_Clk  File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 403
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+    Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node mem:IMem|ram~43 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/mem.vhd Line: 35
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 40
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a1 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 70
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a2 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 100
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a3 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 130
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a4 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 160
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a5 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 190
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a6 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 220
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a7 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 250
+        Info (176357): Destination node mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a8 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/db/altsyncram_02e1.tdf Line: 280
+        Info (176358): Non-global destination nodes limited to 10 nodes
+Info (176353): Automatically promoted node iRST~input (placed in PIN J1 (CLK1, DIFFCLK_0n)) File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 27
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G2
+    Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node s_IRRst~0 File: /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/proj/src/TopLevel/MIPS_Processor.vhd Line: 405
+Info (176233): Starting register packing
+Info (176235): Finished register packing
+    Extra Info (176219): No registers were packed into other blocks
+Info (176214): Statistics of I/O pins that need to be placed that use the same VCCIO and VREF, before I/O pin placement
+    Info (176211): Number of I/O pins in group: 98 (unused VREF, 2.5V VCCIO, 66 input, 32 output, 0 bidirectional)
+        Info (176212): I/O standards used: 2.5 V.
+Info (176215): I/O bank details before I/O pin placement
+    Info (176214): Statistics of I/O banks
+        Info (176213): I/O bank number 1 does not use VREF pins and has undetermined VCCIO pins. 5 total pin(s) used --  51 pins available
+        Info (176213): I/O bank number 2 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  63 pins available
+        Info (176213): I/O bank number 3 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  73 pins available
+        Info (176213): I/O bank number 4 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  71 pins available
+        Info (176213): I/O bank number 5 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  65 pins available
+        Info (176213): I/O bank number 6 does not use VREF pins and has undetermined VCCIO pins. 1 total pin(s) used --  57 pins available
+        Info (176213): I/O bank number 7 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  72 pins available
+        Info (176213): I/O bank number 8 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  71 pins available
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:02
+Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
+Info (170189): Fitter placement preparation operations beginning
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:00
+Info (170191): Fitter placement operations beginning
+Info (170137): Fitter placement was successful
+Info (170192): Fitter placement operations ending: elapsed time is 00:00:05
+Info (170193): Fitter routing operations beginning
+Info (170195): Router estimated average interconnect usage is 1% of the available device resources
+    Info (170196): Router estimated peak interconnect usage is 27% of the available device resources in the region that extends from location X58_Y49 to location X68_Y60
+Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info (170201): Optimizations that may affect the design's routability were skipped
+Info (170194): Fitter routing operations ending: elapsed time is 00:00:06
+Info (11888): Total time spent on timing analysis during the Fitter is 1.12 seconds.
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:01
+Info (144001): Generated suppressed messages file /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/internal/QuartusWork/output_files/toolflow.fit.smsg
+Info: Quartus Prime Fitter was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 2086 megabytes
+    Info: Processing ended: Wed Dec  4 10:44:28 2024
+    Info: Elapsed time: 00:00:20
+    Info: Total CPU time (on all processors): 00:00:38
+Info: *******************************************************************
+Info: Running Quartus Prime Assembler
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Wed Dec  4 10:44:28 2024
+Info: Command: quartus_asm --read_settings_files=on --write_settings_files=off toolflow -c toolflow
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (115031): Writing out detailed assembly data for power analysis
+Info (115030): Assembler is generating device programming files
+Info: Quartus Prime Assembler was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 633 megabytes
+    Info: Processing ended: Wed Dec  4 10:44:30 2024
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:02

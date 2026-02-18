@@ -1,0 +1,164 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Sun Dec  1 22:39:04 2024
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off toolflow -c toolflow
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/and32bit.vhd
+    Info (12022): Found design unit 1: and32bit-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/and32bit.vhd Line: 12
+    Info (12023): Found entity 1: and32bit File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/and32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/inv32bit.vhd
+    Info (12022): Found design unit 1: invg-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/inv32bit.vhd Line: 11
+    Info (12023): Found entity 1: invg File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/inv32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/nor32bit.vhd
+    Info (12022): Found design unit 1: nor32bit-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/nor32bit.vhd Line: 12
+    Info (12023): Found entity 1: nor32bit File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/nor32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/or32bit.vhd
+    Info (12022): Found design unit 1: or32bit-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/or32bit.vhd Line: 12
+    Info (12023): Found entity 1: or32bit File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/or32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/xor32bit.vhd
+    Info (12022): Found design unit 1: xor32bit-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/xor32bit.vhd Line: 12
+    Info (12023): Found entity 1: xor32bit File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/xor32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ALU.vhd
+    Info (12022): Found design unit 1: ALU-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ALU.vhd Line: 22
+    Info (12023): Found entity 1: ALU File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ALU.vhd Line: 7
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/barrelshift.vhd
+    Info (12022): Found design unit 1: barrel_shifter-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/barrelshift.vhd Line: 17
+    Info (12023): Found entity 1: barrel_shifter File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/barrelshift.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift1.vhd
+    Info (12022): Found design unit 1: bitShift1-behavioral File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift1.vhd Line: 15
+    Info (12023): Found entity 1: bitShift1 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift1.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift16.vhd
+    Info (12022): Found design unit 1: bitShift16-behavioral File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift16.vhd Line: 14
+    Info (12023): Found entity 1: bitShift16 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift16.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift2.vhd
+    Info (12022): Found design unit 1: bitShift2-behavioral File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift2.vhd Line: 16
+    Info (12023): Found entity 1: bitShift2 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift2.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift4.vhd
+    Info (12022): Found design unit 1: bitShift4-behavioral File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift4.vhd Line: 15
+    Info (12023): Found entity 1: bitShift4 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift4.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift8.vhd
+    Info (12022): Found design unit 1: bitShift8-behavioral File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift8.vhd Line: 15
+    Info (12023): Found entity 1: bitShift8 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift8.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/tb_barrelshift.vhd
+    Info (12022): Found design unit 1: tb_barrel_shifter-behavior File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/tb_barrelshift.vhd Line: 9
+    Info (12023): Found entity 1: tb_barrel_shifter File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/tb_barrelshift.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/DecodeExecute.vhd
+    Info (12022): Found design unit 1: DecodeExecute-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/DecodeExecute.vhd Line: 33
+    Info (12023): Found entity 1: DecodeExecute File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/DecodeExecute.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ExecuteMemory.vhd
+    Info (12022): Found design unit 1: ExecuteMemory-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ExecuteMemory.vhd Line: 27
+    Info (12023): Found entity 1: ExecuteMemory File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ExecuteMemory.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Extender.vhd
+    Info (12022): Found design unit 1: Extender-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Extender.vhd Line: 14
+    Info (12023): Found entity 1: Extender File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Extender.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/FetchDecode.vhd
+    Info (12022): Found design unit 1: FetchDecode-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/FetchDecode.vhd Line: 16
+    Info (12023): Found entity 1: FetchDecode File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/FetchDecode.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/MemoryWriteback.vhd
+    Info (12022): Found design unit 1: MemoryWriteback-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/MemoryWriteback.vhd Line: 21
+    Info (12023): Found entity 1: MemoryWriteback File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/MemoryWriteback.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/NBitAddSub.vhd
+    Info (12022): Found design unit 1: NbitAddSub-mixed File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/NBitAddSub.vhd Line: 23
+    Info (12023): Found entity 1: NbitAddSub File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/NBitAddSub.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/N_bit_register.vhd
+    Info (12022): Found design unit 1: N_bit_register-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/N_bit_register.vhd Line: 17
+    Info (12023): Found entity 1: N_bit_register File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/N_bit_register.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/NbitAdder.vhd
+    Info (12022): Found design unit 1: NbitAdder-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/NbitAdder.vhd Line: 21
+    Info (12023): Found entity 1: NbitAdder File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/NbitAdder.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+    Info (12022): Found design unit 1: ProgramCounter-mixed File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd Line: 13
+    Info (12023): Found entity 1: ProgramCounter File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/RegisterFile.vhd
+    Info (12022): Found design unit 1: RegisterFile-Structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/RegisterFile.vhd Line: 20
+    Info (12023): Found entity 1: RegisterFile File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/RegisterFile.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Syscall_Handler.vhd
+    Info (12022): Found design unit 1: Syscall_Handler-behavioral File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Syscall_Handler.vhd Line: 18
+    Info (12023): Found entity 1: Syscall_Handler File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Syscall_Handler.vhd Line: 7
+Info (15248): File "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/barrelshift.vhd" is a duplicate of already analyzed file "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/barrelshift.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/barrelshift.vhd
+Info (15248): File "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift1.vhd" is a duplicate of already analyzed file "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift1.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift1.vhd
+Info (15248): File "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift16.vhd" is a duplicate of already analyzed file "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift16.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift16.vhd
+Info (15248): File "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift2.vhd" is a duplicate of already analyzed file "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift2.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift2.vhd
+Info (15248): File "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift4.vhd" is a duplicate of already analyzed file "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift4.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift4.vhd
+Info (15248): File "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift8.vhd" is a duplicate of already analyzed file "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift8.vhd" (same filename, same library name and same md5 digest). Skipping analysis of this file.
+Info (12021): Found 0 design units, including 0 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift8.vhd
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/controlflow.vhd
+    Info (12022): Found design unit 1: controlunit-Behavior File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/controlflow.vhd Line: 26
+    Info (12023): Found entity 1: controlunit File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/controlflow.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/decoder_5to32.vhd
+    Info (12022): Found design unit 1: decoder_5to32-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/decoder_5to32.vhd Line: 13
+    Info (12023): Found entity 1: decoder_5to32 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/decoder_5to32.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/dffg.vhd
+    Info (12022): Found design unit 1: dffg-mixed File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/dffg.vhd Line: 33
+    Info (12023): Found entity 1: dffg File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/dffg.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/fetchV2.vhd
+    Info (12022): Found design unit 1: fetchV2-mixed File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/fetchV2.vhd Line: 17
+    Info (12023): Found entity 1: fetchV2 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/fetchV2.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/mux2t1.vhd
+    Info (12022): Found design unit 1: mux2t1-behavior File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/mux2t1.vhd Line: 13
+    Info (12023): Found entity 1: mux2t1 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/mux2t1.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/mux2t1_N.vhd
+    Info (12022): Found design unit 1: mux2t1_N-structural File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/mux2t1_N.vhd Line: 30
+    Info (12023): Found entity 1: mux2t1_N File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/mux2t1_N.vhd Line: 21
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/org2.vhd
+    Info (12022): Found design unit 1: org2-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/org2.vhd Line: 31
+    Info (12023): Found entity 1: org2 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/org2.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/shift_left_2.vhd
+    Info (12022): Found design unit 1: shift_left_2-behavior File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/shift_left_2.vhd Line: 18
+    Info (12023): Found entity 1: shift_left_2 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/shift_left_2.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/andg2.vhd
+    Info (12022): Found design unit 1: andg2-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/andg2.vhd Line: 31
+    Info (12023): Found entity 1: andg2 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/andg2.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/fullAdder.vhd
+    Info (12022): Found design unit 1: fullAdder-structure File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/fullAdder.vhd Line: 28
+    Info (12023): Found entity 1: fullAdder File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/fullAdder.vhd Line: 18
+Error (10430): VHDL Primary Unit Declaration error at invg.vhd(23): primary unit "invg" already exists in library "work". Compile the two primary units into different libraries or assign them unique names. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number. File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/invg.vhd Line: 23
+Error (10784): HDL error at inv32bit.vhd(4): see declaration for object "invg" File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/inv32bit.vhd Line: 4
+Info (12021): Found 0 design units, including 0 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/invg.vhd
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_ALU.vhd
+    Info (12022): Found design unit 1: tb_ALU-behavior File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_ALU.vhd Line: 8
+    Info (12023): Found entity 1: tb_ALU File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_ALU.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_controlflow.vhd
+    Info (12022): Found design unit 1: tb_controlflow-behavior File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_controlflow.vhd Line: 8
+    Info (12023): Found entity 1: tb_controlflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_controlflow.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_fetchV2.vhd
+    Info (12022): Found design unit 1: tb_fetchV2-behavior File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_fetchV2.vhd Line: 9
+    Info (12023): Found entity 1: tb_fetchV2 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_fetchV2.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/xorg2.vhd
+    Info (12022): Found design unit 1: xorg2-dataflow File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/xorg2.vhd Line: 31
+    Info (12023): Found entity 1: xorg2 File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/xorg2.vhd Line: 23
+Info (12021): Found 2 design units, including 0 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/MIPS_types.vhd
+    Info (12022): Found design unit 1: MIPS_types File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/MIPS_types.vhd Line: 15
+    Info (12022): Found design unit 2: MIPS_types-body File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/MIPS_types.vhd Line: 29
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/TopLevel/MIPS_Processor.vhd
+    Info (12022): Found design unit 1: MIPS_Processor-mixed File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/TopLevel/MIPS_Processor.vhd Line: 36
+    Info (12023): Found entity 1: MIPS_Processor File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/TopLevel/MIPS_Processor.vhd Line: 24
+Info (12021): Found 2 design units, including 1 entities, in source file /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/TopLevel/mem.vhd
+    Info (12022): Found design unit 1: mem-rtl File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/TopLevel/mem.vhd Line: 27
+    Info (12023): Found entity 1: mem File: /home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/TopLevel/mem.vhd Line: 8
+Error: Quartus Prime Analysis & Synthesis was unsuccessful. 2 errors, 1 warning
+    Error: Peak virtual memory: 679 megabytes
+    Error: Processing ended: Sun Dec  1 22:39:10 2024
+    Error: Elapsed time: 00:00:06
+    Error: Total CPU time (on all processors): 00:00:11

@@ -1,0 +1,18 @@
+/home/apallan/cpre381/Lab1_Mux_dataflow/tb_mux2to1dataflow.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/apallan/cpre381/Lab1_Mux_dataflow/tb_mux2to1dataflow.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Compiling entity tb_mux_2to1
+-- Compiling architecture behavior of tb_mux_2to1
+
+} {} {}} /home/apallan/cpre381/Lab1_Mux_dataflow/mux2to1dataflow.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/apallan/cpre381/Lab1_Mux_dataflow/mux2to1dataflow.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux_2to1
+-- Compiling architecture Dataflow of mux_2to1
+
+} {} {}}

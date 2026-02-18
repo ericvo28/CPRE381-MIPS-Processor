@@ -1,0 +1,9 @@
+/home/apallan/cpre381/Lab1_OnesComp/OnesComp.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/apallan/cpre381/Lab1_OnesComp/OnesComp.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity Ones_Complementor
+-- Compiling architecture Behavioral of Ones_Complementor
+
+} {} {}}

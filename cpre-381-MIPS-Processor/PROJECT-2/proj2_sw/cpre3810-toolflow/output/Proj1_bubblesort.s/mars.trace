@@ -1,0 +1,3277 @@
+[inst #1] lui $8,4097
+Register Write to Reg: 0x08 Val: 0x10010000
+[inst #2] nop 
+[inst #3] nop 
+[inst #4] ori $8,$8,40
+Register Write to Reg: 0x08 Val: 0x10010028
+[inst #5] nop 
+[inst #6] nop 
+[inst #7] lw $8,0($8)
+Register Write to Reg: 0x08 Val: 0x0000000A
+[inst #8] lui $16,4097
+Register Write to Reg: 0x10 Val: 0x10010000
+[inst #9] addi $17,$0,0
+Register Write to Reg: 0x11 Val: 0x00000000
+[inst #10] nop 
+[inst #11] nop 
+[inst #12] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000000
+[inst #13] nop 
+[inst #14] nop 
+[inst #15] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #16] nop 
+[inst #17] nop 
+[inst #18] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #19] nop 
+[inst #20] nop 
+[inst #21] beq $1,$0,50
+[inst #22] nop 
+[inst #23] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #24] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #25] nop 
+[inst #26] nop 
+[inst #27] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #28] nop 
+[inst #29] nop 
+[inst #30] nop 
+[inst #31] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #32] nop 
+[inst #33] nop 
+[inst #34] beq $1,$0,34
+[inst #35] nop 
+[inst #36] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #37] nop 
+[inst #38] nop 
+[inst #39] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #40] nop 
+[inst #41] nop 
+[inst #42] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #43] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #44] nop 
+[inst #45] nop 
+[inst #46] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #47] nop 
+[inst #48] nop 
+[inst #49] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #50] nop 
+[inst #51] nop 
+[inst #52] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000002
+[inst #53] nop 
+[inst #54] nop 
+[inst #55] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000003
+[inst #56] nop 
+[inst #57] nop 
+[inst #58] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #59] nop 
+[inst #60] nop 
+[inst #61] bne $25,$0,4
+[inst #62] nop 
+[inst #63] nop 
+[inst #64] sw $15,0($13)
+Memory Write to Addr: 0x10010000 Val: 0x00000002
+[inst #65] sw $12,0($14)
+Memory Write to Addr: 0x10010004 Val: 0x00000005
+[inst #66] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #67] j 4194396
+[inst #68] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #69] nop 
+[inst #70] nop 
+[inst #71] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #72] nop 
+[inst #73] nop 
+[inst #74] nop 
+[inst #75] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #76] nop 
+[inst #77] nop 
+[inst #78] beq $1,$0,34
+[inst #79] nop 
+[inst #80] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #81] nop 
+[inst #82] nop 
+[inst #83] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010004
+[inst #84] nop 
+[inst #85] nop 
+[inst #86] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #87] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000002
+[inst #88] nop 
+[inst #89] nop 
+[inst #90] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #91] nop 
+[inst #92] nop 
+[inst #93] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010008
+[inst #94] nop 
+[inst #95] nop 
+[inst #96] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000008
+[inst #97] nop 
+[inst #98] nop 
+[inst #99] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFD
+[inst #100] nop 
+[inst #101] nop 
+[inst #102] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #103] nop 
+[inst #104] nop 
+[inst #105] bne $25,$0,4
+[inst #106] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000002
+[inst #107] j 4194396
+[inst #108] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #109] nop 
+[inst #110] nop 
+[inst #111] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #112] nop 
+[inst #113] nop 
+[inst #114] nop 
+[inst #115] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #116] nop 
+[inst #117] nop 
+[inst #118] beq $1,$0,34
+[inst #119] nop 
+[inst #120] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #121] nop 
+[inst #122] nop 
+[inst #123] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010008
+[inst #124] nop 
+[inst #125] nop 
+[inst #126] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #127] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000003
+[inst #128] nop 
+[inst #129] nop 
+[inst #130] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000000C
+[inst #131] nop 
+[inst #132] nop 
+[inst #133] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001000C
+[inst #134] nop 
+[inst #135] nop 
+[inst #136] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000004
+[inst #137] nop 
+[inst #138] nop 
+[inst #139] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000004
+[inst #140] nop 
+[inst #141] nop 
+[inst #142] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #143] nop 
+[inst #144] nop 
+[inst #145] bne $25,$0,4
+[inst #146] nop 
+[inst #147] nop 
+[inst #148] sw $15,0($13)
+Memory Write to Addr: 0x10010008 Val: 0x00000004
+[inst #149] sw $12,0($14)
+Memory Write to Addr: 0x1001000C Val: 0x00000008
+[inst #150] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000003
+[inst #151] j 4194396
+[inst #152] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #153] nop 
+[inst #154] nop 
+[inst #155] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #156] nop 
+[inst #157] nop 
+[inst #158] nop 
+[inst #159] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #160] nop 
+[inst #161] nop 
+[inst #162] beq $1,$0,34
+[inst #163] nop 
+[inst #164] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x0000000C
+[inst #165] nop 
+[inst #166] nop 
+[inst #167] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x1001000C
+[inst #168] nop 
+[inst #169] nop 
+[inst #170] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #171] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #172] nop 
+[inst #173] nop 
+[inst #174] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000010
+[inst #175] nop 
+[inst #176] nop 
+[inst #177] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010010
+[inst #178] nop 
+[inst #179] nop 
+[inst #180] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000001
+[inst #181] nop 
+[inst #182] nop 
+[inst #183] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000007
+[inst #184] nop 
+[inst #185] nop 
+[inst #186] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #187] nop 
+[inst #188] nop 
+[inst #189] bne $25,$0,4
+[inst #190] nop 
+[inst #191] nop 
+[inst #192] sw $15,0($13)
+Memory Write to Addr: 0x1001000C Val: 0x00000001
+[inst #193] sw $12,0($14)
+Memory Write to Addr: 0x10010010 Val: 0x00000008
+[inst #194] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000004
+[inst #195] j 4194396
+[inst #196] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #197] nop 
+[inst #198] nop 
+[inst #199] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #200] nop 
+[inst #201] nop 
+[inst #202] nop 
+[inst #203] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #204] nop 
+[inst #205] nop 
+[inst #206] beq $1,$0,34
+[inst #207] nop 
+[inst #208] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000010
+[inst #209] nop 
+[inst #210] nop 
+[inst #211] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010010
+[inst #212] nop 
+[inst #213] nop 
+[inst #214] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #215] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000005
+[inst #216] nop 
+[inst #217] nop 
+[inst #218] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000014
+[inst #219] nop 
+[inst #220] nop 
+[inst #221] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010014
+[inst #222] nop 
+[inst #223] nop 
+[inst #224] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000009
+[inst #225] nop 
+[inst #226] nop 
+[inst #227] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #228] nop 
+[inst #229] nop 
+[inst #230] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #231] nop 
+[inst #232] nop 
+[inst #233] bne $25,$0,4
+[inst #234] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000005
+[inst #235] j 4194396
+[inst #236] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #237] nop 
+[inst #238] nop 
+[inst #239] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #240] nop 
+[inst #241] nop 
+[inst #242] nop 
+[inst #243] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #244] nop 
+[inst #245] nop 
+[inst #246] beq $1,$0,34
+[inst #247] nop 
+[inst #248] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000014
+[inst #249] nop 
+[inst #250] nop 
+[inst #251] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010014
+[inst #252] nop 
+[inst #253] nop 
+[inst #254] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000009
+[inst #255] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000006
+[inst #256] nop 
+[inst #257] nop 
+[inst #258] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000018
+[inst #259] nop 
+[inst #260] nop 
+[inst #261] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010018
+[inst #262] nop 
+[inst #263] nop 
+[inst #264] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000000
+[inst #265] nop 
+[inst #266] nop 
+[inst #267] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000009
+[inst #268] nop 
+[inst #269] nop 
+[inst #270] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #271] nop 
+[inst #272] nop 
+[inst #273] bne $25,$0,4
+[inst #274] nop 
+[inst #275] nop 
+[inst #276] sw $15,0($13)
+Memory Write to Addr: 0x10010014 Val: 0x00000000
+[inst #277] sw $12,0($14)
+Memory Write to Addr: 0x10010018 Val: 0x00000009
+[inst #278] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000006
+[inst #279] j 4194396
+[inst #280] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #281] nop 
+[inst #282] nop 
+[inst #283] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #284] nop 
+[inst #285] nop 
+[inst #286] nop 
+[inst #287] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #288] nop 
+[inst #289] nop 
+[inst #290] beq $1,$0,34
+[inst #291] nop 
+[inst #292] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000018
+[inst #293] nop 
+[inst #294] nop 
+[inst #295] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010018
+[inst #296] nop 
+[inst #297] nop 
+[inst #298] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000009
+[inst #299] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000007
+[inst #300] nop 
+[inst #301] nop 
+[inst #302] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000001C
+[inst #303] nop 
+[inst #304] nop 
+[inst #305] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001001C
+[inst #306] nop 
+[inst #307] nop 
+[inst #308] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000006
+[inst #309] nop 
+[inst #310] nop 
+[inst #311] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000003
+[inst #312] nop 
+[inst #313] nop 
+[inst #314] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #315] nop 
+[inst #316] nop 
+[inst #317] bne $25,$0,4
+[inst #318] nop 
+[inst #319] nop 
+[inst #320] sw $15,0($13)
+Memory Write to Addr: 0x10010018 Val: 0x00000006
+[inst #321] sw $12,0($14)
+Memory Write to Addr: 0x1001001C Val: 0x00000009
+[inst #322] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000007
+[inst #323] j 4194396
+[inst #324] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #325] nop 
+[inst #326] nop 
+[inst #327] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #328] nop 
+[inst #329] nop 
+[inst #330] nop 
+[inst #331] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #332] nop 
+[inst #333] nop 
+[inst #334] beq $1,$0,34
+[inst #335] nop 
+[inst #336] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x0000001C
+[inst #337] nop 
+[inst #338] nop 
+[inst #339] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x1001001C
+[inst #340] nop 
+[inst #341] nop 
+[inst #342] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000009
+[inst #343] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #344] nop 
+[inst #345] nop 
+[inst #346] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000020
+[inst #347] nop 
+[inst #348] nop 
+[inst #349] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010020
+[inst #350] nop 
+[inst #351] nop 
+[inst #352] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000003
+[inst #353] nop 
+[inst #354] nop 
+[inst #355] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000006
+[inst #356] nop 
+[inst #357] nop 
+[inst #358] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #359] nop 
+[inst #360] nop 
+[inst #361] bne $25,$0,4
+[inst #362] nop 
+[inst #363] nop 
+[inst #364] sw $15,0($13)
+Memory Write to Addr: 0x1001001C Val: 0x00000003
+[inst #365] sw $12,0($14)
+Memory Write to Addr: 0x10010020 Val: 0x00000009
+[inst #366] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000008
+[inst #367] j 4194396
+[inst #368] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #369] nop 
+[inst #370] nop 
+[inst #371] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #372] nop 
+[inst #373] nop 
+[inst #374] nop 
+[inst #375] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #376] nop 
+[inst #377] nop 
+[inst #378] beq $1,$0,34
+[inst #379] nop 
+[inst #380] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000020
+[inst #381] nop 
+[inst #382] nop 
+[inst #383] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010020
+[inst #384] nop 
+[inst #385] nop 
+[inst #386] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000009
+[inst #387] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000009
+[inst #388] nop 
+[inst #389] nop 
+[inst #390] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000024
+[inst #391] nop 
+[inst #392] nop 
+[inst #393] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010024
+[inst #394] nop 
+[inst #395] nop 
+[inst #396] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000007
+[inst #397] nop 
+[inst #398] nop 
+[inst #399] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000002
+[inst #400] nop 
+[inst #401] nop 
+[inst #402] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #403] nop 
+[inst #404] nop 
+[inst #405] bne $25,$0,4
+[inst #406] nop 
+[inst #407] nop 
+[inst #408] sw $15,0($13)
+Memory Write to Addr: 0x10010020 Val: 0x00000007
+[inst #409] sw $12,0($14)
+Memory Write to Addr: 0x10010024 Val: 0x00000009
+[inst #410] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000009
+[inst #411] j 4194396
+[inst #412] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x0000000A
+[inst #413] nop 
+[inst #414] nop 
+[inst #415] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #416] nop 
+[inst #417] nop 
+[inst #418] nop 
+[inst #419] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #420] nop 
+[inst #421] nop 
+[inst #422] beq $1,$0,34
+[inst #423] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000001
+[inst #424] j 4194348
+[inst #425] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000001
+[inst #426] nop 
+[inst #427] nop 
+[inst #428] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #429] nop 
+[inst #430] nop 
+[inst #431] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #432] nop 
+[inst #433] nop 
+[inst #434] beq $1,$0,50
+[inst #435] nop 
+[inst #436] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #437] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #438] nop 
+[inst #439] nop 
+[inst #440] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #441] nop 
+[inst #442] nop 
+[inst #443] nop 
+[inst #444] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #445] nop 
+[inst #446] nop 
+[inst #447] beq $1,$0,34
+[inst #448] nop 
+[inst #449] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #450] nop 
+[inst #451] nop 
+[inst #452] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #453] nop 
+[inst #454] nop 
+[inst #455] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #456] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #457] nop 
+[inst #458] nop 
+[inst #459] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #460] nop 
+[inst #461] nop 
+[inst #462] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #463] nop 
+[inst #464] nop 
+[inst #465] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000005
+[inst #466] nop 
+[inst #467] nop 
+[inst #468] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFD
+[inst #469] nop 
+[inst #470] nop 
+[inst #471] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #472] nop 
+[inst #473] nop 
+[inst #474] bne $25,$0,4
+[inst #475] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #476] j 4194396
+[inst #477] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #478] nop 
+[inst #479] nop 
+[inst #480] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #481] nop 
+[inst #482] nop 
+[inst #483] nop 
+[inst #484] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #485] nop 
+[inst #486] nop 
+[inst #487] beq $1,$0,34
+[inst #488] nop 
+[inst #489] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #490] nop 
+[inst #491] nop 
+[inst #492] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010004
+[inst #493] nop 
+[inst #494] nop 
+[inst #495] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #496] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000002
+[inst #497] nop 
+[inst #498] nop 
+[inst #499] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #500] nop 
+[inst #501] nop 
+[inst #502] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010008
+[inst #503] nop 
+[inst #504] nop 
+[inst #505] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000004
+[inst #506] nop 
+[inst #507] nop 
+[inst #508] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000001
+[inst #509] nop 
+[inst #510] nop 
+[inst #511] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #512] nop 
+[inst #513] nop 
+[inst #514] bne $25,$0,4
+[inst #515] nop 
+[inst #516] nop 
+[inst #517] sw $15,0($13)
+Memory Write to Addr: 0x10010004 Val: 0x00000004
+[inst #518] sw $12,0($14)
+Memory Write to Addr: 0x10010008 Val: 0x00000005
+[inst #519] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000002
+[inst #520] j 4194396
+[inst #521] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #522] nop 
+[inst #523] nop 
+[inst #524] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #525] nop 
+[inst #526] nop 
+[inst #527] nop 
+[inst #528] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #529] nop 
+[inst #530] nop 
+[inst #531] beq $1,$0,34
+[inst #532] nop 
+[inst #533] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #534] nop 
+[inst #535] nop 
+[inst #536] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010008
+[inst #537] nop 
+[inst #538] nop 
+[inst #539] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #540] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000003
+[inst #541] nop 
+[inst #542] nop 
+[inst #543] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000000C
+[inst #544] nop 
+[inst #545] nop 
+[inst #546] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001000C
+[inst #547] nop 
+[inst #548] nop 
+[inst #549] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000001
+[inst #550] nop 
+[inst #551] nop 
+[inst #552] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000004
+[inst #553] nop 
+[inst #554] nop 
+[inst #555] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #556] nop 
+[inst #557] nop 
+[inst #558] bne $25,$0,4
+[inst #559] nop 
+[inst #560] nop 
+[inst #561] sw $15,0($13)
+Memory Write to Addr: 0x10010008 Val: 0x00000001
+[inst #562] sw $12,0($14)
+Memory Write to Addr: 0x1001000C Val: 0x00000005
+[inst #563] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000003
+[inst #564] j 4194396
+[inst #565] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #566] nop 
+[inst #567] nop 
+[inst #568] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #569] nop 
+[inst #570] nop 
+[inst #571] nop 
+[inst #572] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #573] nop 
+[inst #574] nop 
+[inst #575] beq $1,$0,34
+[inst #576] nop 
+[inst #577] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x0000000C
+[inst #578] nop 
+[inst #579] nop 
+[inst #580] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x1001000C
+[inst #581] nop 
+[inst #582] nop 
+[inst #583] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #584] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #585] nop 
+[inst #586] nop 
+[inst #587] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000010
+[inst #588] nop 
+[inst #589] nop 
+[inst #590] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010010
+[inst #591] nop 
+[inst #592] nop 
+[inst #593] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000008
+[inst #594] nop 
+[inst #595] nop 
+[inst #596] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFD
+[inst #597] nop 
+[inst #598] nop 
+[inst #599] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #600] nop 
+[inst #601] nop 
+[inst #602] bne $25,$0,4
+[inst #603] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000004
+[inst #604] j 4194396
+[inst #605] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #606] nop 
+[inst #607] nop 
+[inst #608] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #609] nop 
+[inst #610] nop 
+[inst #611] nop 
+[inst #612] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #613] nop 
+[inst #614] nop 
+[inst #615] beq $1,$0,34
+[inst #616] nop 
+[inst #617] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000010
+[inst #618] nop 
+[inst #619] nop 
+[inst #620] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010010
+[inst #621] nop 
+[inst #622] nop 
+[inst #623] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #624] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000005
+[inst #625] nop 
+[inst #626] nop 
+[inst #627] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000014
+[inst #628] nop 
+[inst #629] nop 
+[inst #630] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010014
+[inst #631] nop 
+[inst #632] nop 
+[inst #633] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000000
+[inst #634] nop 
+[inst #635] nop 
+[inst #636] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000008
+[inst #637] nop 
+[inst #638] nop 
+[inst #639] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #640] nop 
+[inst #641] nop 
+[inst #642] bne $25,$0,4
+[inst #643] nop 
+[inst #644] nop 
+[inst #645] sw $15,0($13)
+Memory Write to Addr: 0x10010010 Val: 0x00000000
+[inst #646] sw $12,0($14)
+Memory Write to Addr: 0x10010014 Val: 0x00000008
+[inst #647] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000005
+[inst #648] j 4194396
+[inst #649] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #650] nop 
+[inst #651] nop 
+[inst #652] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #653] nop 
+[inst #654] nop 
+[inst #655] nop 
+[inst #656] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #657] nop 
+[inst #658] nop 
+[inst #659] beq $1,$0,34
+[inst #660] nop 
+[inst #661] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000014
+[inst #662] nop 
+[inst #663] nop 
+[inst #664] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010014
+[inst #665] nop 
+[inst #666] nop 
+[inst #667] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #668] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000006
+[inst #669] nop 
+[inst #670] nop 
+[inst #671] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000018
+[inst #672] nop 
+[inst #673] nop 
+[inst #674] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010018
+[inst #675] nop 
+[inst #676] nop 
+[inst #677] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000006
+[inst #678] nop 
+[inst #679] nop 
+[inst #680] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000002
+[inst #681] nop 
+[inst #682] nop 
+[inst #683] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #684] nop 
+[inst #685] nop 
+[inst #686] bne $25,$0,4
+[inst #687] nop 
+[inst #688] nop 
+[inst #689] sw $15,0($13)
+Memory Write to Addr: 0x10010014 Val: 0x00000006
+[inst #690] sw $12,0($14)
+Memory Write to Addr: 0x10010018 Val: 0x00000008
+[inst #691] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000006
+[inst #692] j 4194396
+[inst #693] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #694] nop 
+[inst #695] nop 
+[inst #696] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #697] nop 
+[inst #698] nop 
+[inst #699] nop 
+[inst #700] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #701] nop 
+[inst #702] nop 
+[inst #703] beq $1,$0,34
+[inst #704] nop 
+[inst #705] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000018
+[inst #706] nop 
+[inst #707] nop 
+[inst #708] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010018
+[inst #709] nop 
+[inst #710] nop 
+[inst #711] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #712] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000007
+[inst #713] nop 
+[inst #714] nop 
+[inst #715] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000001C
+[inst #716] nop 
+[inst #717] nop 
+[inst #718] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001001C
+[inst #719] nop 
+[inst #720] nop 
+[inst #721] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000003
+[inst #722] nop 
+[inst #723] nop 
+[inst #724] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000005
+[inst #725] nop 
+[inst #726] nop 
+[inst #727] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #728] nop 
+[inst #729] nop 
+[inst #730] bne $25,$0,4
+[inst #731] nop 
+[inst #732] nop 
+[inst #733] sw $15,0($13)
+Memory Write to Addr: 0x10010018 Val: 0x00000003
+[inst #734] sw $12,0($14)
+Memory Write to Addr: 0x1001001C Val: 0x00000008
+[inst #735] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000007
+[inst #736] j 4194396
+[inst #737] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #738] nop 
+[inst #739] nop 
+[inst #740] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #741] nop 
+[inst #742] nop 
+[inst #743] nop 
+[inst #744] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #745] nop 
+[inst #746] nop 
+[inst #747] beq $1,$0,34
+[inst #748] nop 
+[inst #749] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x0000001C
+[inst #750] nop 
+[inst #751] nop 
+[inst #752] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x1001001C
+[inst #753] nop 
+[inst #754] nop 
+[inst #755] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #756] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #757] nop 
+[inst #758] nop 
+[inst #759] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000020
+[inst #760] nop 
+[inst #761] nop 
+[inst #762] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010020
+[inst #763] nop 
+[inst #764] nop 
+[inst #765] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000007
+[inst #766] nop 
+[inst #767] nop 
+[inst #768] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000001
+[inst #769] nop 
+[inst #770] nop 
+[inst #771] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #772] nop 
+[inst #773] nop 
+[inst #774] bne $25,$0,4
+[inst #775] nop 
+[inst #776] nop 
+[inst #777] sw $15,0($13)
+Memory Write to Addr: 0x1001001C Val: 0x00000007
+[inst #778] sw $12,0($14)
+Memory Write to Addr: 0x10010020 Val: 0x00000008
+[inst #779] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000008
+[inst #780] j 4194396
+[inst #781] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000009
+[inst #782] nop 
+[inst #783] nop 
+[inst #784] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #785] nop 
+[inst #786] nop 
+[inst #787] nop 
+[inst #788] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #789] nop 
+[inst #790] nop 
+[inst #791] beq $1,$0,34
+[inst #792] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000002
+[inst #793] j 4194348
+[inst #794] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000002
+[inst #795] nop 
+[inst #796] nop 
+[inst #797] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #798] nop 
+[inst #799] nop 
+[inst #800] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #801] nop 
+[inst #802] nop 
+[inst #803] beq $1,$0,50
+[inst #804] nop 
+[inst #805] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #806] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #807] nop 
+[inst #808] nop 
+[inst #809] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #810] nop 
+[inst #811] nop 
+[inst #812] nop 
+[inst #813] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #814] nop 
+[inst #815] nop 
+[inst #816] beq $1,$0,34
+[inst #817] nop 
+[inst #818] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #819] nop 
+[inst #820] nop 
+[inst #821] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #822] nop 
+[inst #823] nop 
+[inst #824] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #825] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #826] nop 
+[inst #827] nop 
+[inst #828] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #829] nop 
+[inst #830] nop 
+[inst #831] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #832] nop 
+[inst #833] nop 
+[inst #834] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000004
+[inst #835] nop 
+[inst #836] nop 
+[inst #837] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFE
+[inst #838] nop 
+[inst #839] nop 
+[inst #840] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #841] nop 
+[inst #842] nop 
+[inst #843] bne $25,$0,4
+[inst #844] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #845] j 4194396
+[inst #846] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #847] nop 
+[inst #848] nop 
+[inst #849] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #850] nop 
+[inst #851] nop 
+[inst #852] nop 
+[inst #853] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #854] nop 
+[inst #855] nop 
+[inst #856] beq $1,$0,34
+[inst #857] nop 
+[inst #858] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #859] nop 
+[inst #860] nop 
+[inst #861] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010004
+[inst #862] nop 
+[inst #863] nop 
+[inst #864] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000004
+[inst #865] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000002
+[inst #866] nop 
+[inst #867] nop 
+[inst #868] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #869] nop 
+[inst #870] nop 
+[inst #871] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010008
+[inst #872] nop 
+[inst #873] nop 
+[inst #874] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000001
+[inst #875] nop 
+[inst #876] nop 
+[inst #877] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000003
+[inst #878] nop 
+[inst #879] nop 
+[inst #880] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #881] nop 
+[inst #882] nop 
+[inst #883] bne $25,$0,4
+[inst #884] nop 
+[inst #885] nop 
+[inst #886] sw $15,0($13)
+Memory Write to Addr: 0x10010004 Val: 0x00000001
+[inst #887] sw $12,0($14)
+Memory Write to Addr: 0x10010008 Val: 0x00000004
+[inst #888] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000002
+[inst #889] j 4194396
+[inst #890] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #891] nop 
+[inst #892] nop 
+[inst #893] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #894] nop 
+[inst #895] nop 
+[inst #896] nop 
+[inst #897] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #898] nop 
+[inst #899] nop 
+[inst #900] beq $1,$0,34
+[inst #901] nop 
+[inst #902] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #903] nop 
+[inst #904] nop 
+[inst #905] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010008
+[inst #906] nop 
+[inst #907] nop 
+[inst #908] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000004
+[inst #909] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000003
+[inst #910] nop 
+[inst #911] nop 
+[inst #912] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000000C
+[inst #913] nop 
+[inst #914] nop 
+[inst #915] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001000C
+[inst #916] nop 
+[inst #917] nop 
+[inst #918] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000005
+[inst #919] nop 
+[inst #920] nop 
+[inst #921] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #922] nop 
+[inst #923] nop 
+[inst #924] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #925] nop 
+[inst #926] nop 
+[inst #927] bne $25,$0,4
+[inst #928] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000003
+[inst #929] j 4194396
+[inst #930] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #931] nop 
+[inst #932] nop 
+[inst #933] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #934] nop 
+[inst #935] nop 
+[inst #936] nop 
+[inst #937] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #938] nop 
+[inst #939] nop 
+[inst #940] beq $1,$0,34
+[inst #941] nop 
+[inst #942] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x0000000C
+[inst #943] nop 
+[inst #944] nop 
+[inst #945] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x1001000C
+[inst #946] nop 
+[inst #947] nop 
+[inst #948] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #949] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #950] nop 
+[inst #951] nop 
+[inst #952] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000010
+[inst #953] nop 
+[inst #954] nop 
+[inst #955] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010010
+[inst #956] nop 
+[inst #957] nop 
+[inst #958] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000000
+[inst #959] nop 
+[inst #960] nop 
+[inst #961] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000005
+[inst #962] nop 
+[inst #963] nop 
+[inst #964] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #965] nop 
+[inst #966] nop 
+[inst #967] bne $25,$0,4
+[inst #968] nop 
+[inst #969] nop 
+[inst #970] sw $15,0($13)
+Memory Write to Addr: 0x1001000C Val: 0x00000000
+[inst #971] sw $12,0($14)
+Memory Write to Addr: 0x10010010 Val: 0x00000005
+[inst #972] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000004
+[inst #973] j 4194396
+[inst #974] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #975] nop 
+[inst #976] nop 
+[inst #977] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #978] nop 
+[inst #979] nop 
+[inst #980] nop 
+[inst #981] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #982] nop 
+[inst #983] nop 
+[inst #984] beq $1,$0,34
+[inst #985] nop 
+[inst #986] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000010
+[inst #987] nop 
+[inst #988] nop 
+[inst #989] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010010
+[inst #990] nop 
+[inst #991] nop 
+[inst #992] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #993] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000005
+[inst #994] nop 
+[inst #995] nop 
+[inst #996] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000014
+[inst #997] nop 
+[inst #998] nop 
+[inst #999] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010014
+[inst #1000] nop 
+[inst #1001] nop 
+[inst #1002] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000006
+[inst #1003] nop 
+[inst #1004] nop 
+[inst #1005] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1006] nop 
+[inst #1007] nop 
+[inst #1008] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1009] nop 
+[inst #1010] nop 
+[inst #1011] bne $25,$0,4
+[inst #1012] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000005
+[inst #1013] j 4194396
+[inst #1014] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #1015] nop 
+[inst #1016] nop 
+[inst #1017] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1018] nop 
+[inst #1019] nop 
+[inst #1020] nop 
+[inst #1021] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1022] nop 
+[inst #1023] nop 
+[inst #1024] beq $1,$0,34
+[inst #1025] nop 
+[inst #1026] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000014
+[inst #1027] nop 
+[inst #1028] nop 
+[inst #1029] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010014
+[inst #1030] nop 
+[inst #1031] nop 
+[inst #1032] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000006
+[inst #1033] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000006
+[inst #1034] nop 
+[inst #1035] nop 
+[inst #1036] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000018
+[inst #1037] nop 
+[inst #1038] nop 
+[inst #1039] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010018
+[inst #1040] nop 
+[inst #1041] nop 
+[inst #1042] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000003
+[inst #1043] nop 
+[inst #1044] nop 
+[inst #1045] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000003
+[inst #1046] nop 
+[inst #1047] nop 
+[inst #1048] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #1049] nop 
+[inst #1050] nop 
+[inst #1051] bne $25,$0,4
+[inst #1052] nop 
+[inst #1053] nop 
+[inst #1054] sw $15,0($13)
+Memory Write to Addr: 0x10010014 Val: 0x00000003
+[inst #1055] sw $12,0($14)
+Memory Write to Addr: 0x10010018 Val: 0x00000006
+[inst #1056] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000006
+[inst #1057] j 4194396
+[inst #1058] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #1059] nop 
+[inst #1060] nop 
+[inst #1061] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1062] nop 
+[inst #1063] nop 
+[inst #1064] nop 
+[inst #1065] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1066] nop 
+[inst #1067] nop 
+[inst #1068] beq $1,$0,34
+[inst #1069] nop 
+[inst #1070] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000018
+[inst #1071] nop 
+[inst #1072] nop 
+[inst #1073] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010018
+[inst #1074] nop 
+[inst #1075] nop 
+[inst #1076] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000006
+[inst #1077] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000007
+[inst #1078] nop 
+[inst #1079] nop 
+[inst #1080] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000001C
+[inst #1081] nop 
+[inst #1082] nop 
+[inst #1083] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001001C
+[inst #1084] nop 
+[inst #1085] nop 
+[inst #1086] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000007
+[inst #1087] nop 
+[inst #1088] nop 
+[inst #1089] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1090] nop 
+[inst #1091] nop 
+[inst #1092] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1093] nop 
+[inst #1094] nop 
+[inst #1095] bne $25,$0,4
+[inst #1096] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000007
+[inst #1097] j 4194396
+[inst #1098] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000008
+[inst #1099] nop 
+[inst #1100] nop 
+[inst #1101] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1102] nop 
+[inst #1103] nop 
+[inst #1104] nop 
+[inst #1105] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #1106] nop 
+[inst #1107] nop 
+[inst #1108] beq $1,$0,34
+[inst #1109] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000003
+[inst #1110] j 4194348
+[inst #1111] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000003
+[inst #1112] nop 
+[inst #1113] nop 
+[inst #1114] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #1115] nop 
+[inst #1116] nop 
+[inst #1117] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1118] nop 
+[inst #1119] nop 
+[inst #1120] beq $1,$0,50
+[inst #1121] nop 
+[inst #1122] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #1123] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1124] nop 
+[inst #1125] nop 
+[inst #1126] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1127] nop 
+[inst #1128] nop 
+[inst #1129] nop 
+[inst #1130] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1131] nop 
+[inst #1132] nop 
+[inst #1133] beq $1,$0,34
+[inst #1134] nop 
+[inst #1135] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #1136] nop 
+[inst #1137] nop 
+[inst #1138] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #1139] nop 
+[inst #1140] nop 
+[inst #1141] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #1142] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #1143] nop 
+[inst #1144] nop 
+[inst #1145] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #1146] nop 
+[inst #1147] nop 
+[inst #1148] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #1149] nop 
+[inst #1150] nop 
+[inst #1151] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000001
+[inst #1152] nop 
+[inst #1153] nop 
+[inst #1154] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000001
+[inst #1155] nop 
+[inst #1156] nop 
+[inst #1157] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #1158] nop 
+[inst #1159] nop 
+[inst #1160] bne $25,$0,4
+[inst #1161] nop 
+[inst #1162] nop 
+[inst #1163] sw $15,0($13)
+Memory Write to Addr: 0x10010000 Val: 0x00000001
+[inst #1164] sw $12,0($14)
+Memory Write to Addr: 0x10010004 Val: 0x00000002
+[inst #1165] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #1166] j 4194396
+[inst #1167] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1168] nop 
+[inst #1169] nop 
+[inst #1170] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1171] nop 
+[inst #1172] nop 
+[inst #1173] nop 
+[inst #1174] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1175] nop 
+[inst #1176] nop 
+[inst #1177] beq $1,$0,34
+[inst #1178] nop 
+[inst #1179] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #1180] nop 
+[inst #1181] nop 
+[inst #1182] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010004
+[inst #1183] nop 
+[inst #1184] nop 
+[inst #1185] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #1186] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000002
+[inst #1187] nop 
+[inst #1188] nop 
+[inst #1189] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #1190] nop 
+[inst #1191] nop 
+[inst #1192] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010008
+[inst #1193] nop 
+[inst #1194] nop 
+[inst #1195] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000004
+[inst #1196] nop 
+[inst #1197] nop 
+[inst #1198] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFE
+[inst #1199] nop 
+[inst #1200] nop 
+[inst #1201] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1202] nop 
+[inst #1203] nop 
+[inst #1204] bne $25,$0,4
+[inst #1205] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000002
+[inst #1206] j 4194396
+[inst #1207] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1208] nop 
+[inst #1209] nop 
+[inst #1210] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1211] nop 
+[inst #1212] nop 
+[inst #1213] nop 
+[inst #1214] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1215] nop 
+[inst #1216] nop 
+[inst #1217] beq $1,$0,34
+[inst #1218] nop 
+[inst #1219] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #1220] nop 
+[inst #1221] nop 
+[inst #1222] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010008
+[inst #1223] nop 
+[inst #1224] nop 
+[inst #1225] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000004
+[inst #1226] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000003
+[inst #1227] nop 
+[inst #1228] nop 
+[inst #1229] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000000C
+[inst #1230] nop 
+[inst #1231] nop 
+[inst #1232] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001000C
+[inst #1233] nop 
+[inst #1234] nop 
+[inst #1235] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000000
+[inst #1236] nop 
+[inst #1237] nop 
+[inst #1238] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000004
+[inst #1239] nop 
+[inst #1240] nop 
+[inst #1241] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #1242] nop 
+[inst #1243] nop 
+[inst #1244] bne $25,$0,4
+[inst #1245] nop 
+[inst #1246] nop 
+[inst #1247] sw $15,0($13)
+Memory Write to Addr: 0x10010008 Val: 0x00000000
+[inst #1248] sw $12,0($14)
+Memory Write to Addr: 0x1001000C Val: 0x00000004
+[inst #1249] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000003
+[inst #1250] j 4194396
+[inst #1251] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1252] nop 
+[inst #1253] nop 
+[inst #1254] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1255] nop 
+[inst #1256] nop 
+[inst #1257] nop 
+[inst #1258] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1259] nop 
+[inst #1260] nop 
+[inst #1261] beq $1,$0,34
+[inst #1262] nop 
+[inst #1263] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x0000000C
+[inst #1264] nop 
+[inst #1265] nop 
+[inst #1266] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x1001000C
+[inst #1267] nop 
+[inst #1268] nop 
+[inst #1269] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000004
+[inst #1270] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #1271] nop 
+[inst #1272] nop 
+[inst #1273] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000010
+[inst #1274] nop 
+[inst #1275] nop 
+[inst #1276] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010010
+[inst #1277] nop 
+[inst #1278] nop 
+[inst #1279] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000005
+[inst #1280] nop 
+[inst #1281] nop 
+[inst #1282] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1283] nop 
+[inst #1284] nop 
+[inst #1285] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1286] nop 
+[inst #1287] nop 
+[inst #1288] bne $25,$0,4
+[inst #1289] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000004
+[inst #1290] j 4194396
+[inst #1291] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1292] nop 
+[inst #1293] nop 
+[inst #1294] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1295] nop 
+[inst #1296] nop 
+[inst #1297] nop 
+[inst #1298] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1299] nop 
+[inst #1300] nop 
+[inst #1301] beq $1,$0,34
+[inst #1302] nop 
+[inst #1303] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000010
+[inst #1304] nop 
+[inst #1305] nop 
+[inst #1306] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010010
+[inst #1307] nop 
+[inst #1308] nop 
+[inst #1309] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #1310] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000005
+[inst #1311] nop 
+[inst #1312] nop 
+[inst #1313] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000014
+[inst #1314] nop 
+[inst #1315] nop 
+[inst #1316] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010014
+[inst #1317] nop 
+[inst #1318] nop 
+[inst #1319] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000003
+[inst #1320] nop 
+[inst #1321] nop 
+[inst #1322] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000002
+[inst #1323] nop 
+[inst #1324] nop 
+[inst #1325] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #1326] nop 
+[inst #1327] nop 
+[inst #1328] bne $25,$0,4
+[inst #1329] nop 
+[inst #1330] nop 
+[inst #1331] sw $15,0($13)
+Memory Write to Addr: 0x10010010 Val: 0x00000003
+[inst #1332] sw $12,0($14)
+Memory Write to Addr: 0x10010014 Val: 0x00000005
+[inst #1333] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000005
+[inst #1334] j 4194396
+[inst #1335] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1336] nop 
+[inst #1337] nop 
+[inst #1338] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1339] nop 
+[inst #1340] nop 
+[inst #1341] nop 
+[inst #1342] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1343] nop 
+[inst #1344] nop 
+[inst #1345] beq $1,$0,34
+[inst #1346] nop 
+[inst #1347] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000014
+[inst #1348] nop 
+[inst #1349] nop 
+[inst #1350] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010014
+[inst #1351] nop 
+[inst #1352] nop 
+[inst #1353] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000005
+[inst #1354] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000006
+[inst #1355] nop 
+[inst #1356] nop 
+[inst #1357] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000018
+[inst #1358] nop 
+[inst #1359] nop 
+[inst #1360] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010018
+[inst #1361] nop 
+[inst #1362] nop 
+[inst #1363] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000006
+[inst #1364] nop 
+[inst #1365] nop 
+[inst #1366] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1367] nop 
+[inst #1368] nop 
+[inst #1369] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1370] nop 
+[inst #1371] nop 
+[inst #1372] bne $25,$0,4
+[inst #1373] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000006
+[inst #1374] j 4194396
+[inst #1375] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000007
+[inst #1376] nop 
+[inst #1377] nop 
+[inst #1378] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1379] nop 
+[inst #1380] nop 
+[inst #1381] nop 
+[inst #1382] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #1383] nop 
+[inst #1384] nop 
+[inst #1385] beq $1,$0,34
+[inst #1386] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000004
+[inst #1387] j 4194348
+[inst #1388] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000004
+[inst #1389] nop 
+[inst #1390] nop 
+[inst #1391] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #1392] nop 
+[inst #1393] nop 
+[inst #1394] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1395] nop 
+[inst #1396] nop 
+[inst #1397] beq $1,$0,50
+[inst #1398] nop 
+[inst #1399] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #1400] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1401] nop 
+[inst #1402] nop 
+[inst #1403] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1404] nop 
+[inst #1405] nop 
+[inst #1406] nop 
+[inst #1407] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1408] nop 
+[inst #1409] nop 
+[inst #1410] beq $1,$0,34
+[inst #1411] nop 
+[inst #1412] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #1413] nop 
+[inst #1414] nop 
+[inst #1415] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #1416] nop 
+[inst #1417] nop 
+[inst #1418] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000001
+[inst #1419] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #1420] nop 
+[inst #1421] nop 
+[inst #1422] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #1423] nop 
+[inst #1424] nop 
+[inst #1425] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #1426] nop 
+[inst #1427] nop 
+[inst #1428] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000002
+[inst #1429] nop 
+[inst #1430] nop 
+[inst #1431] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1432] nop 
+[inst #1433] nop 
+[inst #1434] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1435] nop 
+[inst #1436] nop 
+[inst #1437] bne $25,$0,4
+[inst #1438] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #1439] j 4194396
+[inst #1440] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1441] nop 
+[inst #1442] nop 
+[inst #1443] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1444] nop 
+[inst #1445] nop 
+[inst #1446] nop 
+[inst #1447] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1448] nop 
+[inst #1449] nop 
+[inst #1450] beq $1,$0,34
+[inst #1451] nop 
+[inst #1452] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #1453] nop 
+[inst #1454] nop 
+[inst #1455] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010004
+[inst #1456] nop 
+[inst #1457] nop 
+[inst #1458] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #1459] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000002
+[inst #1460] nop 
+[inst #1461] nop 
+[inst #1462] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #1463] nop 
+[inst #1464] nop 
+[inst #1465] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010008
+[inst #1466] nop 
+[inst #1467] nop 
+[inst #1468] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000000
+[inst #1469] nop 
+[inst #1470] nop 
+[inst #1471] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000002
+[inst #1472] nop 
+[inst #1473] nop 
+[inst #1474] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #1475] nop 
+[inst #1476] nop 
+[inst #1477] bne $25,$0,4
+[inst #1478] nop 
+[inst #1479] nop 
+[inst #1480] sw $15,0($13)
+Memory Write to Addr: 0x10010004 Val: 0x00000000
+[inst #1481] sw $12,0($14)
+Memory Write to Addr: 0x10010008 Val: 0x00000002
+[inst #1482] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000002
+[inst #1483] j 4194396
+[inst #1484] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1485] nop 
+[inst #1486] nop 
+[inst #1487] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1488] nop 
+[inst #1489] nop 
+[inst #1490] nop 
+[inst #1491] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1492] nop 
+[inst #1493] nop 
+[inst #1494] beq $1,$0,34
+[inst #1495] nop 
+[inst #1496] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #1497] nop 
+[inst #1498] nop 
+[inst #1499] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010008
+[inst #1500] nop 
+[inst #1501] nop 
+[inst #1502] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #1503] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000003
+[inst #1504] nop 
+[inst #1505] nop 
+[inst #1506] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000000C
+[inst #1507] nop 
+[inst #1508] nop 
+[inst #1509] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001000C
+[inst #1510] nop 
+[inst #1511] nop 
+[inst #1512] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000004
+[inst #1513] nop 
+[inst #1514] nop 
+[inst #1515] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFE
+[inst #1516] nop 
+[inst #1517] nop 
+[inst #1518] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1519] nop 
+[inst #1520] nop 
+[inst #1521] bne $25,$0,4
+[inst #1522] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000003
+[inst #1523] j 4194396
+[inst #1524] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1525] nop 
+[inst #1526] nop 
+[inst #1527] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1528] nop 
+[inst #1529] nop 
+[inst #1530] nop 
+[inst #1531] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1532] nop 
+[inst #1533] nop 
+[inst #1534] beq $1,$0,34
+[inst #1535] nop 
+[inst #1536] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x0000000C
+[inst #1537] nop 
+[inst #1538] nop 
+[inst #1539] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x1001000C
+[inst #1540] nop 
+[inst #1541] nop 
+[inst #1542] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000004
+[inst #1543] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #1544] nop 
+[inst #1545] nop 
+[inst #1546] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000010
+[inst #1547] nop 
+[inst #1548] nop 
+[inst #1549] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010010
+[inst #1550] nop 
+[inst #1551] nop 
+[inst #1552] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000003
+[inst #1553] nop 
+[inst #1554] nop 
+[inst #1555] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000001
+[inst #1556] nop 
+[inst #1557] nop 
+[inst #1558] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #1559] nop 
+[inst #1560] nop 
+[inst #1561] bne $25,$0,4
+[inst #1562] nop 
+[inst #1563] nop 
+[inst #1564] sw $15,0($13)
+Memory Write to Addr: 0x1001000C Val: 0x00000003
+[inst #1565] sw $12,0($14)
+Memory Write to Addr: 0x10010010 Val: 0x00000004
+[inst #1566] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000004
+[inst #1567] j 4194396
+[inst #1568] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1569] nop 
+[inst #1570] nop 
+[inst #1571] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1572] nop 
+[inst #1573] nop 
+[inst #1574] nop 
+[inst #1575] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1576] nop 
+[inst #1577] nop 
+[inst #1578] beq $1,$0,34
+[inst #1579] nop 
+[inst #1580] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000010
+[inst #1581] nop 
+[inst #1582] nop 
+[inst #1583] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010010
+[inst #1584] nop 
+[inst #1585] nop 
+[inst #1586] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000004
+[inst #1587] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000005
+[inst #1588] nop 
+[inst #1589] nop 
+[inst #1590] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000014
+[inst #1591] nop 
+[inst #1592] nop 
+[inst #1593] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010014
+[inst #1594] nop 
+[inst #1595] nop 
+[inst #1596] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000005
+[inst #1597] nop 
+[inst #1598] nop 
+[inst #1599] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1600] nop 
+[inst #1601] nop 
+[inst #1602] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1603] nop 
+[inst #1604] nop 
+[inst #1605] bne $25,$0,4
+[inst #1606] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000005
+[inst #1607] j 4194396
+[inst #1608] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000006
+[inst #1609] nop 
+[inst #1610] nop 
+[inst #1611] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1612] nop 
+[inst #1613] nop 
+[inst #1614] nop 
+[inst #1615] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #1616] nop 
+[inst #1617] nop 
+[inst #1618] beq $1,$0,34
+[inst #1619] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000005
+[inst #1620] j 4194348
+[inst #1621] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000005
+[inst #1622] nop 
+[inst #1623] nop 
+[inst #1624] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #1625] nop 
+[inst #1626] nop 
+[inst #1627] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1628] nop 
+[inst #1629] nop 
+[inst #1630] beq $1,$0,50
+[inst #1631] nop 
+[inst #1632] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #1633] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1634] nop 
+[inst #1635] nop 
+[inst #1636] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1637] nop 
+[inst #1638] nop 
+[inst #1639] nop 
+[inst #1640] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1641] nop 
+[inst #1642] nop 
+[inst #1643] beq $1,$0,34
+[inst #1644] nop 
+[inst #1645] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #1646] nop 
+[inst #1647] nop 
+[inst #1648] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #1649] nop 
+[inst #1650] nop 
+[inst #1651] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000001
+[inst #1652] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #1653] nop 
+[inst #1654] nop 
+[inst #1655] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #1656] nop 
+[inst #1657] nop 
+[inst #1658] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #1659] nop 
+[inst #1660] nop 
+[inst #1661] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000000
+[inst #1662] nop 
+[inst #1663] nop 
+[inst #1664] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0x00000001
+[inst #1665] nop 
+[inst #1666] nop 
+[inst #1667] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000000
+[inst #1668] nop 
+[inst #1669] nop 
+[inst #1670] bne $25,$0,4
+[inst #1671] nop 
+[inst #1672] nop 
+[inst #1673] sw $15,0($13)
+Memory Write to Addr: 0x10010000 Val: 0x00000000
+[inst #1674] sw $12,0($14)
+Memory Write to Addr: 0x10010004 Val: 0x00000001
+[inst #1675] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #1676] j 4194396
+[inst #1677] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1678] nop 
+[inst #1679] nop 
+[inst #1680] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1681] nop 
+[inst #1682] nop 
+[inst #1683] nop 
+[inst #1684] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1685] nop 
+[inst #1686] nop 
+[inst #1687] beq $1,$0,34
+[inst #1688] nop 
+[inst #1689] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #1690] nop 
+[inst #1691] nop 
+[inst #1692] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010004
+[inst #1693] nop 
+[inst #1694] nop 
+[inst #1695] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000001
+[inst #1696] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000002
+[inst #1697] nop 
+[inst #1698] nop 
+[inst #1699] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #1700] nop 
+[inst #1701] nop 
+[inst #1702] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010008
+[inst #1703] nop 
+[inst #1704] nop 
+[inst #1705] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000002
+[inst #1706] nop 
+[inst #1707] nop 
+[inst #1708] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1709] nop 
+[inst #1710] nop 
+[inst #1711] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1712] nop 
+[inst #1713] nop 
+[inst #1714] bne $25,$0,4
+[inst #1715] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000002
+[inst #1716] j 4194396
+[inst #1717] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1718] nop 
+[inst #1719] nop 
+[inst #1720] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1721] nop 
+[inst #1722] nop 
+[inst #1723] nop 
+[inst #1724] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1725] nop 
+[inst #1726] nop 
+[inst #1727] beq $1,$0,34
+[inst #1728] nop 
+[inst #1729] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #1730] nop 
+[inst #1731] nop 
+[inst #1732] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010008
+[inst #1733] nop 
+[inst #1734] nop 
+[inst #1735] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #1736] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000003
+[inst #1737] nop 
+[inst #1738] nop 
+[inst #1739] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000000C
+[inst #1740] nop 
+[inst #1741] nop 
+[inst #1742] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001000C
+[inst #1743] nop 
+[inst #1744] nop 
+[inst #1745] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000003
+[inst #1746] nop 
+[inst #1747] nop 
+[inst #1748] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1749] nop 
+[inst #1750] nop 
+[inst #1751] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1752] nop 
+[inst #1753] nop 
+[inst #1754] bne $25,$0,4
+[inst #1755] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000003
+[inst #1756] j 4194396
+[inst #1757] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1758] nop 
+[inst #1759] nop 
+[inst #1760] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1761] nop 
+[inst #1762] nop 
+[inst #1763] nop 
+[inst #1764] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1765] nop 
+[inst #1766] nop 
+[inst #1767] beq $1,$0,34
+[inst #1768] nop 
+[inst #1769] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x0000000C
+[inst #1770] nop 
+[inst #1771] nop 
+[inst #1772] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x1001000C
+[inst #1773] nop 
+[inst #1774] nop 
+[inst #1775] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000003
+[inst #1776] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #1777] nop 
+[inst #1778] nop 
+[inst #1779] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000010
+[inst #1780] nop 
+[inst #1781] nop 
+[inst #1782] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010010
+[inst #1783] nop 
+[inst #1784] nop 
+[inst #1785] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000004
+[inst #1786] nop 
+[inst #1787] nop 
+[inst #1788] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1789] nop 
+[inst #1790] nop 
+[inst #1791] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1792] nop 
+[inst #1793] nop 
+[inst #1794] bne $25,$0,4
+[inst #1795] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000004
+[inst #1796] j 4194396
+[inst #1797] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000005
+[inst #1798] nop 
+[inst #1799] nop 
+[inst #1800] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1801] nop 
+[inst #1802] nop 
+[inst #1803] nop 
+[inst #1804] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #1805] nop 
+[inst #1806] nop 
+[inst #1807] beq $1,$0,34
+[inst #1808] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000006
+[inst #1809] j 4194348
+[inst #1810] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000006
+[inst #1811] nop 
+[inst #1812] nop 
+[inst #1813] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #1814] nop 
+[inst #1815] nop 
+[inst #1816] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1817] nop 
+[inst #1818] nop 
+[inst #1819] beq $1,$0,50
+[inst #1820] nop 
+[inst #1821] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #1822] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1823] nop 
+[inst #1824] nop 
+[inst #1825] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000003
+[inst #1826] nop 
+[inst #1827] nop 
+[inst #1828] nop 
+[inst #1829] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1830] nop 
+[inst #1831] nop 
+[inst #1832] beq $1,$0,34
+[inst #1833] nop 
+[inst #1834] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #1835] nop 
+[inst #1836] nop 
+[inst #1837] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #1838] nop 
+[inst #1839] nop 
+[inst #1840] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #1841] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #1842] nop 
+[inst #1843] nop 
+[inst #1844] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #1845] nop 
+[inst #1846] nop 
+[inst #1847] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #1848] nop 
+[inst #1849] nop 
+[inst #1850] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000001
+[inst #1851] nop 
+[inst #1852] nop 
+[inst #1853] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1854] nop 
+[inst #1855] nop 
+[inst #1856] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1857] nop 
+[inst #1858] nop 
+[inst #1859] bne $25,$0,4
+[inst #1860] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #1861] j 4194396
+[inst #1862] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1863] nop 
+[inst #1864] nop 
+[inst #1865] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000003
+[inst #1866] nop 
+[inst #1867] nop 
+[inst #1868] nop 
+[inst #1869] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1870] nop 
+[inst #1871] nop 
+[inst #1872] beq $1,$0,34
+[inst #1873] nop 
+[inst #1874] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #1875] nop 
+[inst #1876] nop 
+[inst #1877] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010004
+[inst #1878] nop 
+[inst #1879] nop 
+[inst #1880] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000001
+[inst #1881] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000002
+[inst #1882] nop 
+[inst #1883] nop 
+[inst #1884] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #1885] nop 
+[inst #1886] nop 
+[inst #1887] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010008
+[inst #1888] nop 
+[inst #1889] nop 
+[inst #1890] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000002
+[inst #1891] nop 
+[inst #1892] nop 
+[inst #1893] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1894] nop 
+[inst #1895] nop 
+[inst #1896] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1897] nop 
+[inst #1898] nop 
+[inst #1899] bne $25,$0,4
+[inst #1900] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000002
+[inst #1901] j 4194396
+[inst #1902] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1903] nop 
+[inst #1904] nop 
+[inst #1905] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000003
+[inst #1906] nop 
+[inst #1907] nop 
+[inst #1908] nop 
+[inst #1909] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1910] nop 
+[inst #1911] nop 
+[inst #1912] beq $1,$0,34
+[inst #1913] nop 
+[inst #1914] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000008
+[inst #1915] nop 
+[inst #1916] nop 
+[inst #1917] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010008
+[inst #1918] nop 
+[inst #1919] nop 
+[inst #1920] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000002
+[inst #1921] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000003
+[inst #1922] nop 
+[inst #1923] nop 
+[inst #1924] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x0000000C
+[inst #1925] nop 
+[inst #1926] nop 
+[inst #1927] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x1001000C
+[inst #1928] nop 
+[inst #1929] nop 
+[inst #1930] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000003
+[inst #1931] nop 
+[inst #1932] nop 
+[inst #1933] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1934] nop 
+[inst #1935] nop 
+[inst #1936] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #1937] nop 
+[inst #1938] nop 
+[inst #1939] bne $25,$0,4
+[inst #1940] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000003
+[inst #1941] j 4194396
+[inst #1942] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000004
+[inst #1943] nop 
+[inst #1944] nop 
+[inst #1945] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000003
+[inst #1946] nop 
+[inst #1947] nop 
+[inst #1948] nop 
+[inst #1949] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #1950] nop 
+[inst #1951] nop 
+[inst #1952] beq $1,$0,34
+[inst #1953] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000007
+[inst #1954] j 4194348
+[inst #1955] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000007
+[inst #1956] nop 
+[inst #1957] nop 
+[inst #1958] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #1959] nop 
+[inst #1960] nop 
+[inst #1961] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1962] nop 
+[inst #1963] nop 
+[inst #1964] beq $1,$0,50
+[inst #1965] nop 
+[inst #1966] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #1967] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000003
+[inst #1968] nop 
+[inst #1969] nop 
+[inst #1970] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000002
+[inst #1971] nop 
+[inst #1972] nop 
+[inst #1973] nop 
+[inst #1974] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #1975] nop 
+[inst #1976] nop 
+[inst #1977] beq $1,$0,34
+[inst #1978] nop 
+[inst #1979] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #1980] nop 
+[inst #1981] nop 
+[inst #1982] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #1983] nop 
+[inst #1984] nop 
+[inst #1985] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #1986] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #1987] nop 
+[inst #1988] nop 
+[inst #1989] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #1990] nop 
+[inst #1991] nop 
+[inst #1992] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #1993] nop 
+[inst #1994] nop 
+[inst #1995] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000001
+[inst #1996] nop 
+[inst #1997] nop 
+[inst #1998] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #1999] nop 
+[inst #2000] nop 
+[inst #2001] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #2002] nop 
+[inst #2003] nop 
+[inst #2004] bne $25,$0,4
+[inst #2005] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #2006] j 4194396
+[inst #2007] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000003
+[inst #2008] nop 
+[inst #2009] nop 
+[inst #2010] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000002
+[inst #2011] nop 
+[inst #2012] nop 
+[inst #2013] nop 
+[inst #2014] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2015] nop 
+[inst #2016] nop 
+[inst #2017] beq $1,$0,34
+[inst #2018] nop 
+[inst #2019] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000004
+[inst #2020] nop 
+[inst #2021] nop 
+[inst #2022] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010004
+[inst #2023] nop 
+[inst #2024] nop 
+[inst #2025] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000001
+[inst #2026] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000002
+[inst #2027] nop 
+[inst #2028] nop 
+[inst #2029] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000008
+[inst #2030] nop 
+[inst #2031] nop 
+[inst #2032] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010008
+[inst #2033] nop 
+[inst #2034] nop 
+[inst #2035] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000002
+[inst #2036] nop 
+[inst #2037] nop 
+[inst #2038] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #2039] nop 
+[inst #2040] nop 
+[inst #2041] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #2042] nop 
+[inst #2043] nop 
+[inst #2044] bne $25,$0,4
+[inst #2045] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000002
+[inst #2046] j 4194396
+[inst #2047] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000003
+[inst #2048] nop 
+[inst #2049] nop 
+[inst #2050] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000002
+[inst #2051] nop 
+[inst #2052] nop 
+[inst #2053] nop 
+[inst #2054] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #2055] nop 
+[inst #2056] nop 
+[inst #2057] beq $1,$0,34
+[inst #2058] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000008
+[inst #2059] j 4194348
+[inst #2060] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000008
+[inst #2061] nop 
+[inst #2062] nop 
+[inst #2063] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #2064] nop 
+[inst #2065] nop 
+[inst #2066] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2067] nop 
+[inst #2068] nop 
+[inst #2069] beq $1,$0,50
+[inst #2070] nop 
+[inst #2071] addi $18,$0,0
+Register Write to Reg: 0x12 Val: 0x00000000
+[inst #2072] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000002
+[inst #2073] nop 
+[inst #2074] nop 
+[inst #2075] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000001
+[inst #2076] nop 
+[inst #2077] nop 
+[inst #2078] nop 
+[inst #2079] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2080] nop 
+[inst #2081] nop 
+[inst #2082] beq $1,$0,34
+[inst #2083] nop 
+[inst #2084] sll $13,$18,2
+Register Write to Reg: 0x0D Val: 0x00000000
+[inst #2085] nop 
+[inst #2086] nop 
+[inst #2087] add $13,$13,$16
+Register Write to Reg: 0x0D Val: 0x10010000
+[inst #2088] nop 
+[inst #2089] nop 
+[inst #2090] lw $12,0($13)
+Register Write to Reg: 0x0C Val: 0x00000000
+[inst #2091] addi $14,$18,1
+Register Write to Reg: 0x0E Val: 0x00000001
+[inst #2092] nop 
+[inst #2093] nop 
+[inst #2094] sll $14,$14,2
+Register Write to Reg: 0x0E Val: 0x00000004
+[inst #2095] nop 
+[inst #2096] nop 
+[inst #2097] add $14,$14,$16
+Register Write to Reg: 0x0E Val: 0x10010004
+[inst #2098] nop 
+[inst #2099] nop 
+[inst #2100] lw $15,0($14)
+Register Write to Reg: 0x0F Val: 0x00000001
+[inst #2101] nop 
+[inst #2102] nop 
+[inst #2103] sub $24,$12,$15
+Register Write to Reg: 0x18 Val: 0xFFFFFFFF
+[inst #2104] nop 
+[inst #2105] nop 
+[inst #2106] slti $25,$24,1
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #2107] nop 
+[inst #2108] nop 
+[inst #2109] bne $25,$0,4
+[inst #2110] addi $18,$18,1
+Register Write to Reg: 0x12 Val: 0x00000001
+[inst #2111] j 4194396
+[inst #2112] sub $11,$8,$17
+Register Write to Reg: 0x0B Val: 0x00000002
+[inst #2113] nop 
+[inst #2114] nop 
+[inst #2115] addi $11,$11,-1
+Register Write to Reg: 0x0B Val: 0x00000001
+[inst #2116] nop 
+[inst #2117] nop 
+[inst #2118] nop 
+[inst #2119] slt $1,$18,$11
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #2120] nop 
+[inst #2121] nop 
+[inst #2122] beq $1,$0,34
+[inst #2123] addi $17,$17,1
+Register Write to Reg: 0x11 Val: 0x00000009
+[inst #2124] j 4194348
+[inst #2125] add $9,$17,$0
+Register Write to Reg: 0x09 Val: 0x00000009
+[inst #2126] nop 
+[inst #2127] nop 
+[inst #2128] addi $10,$8,-1
+Register Write to Reg: 0x0A Val: 0x00000009
+[inst #2129] nop 
+[inst #2130] nop 
+[inst #2131] slt $1,$9,$10
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #2132] nop 
+[inst #2133] nop 
+[inst #2134] beq $1,$0,50
+[inst #2135] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #2136] nop 
+[inst #2137] nop 
+[inst #2138] ori $4,$1,0
+Register Write to Reg: 0x04 Val: 0x10010000
+[inst #2139] addiu $5,$0,10
+Register Write to Reg: 0x05 Val: 0x0000000A
+[inst #2140] jal 4194632
+Register Write to Reg: 0x1F Val: 0x00400134
+[inst #2141] lui $1,32767
+Register Write to Reg: 0x01 Val: 0x7FFF0000
+[inst #2142] nop 
+[inst #2143] nop 
+[inst #2144] ori $29,$1,65524
+Register Write to Reg: 0x1D Val: 0x7FFFFFF4
+[inst #2145] nop 
+[inst #2146] nop 
+[inst #2147] sw $31,4($29)
+Memory Write to Addr: 0x7FFFFFF8 Val: 0x00400134
+[inst #2148] sw $16,0($29)
+Memory Write to Addr: 0x7FFFFFF4 Val: 0x10010000
+[inst #2149] nop 
+[inst #2150] nop 
+[inst #2151] addu $16,$0,$4
+Register Write to Reg: 0x10 Val: 0x10010000
+[inst #2152] addu $8,$0,$5
+Register Write to Reg: 0x08 Val: 0x0000000A
+[inst #2153] addiu $9,$0,0
+Register Write to Reg: 0x09 Val: 0x00000000
+[inst #2154] nop 
+[inst #2155] nop 
+[inst #2156] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2157] nop 
+[inst #2158] nop 
+[inst #2159] beq $1,$0,26
+[inst #2160] nop 
+[inst #2161] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x00000000
+[inst #2162] nop 
+[inst #2163] nop 
+[inst #2164] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x10010000
+[inst #2165] nop 
+[inst #2166] nop 
+[inst #2167] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000000
+[inst #2168] nop 
+[inst #2169] nop 
+[inst #2170] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2171] nop 
+[inst #2172] nop 
+[inst #2173] nop 
+[inst #2174] syscall 
+0[inst #2175] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2176] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2177] nop 
+[inst #2178] nop 
+[inst #2179] nop 
+[inst #2180] syscall 
+ [inst #2181] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000001
+[inst #2182] nop 
+[inst #2183] nop 
+[inst #2184] j 4194692
+[inst #2185] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2186] nop 
+[inst #2187] nop 
+[inst #2188] beq $1,$0,26
+[inst #2189] nop 
+[inst #2190] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x00000004
+[inst #2191] nop 
+[inst #2192] nop 
+[inst #2193] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x10010004
+[inst #2194] nop 
+[inst #2195] nop 
+[inst #2196] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000001
+[inst #2197] nop 
+[inst #2198] nop 
+[inst #2199] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2200] nop 
+[inst #2201] nop 
+[inst #2202] nop 
+[inst #2203] syscall 
+1[inst #2204] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2205] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2206] nop 
+[inst #2207] nop 
+[inst #2208] nop 
+[inst #2209] syscall 
+ [inst #2210] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000002
+[inst #2211] nop 
+[inst #2212] nop 
+[inst #2213] j 4194692
+[inst #2214] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2215] nop 
+[inst #2216] nop 
+[inst #2217] beq $1,$0,26
+[inst #2218] nop 
+[inst #2219] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x00000008
+[inst #2220] nop 
+[inst #2221] nop 
+[inst #2222] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x10010008
+[inst #2223] nop 
+[inst #2224] nop 
+[inst #2225] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000002
+[inst #2226] nop 
+[inst #2227] nop 
+[inst #2228] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2229] nop 
+[inst #2230] nop 
+[inst #2231] nop 
+[inst #2232] syscall 
+2[inst #2233] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2234] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2235] nop 
+[inst #2236] nop 
+[inst #2237] nop 
+[inst #2238] syscall 
+ [inst #2239] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000003
+[inst #2240] nop 
+[inst #2241] nop 
+[inst #2242] j 4194692
+[inst #2243] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2244] nop 
+[inst #2245] nop 
+[inst #2246] beq $1,$0,26
+[inst #2247] nop 
+[inst #2248] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x0000000C
+[inst #2249] nop 
+[inst #2250] nop 
+[inst #2251] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x1001000C
+[inst #2252] nop 
+[inst #2253] nop 
+[inst #2254] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000003
+[inst #2255] nop 
+[inst #2256] nop 
+[inst #2257] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2258] nop 
+[inst #2259] nop 
+[inst #2260] nop 
+[inst #2261] syscall 
+3[inst #2262] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2263] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2264] nop 
+[inst #2265] nop 
+[inst #2266] nop 
+[inst #2267] syscall 
+ [inst #2268] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000004
+[inst #2269] nop 
+[inst #2270] nop 
+[inst #2271] j 4194692
+[inst #2272] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2273] nop 
+[inst #2274] nop 
+[inst #2275] beq $1,$0,26
+[inst #2276] nop 
+[inst #2277] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x00000010
+[inst #2278] nop 
+[inst #2279] nop 
+[inst #2280] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x10010010
+[inst #2281] nop 
+[inst #2282] nop 
+[inst #2283] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000004
+[inst #2284] nop 
+[inst #2285] nop 
+[inst #2286] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2287] nop 
+[inst #2288] nop 
+[inst #2289] nop 
+[inst #2290] syscall 
+4[inst #2291] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2292] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2293] nop 
+[inst #2294] nop 
+[inst #2295] nop 
+[inst #2296] syscall 
+ [inst #2297] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000005
+[inst #2298] nop 
+[inst #2299] nop 
+[inst #2300] j 4194692
+[inst #2301] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2302] nop 
+[inst #2303] nop 
+[inst #2304] beq $1,$0,26
+[inst #2305] nop 
+[inst #2306] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x00000014
+[inst #2307] nop 
+[inst #2308] nop 
+[inst #2309] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x10010014
+[inst #2310] nop 
+[inst #2311] nop 
+[inst #2312] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000005
+[inst #2313] nop 
+[inst #2314] nop 
+[inst #2315] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2316] nop 
+[inst #2317] nop 
+[inst #2318] nop 
+[inst #2319] syscall 
+5[inst #2320] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2321] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2322] nop 
+[inst #2323] nop 
+[inst #2324] nop 
+[inst #2325] syscall 
+ [inst #2326] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000006
+[inst #2327] nop 
+[inst #2328] nop 
+[inst #2329] j 4194692
+[inst #2330] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2331] nop 
+[inst #2332] nop 
+[inst #2333] beq $1,$0,26
+[inst #2334] nop 
+[inst #2335] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x00000018
+[inst #2336] nop 
+[inst #2337] nop 
+[inst #2338] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x10010018
+[inst #2339] nop 
+[inst #2340] nop 
+[inst #2341] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000006
+[inst #2342] nop 
+[inst #2343] nop 
+[inst #2344] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2345] nop 
+[inst #2346] nop 
+[inst #2347] nop 
+[inst #2348] syscall 
+6[inst #2349] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2350] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2351] nop 
+[inst #2352] nop 
+[inst #2353] nop 
+[inst #2354] syscall 
+ [inst #2355] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000007
+[inst #2356] nop 
+[inst #2357] nop 
+[inst #2358] j 4194692
+[inst #2359] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2360] nop 
+[inst #2361] nop 
+[inst #2362] beq $1,$0,26
+[inst #2363] nop 
+[inst #2364] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x0000001C
+[inst #2365] nop 
+[inst #2366] nop 
+[inst #2367] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x1001001C
+[inst #2368] nop 
+[inst #2369] nop 
+[inst #2370] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000007
+[inst #2371] nop 
+[inst #2372] nop 
+[inst #2373] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2374] nop 
+[inst #2375] nop 
+[inst #2376] nop 
+[inst #2377] syscall 
+7[inst #2378] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2379] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2380] nop 
+[inst #2381] nop 
+[inst #2382] nop 
+[inst #2383] syscall 
+ [inst #2384] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000008
+[inst #2385] nop 
+[inst #2386] nop 
+[inst #2387] j 4194692
+[inst #2388] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2389] nop 
+[inst #2390] nop 
+[inst #2391] beq $1,$0,26
+[inst #2392] nop 
+[inst #2393] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x00000020
+[inst #2394] nop 
+[inst #2395] nop 
+[inst #2396] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x10010020
+[inst #2397] nop 
+[inst #2398] nop 
+[inst #2399] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000008
+[inst #2400] nop 
+[inst #2401] nop 
+[inst #2402] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2403] nop 
+[inst #2404] nop 
+[inst #2405] nop 
+[inst #2406] syscall 
+8[inst #2407] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2408] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2409] nop 
+[inst #2410] nop 
+[inst #2411] nop 
+[inst #2412] syscall 
+ [inst #2413] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x00000009
+[inst #2414] nop 
+[inst #2415] nop 
+[inst #2416] j 4194692
+[inst #2417] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000001
+[inst #2418] nop 
+[inst #2419] nop 
+[inst #2420] beq $1,$0,26
+[inst #2421] nop 
+[inst #2422] sll $10,$9,2
+Register Write to Reg: 0x0A Val: 0x00000024
+[inst #2423] nop 
+[inst #2424] nop 
+[inst #2425] add $11,$16,$10
+Register Write to Reg: 0x0B Val: 0x10010024
+[inst #2426] nop 
+[inst #2427] nop 
+[inst #2428] lw $4,0($11)
+Register Write to Reg: 0x04 Val: 0x00000009
+[inst #2429] nop 
+[inst #2430] nop 
+[inst #2431] addiu $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #2432] nop 
+[inst #2433] nop 
+[inst #2434] nop 
+[inst #2435] syscall 
+9[inst #2436] addiu $4,$0,32
+Register Write to Reg: 0x04 Val: 0x00000020
+[inst #2437] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2438] nop 
+[inst #2439] nop 
+[inst #2440] nop 
+[inst #2441] syscall 
+ [inst #2442] addi $9,$9,1
+Register Write to Reg: 0x09 Val: 0x0000000A
+[inst #2443] nop 
+[inst #2444] nop 
+[inst #2445] j 4194692
+[inst #2446] slt $1,$9,$8
+Register Write to Reg: 0x01 Val: 0x00000000
+[inst #2447] nop 
+[inst #2448] nop 
+[inst #2449] beq $1,$0,26
+[inst #2450] addiu $4,$0,10
+Register Write to Reg: 0x04 Val: 0x0000000A
+[inst #2451] addiu $2,$0,11
+Register Write to Reg: 0x02 Val: 0x0000000B
+[inst #2452] nop 
+[inst #2453] nop 
+[inst #2454] nop 
+[inst #2455] syscall 
+
+[inst #2456] lw $16,0($29)
+Register Write to Reg: 0x10 Val: 0x10010000
+[inst #2457] lw $31,4($29)
+Register Write to Reg: 0x1F Val: 0x00400134
+[inst #2458] nop 
+[inst #2459] nop 
+[inst #2460] addi $29,$29,8
+Register Write to Reg: 0x1D Val: 0x7FFFFFFC
+[inst #2461] nop 
+[inst #2462] nop 
+[inst #2463] jr $31
+[inst #2464] nop 
+[inst #2465] addiu $2,$0,10
+Register Write to Reg: 0x02 Val: 0x0000000A
+[inst #2466] nop 
+[inst #2467] nop 
+[inst #2468] syscall 
+

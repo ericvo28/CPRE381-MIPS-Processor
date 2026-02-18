@@ -1,0 +1,113 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+d/home/apallan/cpre381/Lab1_MuxN
+T_opt
+!s110 1726288077
+Va824jK_?OBY[R6_CP3WcV0
+04 11 10 work tb_onescomp structural 1
+=1-7486e228c89d-66e510cd-88055-1222
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+tCvgOpt 0
+n@_opt
+OL;O;2024.2;79
+Eones_complementor
+Z1 w1726287288
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 2
+Z4 d/home/apallan/cpre381/Lab1_OnesComp
+Z5 8/home/apallan/cpre381/Lab1_OnesComp/OnesComp.vhd
+Z6 F/home/apallan/cpre381/Lab1_OnesComp/OnesComp.vhd
+l0
+L4 1
+Vd7Z;4cXlSEF9SJO<1l19n3
+!s100 `=1d3PF65inZ;QnOYzgoR1
+Z7 OL;C;2024.2;79
+32
+Z8 !s110 1726288072
+!i10b 1
+Z9 !s108 1726288072.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_OnesComp/OnesComp.vhd|
+Z11 !s107 /home/apallan/cpre381/Lab1_OnesComp/OnesComp.vhd|
+!i113 0
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Abehavioral
+R2
+R3
+DEx4 work 17 ones_complementor 0 22 d7Z;4cXlSEF9SJO<1l19n3
+!i122 2
+l12
+L11 8
+V^gQ5;7U2Xz74f0YX5YL[Q3
+!s100 Lb7hYKFN;LR4l;4H1i<8j1
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 0
+R12
+R13
+Etb_onescomp
+Z14 w1726288069
+Z15 DPx3 std 3 env 0 22 g[fj8WJKOa<0Y`zWY3UD70
+Z16 DPx4 ieee 16 std_logic_textio 0 22 8]8<fKiYoHe;_IDO3kmNH2
+R2
+R3
+!i122 3
+R4
+Z17 8/home/apallan/cpre381/Lab1_OnesComp/tb_OnesComp.vhd
+Z18 F/home/apallan/cpre381/Lab1_OnesComp/tb_OnesComp.vhd
+l0
+L8 1
+VQ;Sj@;m?h1??dUh8^:>6i3
+!s100 Ii3`SBcg7Nkf[dRO=bAXJ0
+R7
+32
+R8
+!i10b 1
+R9
+Z19 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_OnesComp/tb_OnesComp.vhd|
+Z20 !s107 /home/apallan/cpre381/Lab1_OnesComp/tb_OnesComp.vhd|
+!i113 0
+R12
+R13
+Astructural
+R15
+R16
+R2
+R3
+DEx4 work 11 tb_onescomp 0 22 Q;Sj@;m?h1??dUh8^:>6i3
+!i122 3
+l26
+L12 86
+V5dSLRg]NKA_10?m26jTko1
+!s100 jTNdm_g`PWh[48_VVV4Tz3
+R7
+32
+R8
+!i10b 1
+R9
+R19
+R20
+!i113 0
+R12
+R13

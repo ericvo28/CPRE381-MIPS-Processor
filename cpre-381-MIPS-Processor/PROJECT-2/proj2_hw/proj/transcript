@@ -1,0 +1,133 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+add wave -position insertpoint  \
+vsim:/tb/alu_out \
+vsim:/tb/CLK \
+vsim:/tb/reset \
+vsim:/tb/reset_done
+add wave -position insertpoint  \
+vsim:/tb/MyMips/iCLK \
+vsim:/tb/MyMips/iInstAddr \
+vsim:/tb/MyMips/iInstExt \
+vsim:/tb/MyMips/iInstLd \
+vsim:/tb/MyMips/iRST \
+vsim:/tb/MyMips/oALUOut \
+vsim:/tb/MyMips/s_AdderOut \
+vsim:/tb/MyMips/s_ALUInputB \
+vsim:/tb/MyMips/s_ALUInputBOut \
+vsim:/tb/MyMips/s_ALUOp \
+vsim:/tb/MyMips/s_ALUResult \
+vsim:/tb/MyMips/s_ALUResultOut \
+vsim:/tb/MyMips/s_ALUResultOut2 \
+vsim:/tb/MyMips/s_ALUSrc \
+vsim:/tb/MyMips/s_Branch \
+vsim:/tb/MyMips/s_branchnot \
+vsim:/tb/MyMips/s_BranchTaken \
+vsim:/tb/MyMips/s_BranchTarget \
+vsim:/tb/MyMips/s_Clk \
+vsim:/tb/MyMips/s_ClkNot \
+vsim:/tb/MyMips/s_cOut \
+vsim:/tb/MyMips/s_CtrlEX \
+vsim:/tb/MyMips/s_CtrlEX1 \
+vsim:/tb/MyMips/s_CtrlEX_stall \
+vsim:/tb/MyMips/s_CtrlM \
+vsim:/tb/MyMips/s_CtrlM1 \
+vsim:/tb/MyMips/s_CtrlM2 \
+vsim:/tb/MyMips/s_CtrlM_stall \
+vsim:/tb/MyMips/s_CtrlWB \
+vsim:/tb/MyMips/s_CtrlWB1 \
+vsim:/tb/MyMips/s_CtrlWB2 \
+vsim:/tb/MyMips/s_CtrlWB3 \
+vsim:/tb/MyMips/s_CtrlWB_stall \
+vsim:/tb/MyMips/s_DMemAddr \
+vsim:/tb/MyMips/s_DMemData \
+vsim:/tb/MyMips/s_DMemOut \
+vsim:/tb/MyMips/s_DMemOut2 \
+vsim:/tb/MyMips/s_DMemWr \
+vsim:/tb/MyMips/s_EXMEMRd \
+vsim:/tb/MyMips/s_EXMEMRegWrite \
+vsim:/tb/MyMips/s_Halt \
+vsim:/tb/MyMips/s_IDEXRd \
+vsim:/tb/MyMips/s_IDEXRegWrite \
+vsim:/tb/MyMips/s_IFFlush \
+vsim:/tb/MyMips/s_IFIDRs \
+vsim:/tb/MyMips/s_IFIDRt \
+vsim:/tb/MyMips/s_IFIDWrite_HDU \
+vsim:/tb/MyMips/s_ijsh \
+vsim:/tb/MyMips/s_IMemAddr \
+vsim:/tb/MyMips/s_Inst \
+vsim:/tb/MyMips/s_InstrOut \
+vsim:/tb/MyMips/s_InstrOut2 \
+vsim:/tb/MyMips/s_InstructionShifted \
+vsim:/tb/MyMips/s_IRRst \
+vsim:/tb/MyMips/s_IRWrite \
+vsim:/tb/MyMips/s_IRWrite_CU \
+vsim:/tb/MyMips/s_IRWrite_final \
+vsim:/tb/MyMips/s_Jal \
+vsim:/tb/MyMips/s_Jr \
+vsim:/tb/MyMips/s_Jump \
+vsim:/tb/MyMips/s_JumpAddr \
+vsim:/tb/MyMips/s_MemRead \
+vsim:/tb/MyMips/s_MemToReg \
+vsim:/tb/MyMips/s_MemWrite \
+vsim:/tb/MyMips/s_NextInstAddr \
+vsim:/tb/MyMips/s_Ovfl \
+vsim:/tb/MyMips/s_PCBranchMux \
+vsim:/tb/MyMips/s_PCNext \
+vsim:/tb/MyMips/s_PCNext1 \
+vsim:/tb/MyMips/s_PCNext2 \
+vsim:/tb/MyMips/s_PCNext3 \
+vsim:/tb/MyMips/s_PCorBr \
+vsim:/tb/MyMips/s_PCorBRorJ \
+vsim:/tb/MyMips/s_PCPlus4 \
+vsim:/tb/MyMips/s_PCPlus8 \
+vsim:/tb/MyMips/s_PCSrc \
+vsim:/tb/MyMips/s_PCSrc1 \
+vsim:/tb/MyMips/s_PCSrc2 \
+vsim:/tb/MyMips/s_PCWrite \
+vsim:/tb/MyMips/s_PCWrite_CU \
+vsim:/tb/MyMips/s_PCWrite_final \
+vsim:/tb/MyMips/s_PCWrite_HDU \
+vsim:/tb/MyMips/s_ReadData1 \
+vsim:/tb/MyMips/s_ReadData2 \
+vsim:/tb/MyMips/s_ReadDataOut1 \
+vsim:/tb/MyMips/s_ReadDataOut2 \
+vsim:/tb/MyMips/s_RegDst \
+vsim:/tb/MyMips/s_RegWr \
+vsim:/tb/MyMips/s_RegWrAddr \
+vsim:/tb/MyMips/s_RegWrAddr1 \
+vsim:/tb/MyMips/s_RegWrAddr2 \
+vsim:/tb/MyMips/s_RegWrAddr3 \
+vsim:/tb/MyMips/s_RegWrAddr4 \
+vsim:/tb/MyMips/s_RegWrData \
+vsim:/tb/MyMips/s_RegWrite \
+vsim:/tb/MyMips/s_signExt \
+vsim:/tb/MyMips/s_SignExtImm \
+vsim:/tb/MyMips/s_SignExtImm1 \
+vsim:/tb/MyMips/s_SignExtImmOut \
+vsim:/tb/MyMips/s_SignExtImmShifted \
+vsim:/tb/MyMips/s_Stall \
+vsim:/tb/MyMips/s_Zero
+add wave -position insertpoint  \
+vsim:/tb/MyMips/HDU/EXMEMRd \
+vsim:/tb/MyMips/HDU/EXMEMRegWrite \
+vsim:/tb/MyMips/HDU/IDEXRd \
+vsim:/tb/MyMips/HDU/IDEXRegWrite \
+vsim:/tb/MyMips/HDU/IFIDRs \
+vsim:/tb/MyMips/HDU/IFIDRt \
+vsim:/tb/MyMips/HDU/IFIDWrite \
+vsim:/tb/MyMips/HDU/PCWrite \
+vsim:/tb/MyMips/HDU/Stall
+quit

@@ -1,0 +1,64 @@
+
+#
+# CprE 381 Generated Quartus Settings File
+#
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 21.1.1
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "19:07:08  JANUARY 28, 2019"
+set_global_assignment -name LAST_QUARTUS_VERSION "21.1.1 Standard Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name TOP_LEVEL_ENTITY MIPS_Processor
+set_global_assignment -name VHDL_INPUT_VERSION VHDL_2008
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/and32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/inv32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/nor32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/or32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/xor32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ALU.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/barrelshift.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift1.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift16.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift2.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift4.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift8.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/tb_barrelshift.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/DecodeExecute.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ExecuteMemory.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Extender.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/FetchDecode.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/MemoryWriteback.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/NBitAddSub.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/N_bit_register.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/NbitAdder.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/RegisterFile.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Syscall_Handler.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/barrelshift.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift1.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift16.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift2.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift4.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/bitShift8.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/controlflow.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/decoder_5to32.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/dffg.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/fetchV2.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/mux2t1.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/mux2t1_N.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/org2.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/shift_left_2.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/andg2.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/fullAdder.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/smallerComps/invg.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_ALU.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_controlflow.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/tb_fetchV2.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/xorg2.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/MIPS_types.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/TopLevel/MIPS_Processor.vhd"
+set_global_assignment -name VHDL_FILE "/home/caalicea/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/TopLevel/mem.vhd"

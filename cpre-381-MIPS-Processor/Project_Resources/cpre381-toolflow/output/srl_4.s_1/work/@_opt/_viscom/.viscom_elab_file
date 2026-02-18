@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 18825504 work.tb -quiet -auto_acc_if_foreign -work work -g OUTPUT_TRACE=ms.trace -debugdb +acc -allow_unnamed -o _opt -id 1-6805ca946ace-67354c3b-dbe26-c5ae +__design_bin_path+/home/caalicea/cpre-3810-project-1/Project_Resources/cpre381-toolflow/containers/sim_container_0 +__betafsm

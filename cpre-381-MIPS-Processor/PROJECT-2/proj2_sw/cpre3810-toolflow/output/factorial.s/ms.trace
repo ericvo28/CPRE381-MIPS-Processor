@@ -1,0 +1,423 @@
+In clock cycle: 4
+Register Write to Reg: 0x01 Val: 0x10010000
+In clock cycle: 7
+Register Write to Reg: 0x08 Val: 0x10010000
+In clock cycle: 10
+Register Write to Reg: 0x09 Val: 0x0000000C
+In clock cycle: 11
+Register Write to Reg: 0x01 Val: 0x10010000
+In clock cycle: 14
+Register Write to Reg: 0x0A Val: 0x10010000
+In clock cycle: 17
+Register Write to Reg: 0x0B Val: 0x00000001
+In clock cycle: 20
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 21
+Register Write to Reg: 0x0D Val: 0x0000000C
+In clock cycle: 26
+Register Write to Reg: 0x0C Val: 0x00000001
+In clock cycle: 27
+Register Write to Reg: 0x0D Val: 0x0000000B
+In clock cycle: 32
+Register Write to Reg: 0x0C Val: 0x00000002
+In clock cycle: 33
+Register Write to Reg: 0x0D Val: 0x0000000A
+In clock cycle: 38
+Register Write to Reg: 0x0C Val: 0x00000003
+In clock cycle: 39
+Register Write to Reg: 0x0D Val: 0x00000009
+In clock cycle: 44
+Register Write to Reg: 0x0C Val: 0x00000004
+In clock cycle: 45
+Register Write to Reg: 0x0D Val: 0x00000008
+In clock cycle: 50
+Register Write to Reg: 0x0C Val: 0x00000005
+In clock cycle: 51
+Register Write to Reg: 0x0D Val: 0x00000007
+In clock cycle: 56
+Register Write to Reg: 0x0C Val: 0x00000006
+In clock cycle: 57
+Register Write to Reg: 0x0D Val: 0x00000006
+In clock cycle: 62
+Register Write to Reg: 0x0C Val: 0x00000007
+In clock cycle: 63
+Register Write to Reg: 0x0D Val: 0x00000005
+In clock cycle: 68
+Register Write to Reg: 0x0C Val: 0x00000008
+In clock cycle: 69
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 74
+Register Write to Reg: 0x0C Val: 0x00000009
+In clock cycle: 75
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 80
+Register Write to Reg: 0x0C Val: 0x0000000A
+In clock cycle: 81
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 86
+Register Write to Reg: 0x0C Val: 0x0000000B
+In clock cycle: 87
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 92
+Register Write to Reg: 0x0C Val: 0x0000000C
+In clock cycle: 93
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 98
+Register Write to Reg: 0x0B Val: 0x0000000C
+In clock cycle: 99
+Register Write to Reg: 0x09 Val: 0x0000000B
+In clock cycle: 104
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 105
+Register Write to Reg: 0x0D Val: 0x0000000B
+In clock cycle: 110
+Register Write to Reg: 0x0C Val: 0x0000000C
+In clock cycle: 111
+Register Write to Reg: 0x0D Val: 0x0000000A
+In clock cycle: 116
+Register Write to Reg: 0x0C Val: 0x00000018
+In clock cycle: 117
+Register Write to Reg: 0x0D Val: 0x00000009
+In clock cycle: 122
+Register Write to Reg: 0x0C Val: 0x00000024
+In clock cycle: 123
+Register Write to Reg: 0x0D Val: 0x00000008
+In clock cycle: 128
+Register Write to Reg: 0x0C Val: 0x00000030
+In clock cycle: 129
+Register Write to Reg: 0x0D Val: 0x00000007
+In clock cycle: 134
+Register Write to Reg: 0x0C Val: 0x0000003C
+In clock cycle: 135
+Register Write to Reg: 0x0D Val: 0x00000006
+In clock cycle: 140
+Register Write to Reg: 0x0C Val: 0x00000048
+In clock cycle: 141
+Register Write to Reg: 0x0D Val: 0x00000005
+In clock cycle: 146
+Register Write to Reg: 0x0C Val: 0x00000054
+In clock cycle: 147
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 152
+Register Write to Reg: 0x0C Val: 0x00000060
+In clock cycle: 153
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 158
+Register Write to Reg: 0x0C Val: 0x0000006C
+In clock cycle: 159
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 164
+Register Write to Reg: 0x0C Val: 0x00000078
+In clock cycle: 165
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 170
+Register Write to Reg: 0x0C Val: 0x00000084
+In clock cycle: 171
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 176
+Register Write to Reg: 0x0B Val: 0x00000084
+In clock cycle: 177
+Register Write to Reg: 0x09 Val: 0x0000000A
+In clock cycle: 182
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 183
+Register Write to Reg: 0x0D Val: 0x0000000A
+In clock cycle: 188
+Register Write to Reg: 0x0C Val: 0x00000084
+In clock cycle: 189
+Register Write to Reg: 0x0D Val: 0x00000009
+In clock cycle: 194
+Register Write to Reg: 0x0C Val: 0x00000108
+In clock cycle: 195
+Register Write to Reg: 0x0D Val: 0x00000008
+In clock cycle: 200
+Register Write to Reg: 0x0C Val: 0x0000018C
+In clock cycle: 201
+Register Write to Reg: 0x0D Val: 0x00000007
+In clock cycle: 206
+Register Write to Reg: 0x0C Val: 0x00000210
+In clock cycle: 207
+Register Write to Reg: 0x0D Val: 0x00000006
+In clock cycle: 212
+Register Write to Reg: 0x0C Val: 0x00000294
+In clock cycle: 213
+Register Write to Reg: 0x0D Val: 0x00000005
+In clock cycle: 218
+Register Write to Reg: 0x0C Val: 0x00000318
+In clock cycle: 219
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 224
+Register Write to Reg: 0x0C Val: 0x0000039C
+In clock cycle: 225
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 230
+Register Write to Reg: 0x0C Val: 0x00000420
+In clock cycle: 231
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 236
+Register Write to Reg: 0x0C Val: 0x000004A4
+In clock cycle: 237
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 242
+Register Write to Reg: 0x0C Val: 0x00000528
+In clock cycle: 243
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 248
+Register Write to Reg: 0x0B Val: 0x00000528
+In clock cycle: 249
+Register Write to Reg: 0x09 Val: 0x00000009
+In clock cycle: 254
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 255
+Register Write to Reg: 0x0D Val: 0x00000009
+In clock cycle: 260
+Register Write to Reg: 0x0C Val: 0x00000528
+In clock cycle: 261
+Register Write to Reg: 0x0D Val: 0x00000008
+In clock cycle: 266
+Register Write to Reg: 0x0C Val: 0x00000A50
+In clock cycle: 267
+Register Write to Reg: 0x0D Val: 0x00000007
+In clock cycle: 272
+Register Write to Reg: 0x0C Val: 0x00000F78
+In clock cycle: 273
+Register Write to Reg: 0x0D Val: 0x00000006
+In clock cycle: 278
+Register Write to Reg: 0x0C Val: 0x000014A0
+In clock cycle: 279
+Register Write to Reg: 0x0D Val: 0x00000005
+In clock cycle: 284
+Register Write to Reg: 0x0C Val: 0x000019C8
+In clock cycle: 285
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 290
+Register Write to Reg: 0x0C Val: 0x00001EF0
+In clock cycle: 291
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 296
+Register Write to Reg: 0x0C Val: 0x00002418
+In clock cycle: 297
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 302
+Register Write to Reg: 0x0C Val: 0x00002940
+In clock cycle: 303
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 308
+Register Write to Reg: 0x0C Val: 0x00002E68
+In clock cycle: 309
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 314
+Register Write to Reg: 0x0B Val: 0x00002E68
+In clock cycle: 315
+Register Write to Reg: 0x09 Val: 0x00000008
+In clock cycle: 320
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 321
+Register Write to Reg: 0x0D Val: 0x00000008
+In clock cycle: 326
+Register Write to Reg: 0x0C Val: 0x00002E68
+In clock cycle: 327
+Register Write to Reg: 0x0D Val: 0x00000007
+In clock cycle: 332
+Register Write to Reg: 0x0C Val: 0x00005CD0
+In clock cycle: 333
+Register Write to Reg: 0x0D Val: 0x00000006
+In clock cycle: 338
+Register Write to Reg: 0x0C Val: 0x00008B38
+In clock cycle: 339
+Register Write to Reg: 0x0D Val: 0x00000005
+In clock cycle: 344
+Register Write to Reg: 0x0C Val: 0x0000B9A0
+In clock cycle: 345
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 350
+Register Write to Reg: 0x0C Val: 0x0000E808
+In clock cycle: 351
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 356
+Register Write to Reg: 0x0C Val: 0x00011670
+In clock cycle: 357
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 362
+Register Write to Reg: 0x0C Val: 0x000144D8
+In clock cycle: 363
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 368
+Register Write to Reg: 0x0C Val: 0x00017340
+In clock cycle: 369
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 374
+Register Write to Reg: 0x0B Val: 0x00017340
+In clock cycle: 375
+Register Write to Reg: 0x09 Val: 0x00000007
+In clock cycle: 380
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 381
+Register Write to Reg: 0x0D Val: 0x00000007
+In clock cycle: 386
+Register Write to Reg: 0x0C Val: 0x00017340
+In clock cycle: 387
+Register Write to Reg: 0x0D Val: 0x00000006
+In clock cycle: 392
+Register Write to Reg: 0x0C Val: 0x0002E680
+In clock cycle: 393
+Register Write to Reg: 0x0D Val: 0x00000005
+In clock cycle: 398
+Register Write to Reg: 0x0C Val: 0x000459C0
+In clock cycle: 399
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 404
+Register Write to Reg: 0x0C Val: 0x0005CD00
+In clock cycle: 405
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 410
+Register Write to Reg: 0x0C Val: 0x00074040
+In clock cycle: 411
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 416
+Register Write to Reg: 0x0C Val: 0x0008B380
+In clock cycle: 417
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 422
+Register Write to Reg: 0x0C Val: 0x000A26C0
+In clock cycle: 423
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 428
+Register Write to Reg: 0x0B Val: 0x000A26C0
+In clock cycle: 429
+Register Write to Reg: 0x09 Val: 0x00000006
+In clock cycle: 434
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 435
+Register Write to Reg: 0x0D Val: 0x00000006
+In clock cycle: 440
+Register Write to Reg: 0x0C Val: 0x000A26C0
+In clock cycle: 441
+Register Write to Reg: 0x0D Val: 0x00000005
+In clock cycle: 446
+Register Write to Reg: 0x0C Val: 0x00144D80
+In clock cycle: 447
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 452
+Register Write to Reg: 0x0C Val: 0x001E7440
+In clock cycle: 453
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 458
+Register Write to Reg: 0x0C Val: 0x00289B00
+In clock cycle: 459
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 464
+Register Write to Reg: 0x0C Val: 0x0032C1C0
+In clock cycle: 465
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 470
+Register Write to Reg: 0x0C Val: 0x003CE880
+In clock cycle: 471
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 476
+Register Write to Reg: 0x0B Val: 0x003CE880
+In clock cycle: 477
+Register Write to Reg: 0x09 Val: 0x00000005
+In clock cycle: 482
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 483
+Register Write to Reg: 0x0D Val: 0x00000005
+In clock cycle: 488
+Register Write to Reg: 0x0C Val: 0x003CE880
+In clock cycle: 489
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 494
+Register Write to Reg: 0x0C Val: 0x0079D100
+In clock cycle: 495
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 500
+Register Write to Reg: 0x0C Val: 0x00B6B980
+In clock cycle: 501
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 506
+Register Write to Reg: 0x0C Val: 0x00F3A200
+In clock cycle: 507
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 512
+Register Write to Reg: 0x0C Val: 0x01308A80
+In clock cycle: 513
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 518
+Register Write to Reg: 0x0B Val: 0x01308A80
+In clock cycle: 519
+Register Write to Reg: 0x09 Val: 0x00000004
+In clock cycle: 524
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 525
+Register Write to Reg: 0x0D Val: 0x00000004
+In clock cycle: 530
+Register Write to Reg: 0x0C Val: 0x01308A80
+In clock cycle: 531
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 536
+Register Write to Reg: 0x0C Val: 0x02611500
+In clock cycle: 537
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 542
+Register Write to Reg: 0x0C Val: 0x03919F80
+In clock cycle: 543
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 548
+Register Write to Reg: 0x0C Val: 0x04C22A00
+In clock cycle: 549
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 554
+Register Write to Reg: 0x0B Val: 0x04C22A00
+In clock cycle: 555
+Register Write to Reg: 0x09 Val: 0x00000003
+In clock cycle: 560
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 561
+Register Write to Reg: 0x0D Val: 0x00000003
+In clock cycle: 566
+Register Write to Reg: 0x0C Val: 0x04C22A00
+In clock cycle: 567
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 572
+Register Write to Reg: 0x0C Val: 0x09845400
+In clock cycle: 573
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 578
+Register Write to Reg: 0x0C Val: 0x0E467E00
+In clock cycle: 579
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 584
+Register Write to Reg: 0x0B Val: 0x0E467E00
+In clock cycle: 585
+Register Write to Reg: 0x09 Val: 0x00000002
+In clock cycle: 590
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 591
+Register Write to Reg: 0x0D Val: 0x00000002
+In clock cycle: 596
+Register Write to Reg: 0x0C Val: 0x0E467E00
+In clock cycle: 597
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 602
+Register Write to Reg: 0x0C Val: 0x1C8CFC00
+In clock cycle: 603
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 608
+Register Write to Reg: 0x0B Val: 0x1C8CFC00
+In clock cycle: 609
+Register Write to Reg: 0x09 Val: 0x00000001
+In clock cycle: 614
+Register Write to Reg: 0x0C Val: 0x00000000
+In clock cycle: 615
+Register Write to Reg: 0x0D Val: 0x00000001
+In clock cycle: 620
+Register Write to Reg: 0x0C Val: 0x1C8CFC00
+In clock cycle: 621
+Register Write to Reg: 0x0D Val: 0x00000000
+In clock cycle: 626
+Register Write to Reg: 0x0B Val: 0x1C8CFC00
+In clock cycle: 627
+Register Write to Reg: 0x09 Val: 0x00000000
+In clock cycle: 631
+Memory Write to Addr: 0x10010000 Val: 0x1C8CFC00
+Execution is stopping! Clock Cycle: 632

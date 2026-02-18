@@ -1,0 +1,110 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components
+T_opt
+!s110 1729030703
+VUTaf=XZd_azNM61UfH1@;2
+04 11 8 work controlunit behavior 1
+=1-0050569bd907-670eea2e-d2465-6082
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+tCvgOpt 0
+n@_opt
+OL;O;2024.2;79
+R1
+Econtrolunit
+Z2 w1729029700
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 4
+R1
+Z5 8/home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/controlflow.vhd
+Z6 F/home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/controlflow.vhd
+l0
+L4 1
+V0eSFlA5VCadgWTQkY[oHA2
+!s100 O>C?O<YZ<mZA7kEDZ`cOR1
+Z7 OL;C;2024.2;79
+32
+Z8 !s110 1729030693
+!i10b 1
+Z9 !s108 1729030693.000000
+Z10 !s90 -reportprogress|300|-work|work|/home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/controlflow.vhd|
+Z11 !s107 /home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/controlflow.vhd|
+!i113 0
+Z12 o-work work
+Z13 tExplicit 1 CvgOpt 0
+Abehavior
+R3
+R4
+DEx4 work 11 controlunit 0 22 0eSFlA5VCadgWTQkY[oHA2
+!i122 4
+l23
+L22 92
+VH46iJ_7<=AhgbgXh]Lj^Z1
+!s100 1LN:Q<0^`?zZ`XhLhPO^b2
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 0
+R12
+R13
+Efetch
+Z14 w1729031351
+R3
+R4
+!i122 12
+R1
+Z15 8/home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/fetch.vhd
+Z16 F/home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/fetch.vhd
+l0
+L4 1
+Ve>=?OfM;5^B7^aXd[HmD`1
+!s100 kPf[GA^`69Mh?B`?kgo[>1
+R7
+32
+Z17 !s110 1729031355
+!i10b 1
+Z18 !s108 1729031355.000000
+Z19 !s90 -reportprogress|300|-work|work|/home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/fetch.vhd|
+!s107 /home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/fetch.vhd|
+!i113 0
+R12
+R13
+Amixed
+R3
+R4
+DEx4 work 5 fetch 0 22 e>=?OfM;5^B7^aXd[HmD`1
+!i122 12
+l37
+L13 27
+VS1A]KRcB6SXKg`=2V_7l;1
+!s100 6PCm_i?aZ]odLzc?h;PYg2
+R7
+32
+R17
+!i10b 1
+R18
+R19
+Z20 !s107 /home/ericvo26/cpre3810/Project1/cpre-3810-project-1/components/fetch.vhd|
+!i113 0
+R12
+R13

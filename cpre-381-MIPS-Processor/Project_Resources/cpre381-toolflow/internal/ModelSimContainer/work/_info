@@ -1,0 +1,1365 @@
+m255
+K4
+z2
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/caalicea/cpre-3810-project-1/Project_Resources/cpre381-toolflow
+Ealu
+Z1 w1732296116
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 136
+Z5 d/home/rgroman/Documents/381_Project/cpre-3810-project-1/Project_Resources/cpre381-toolflow
+Z6 8proj/src/components/ALU.vhd
+Z7 Fproj/src/components/ALU.vhd
+l0
+L7 1
+VZ]ngj@KU]MRCP?JDz6I6f3
+!s100 >nIHUfg@EA>CfcNONDggA0
+Z8 OL;C;2024.2;79
+33
+Z9 !s110 1734143948
+!i10b 1
+Z10 !s108 1734143948.000000
+Z11 !s90 -2008|-work|internal/ModelSimContainer/work|proj/src/MIPS_types.vhd|internal/testpy/tb.vhd|proj/src/MIPS_types.vhd|proj/src/components/bitShift1.vhd|proj/src/components/ALU.vhd|proj/src/components/bitShift8.vhd|proj/src/components/xorg2.vhd|proj/src/components/decoder_5to32.vhd|proj/src/components/shift_left_2.vhd|proj/src/components/RegisterFile.vhd|proj/src/components/controlflow.vhd|proj/src/components/NBitAddSub.vhd|proj/src/components/N_bit_register.vhd|proj/src/components/mux2t1_N.vhd|proj/src/components/barrelshift.vhd|proj/src/components/mux2t1.vhd|proj/src/components/bitShift16.vhd|proj/src/components/org2.vhd|proj/src/components/dffg.vhd|proj/src/components/bitShift4.vhd|proj/src/components/Extender.vhd|proj/src/components/ProgramCounter.vhd|proj/src/components/bitShift2.vhd|proj/src/components/32bitBasics/inv32bit.vhd|proj/src/components/32bitBasics/or32bit.vhd|proj/src/components/32bitBasics/and32bit.vhd|proj/src/components/32bitBasics/nor32bit.vhd|proj/src/components/32bitBasics/xor32bit.vhd|proj/src/components/smallerComps/andg2.vhd|proj/src/components/smallerComps/invg.vhd|proj/src/components/smallerComps/fullAdder.vhd|proj/src/TopLevel/MIPS_Processor.vhd|proj/src/TopLevel/mem.vhd|
+!s107 proj/src/TopLevel/mem.vhd|proj/src/TopLevel/MIPS_Processor.vhd|proj/src/components/smallerComps/fullAdder.vhd|proj/src/components/smallerComps/invg.vhd|proj/src/components/smallerComps/andg2.vhd|proj/src/components/32bitBasics/xor32bit.vhd|proj/src/components/32bitBasics/nor32bit.vhd|proj/src/components/32bitBasics/and32bit.vhd|proj/src/components/32bitBasics/or32bit.vhd|proj/src/components/32bitBasics/inv32bit.vhd|proj/src/components/bitShift2.vhd|proj/src/components/ProgramCounter.vhd|proj/src/components/Extender.vhd|proj/src/components/bitShift4.vhd|proj/src/components/dffg.vhd|proj/src/components/org2.vhd|proj/src/components/bitShift16.vhd|proj/src/components/mux2t1.vhd|proj/src/components/barrelshift.vhd|proj/src/components/mux2t1_N.vhd|proj/src/components/N_bit_register.vhd|proj/src/components/NBitAddSub.vhd|proj/src/components/controlflow.vhd|proj/src/components/RegisterFile.vhd|proj/src/components/shift_left_2.vhd|proj/src/components/decoder_5to32.vhd|proj/src/components/xorg2.vhd|proj/src/components/bitShift8.vhd|proj/src/components/ALU.vhd|proj/src/components/bitShift1.vhd|internal/testpy/tb.vhd|proj/src/MIPS_types.vhd|
+!i113 0
+Z12 o-2008 -work internal/ModelSimContainer/work
+Z13 tExplicit 1 CvgOpt 0
+Astructural
+R2
+R3
+R4
+Z14 DEx4 work 3 alu 0 22 Z]ngj@KU]MRCP?JDz6I6f3
+!i122 136
+l89
+Z15 L23 204
+Z16 V6W6adCY1OmXeYzU?8nEK31
+Z17 !s100 bWk[=64@CJIMY?c1a`NMC3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+Z18 !s107 proj/src/TopLevel/mem.vhd|proj/src/TopLevel/MIPS_Processor.vhd|proj/src/components/smallerComps/fullAdder.vhd|proj/src/components/smallerComps/invg.vhd|proj/src/components/smallerComps/andg2.vhd|proj/src/components/32bitBasics/xor32bit.vhd|proj/src/components/32bitBasics/nor32bit.vhd|proj/src/components/32bitBasics/and32bit.vhd|proj/src/components/32bitBasics/or32bit.vhd|proj/src/components/32bitBasics/inv32bit.vhd|proj/src/components/bitShift2.vhd|proj/src/components/ProgramCounter.vhd|proj/src/components/Extender.vhd|proj/src/components/bitShift4.vhd|proj/src/components/dffg.vhd|proj/src/components/org2.vhd|proj/src/components/bitShift16.vhd|proj/src/components/mux2t1.vhd|proj/src/components/barrelshift.vhd|proj/src/components/mux2t1_N.vhd|proj/src/components/N_bit_register.vhd|proj/src/components/NBitAddSub.vhd|proj/src/components/controlflow.vhd|proj/src/components/RegisterFile.vhd|proj/src/components/shift_left_2.vhd|proj/src/components/decoder_5to32.vhd|proj/src/components/xorg2.vhd|proj/src/components/bitShift8.vhd|proj/src/components/ALU.vhd|proj/src/components/bitShift1.vhd|internal/testpy/tb.vhd|proj/src/MIPS_types.vhd|
+!i113 0
+R12
+R13
+Eand32bit
+R1
+R3
+R4
+!i122 136
+R5
+Z19 8proj/src/components/32bitBasics/and32bit.vhd
+Z20 Fproj/src/components/32bitBasics/and32bit.vhd
+l0
+L4 1
+V5<YFlI`HCm9h^Z1UnX;D?3
+!s100 RgMaNb<MJ_Re1l3<jhb_U3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z21 DEx4 work 8 and32bit 0 22 5<YFlI`HCm9h^Z1UnX;D?3
+!i122 136
+l13
+Z22 L12 6
+Z23 V6h;=0`]OF;;;@kK<Y2Hk00
+Z24 !s100 BK494=Wz=?[bzJZ>]`<EY2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Eandg2
+R1
+R3
+R4
+!i122 136
+R5
+Z25 8proj/src/components/smallerComps/andg2.vhd
+Z26 Fproj/src/components/smallerComps/andg2.vhd
+l0
+Z27 L23 1
+Vzkd6DAMQeJ>Gdbz_JED5>0
+!s100 YT?bGzEmcFo:DlnoC^B4_0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z28 DEx4 work 5 andg2 0 22 zkd6DAMQeJ>Gdbz_JED5>0
+!i122 136
+l32
+Z29 L31 6
+Z30 ViHL2DEfeDAgY8?F@RAnWH0
+Z31 !s100 I`@Z@UBObS]<7m8bPgKUS1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Ebarrel_shifter
+R1
+R3
+R4
+!i122 136
+R5
+Z32 8proj/src/components/barrelshift.vhd
+Z33 Fproj/src/components/barrelshift.vhd
+l0
+L5 1
+VD7HUD?zUd9GPAG0kf]Soz2
+!s100 j9[bnol^c;A_<GaD38`aY2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Astructural
+R3
+R4
+Z34 DEx4 work 14 barrel_shifter 0 22 D7HUD?zUd9GPAG0kf]Soz2
+!i122 136
+l78
+Z35 L17 117
+Z36 VIeXK=Fz@99eM[`FV_JX5`2
+Z37 !s100 UMf=lH@M9g>hDHc8:Pb0G0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Ebitshift1
+R1
+R3
+R4
+!i122 136
+R5
+Z38 8proj/src/components/bitShift1.vhd
+Z39 Fproj/src/components/bitShift1.vhd
+l0
+L5 1
+V<N3F^jkj8KD1F^h]^j=8m2
+!s100 JRIl[E;[LY^AK0>E_Go@P3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Abehavioral
+R3
+R4
+Z40 DEx4 work 9 bitshift1 0 22 <N3F^jkj8KD1F^h]^j=8m2
+!i122 136
+l16
+Z41 L15 22
+Z42 VOM6iOF<>jLn2GTk]iWR9H1
+Z43 !s100 @Q49;dTgMNFB:>=ZDEVb23
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Ebitshift16
+R1
+R3
+R4
+!i122 136
+R5
+Z44 8proj/src/components/bitShift16.vhd
+Z45 Fproj/src/components/bitShift16.vhd
+l0
+L4 1
+V=F3<c>0@T^:39jKR7Q;GM0
+!s100 loW6Lh6>ohe@HOCT551Mj1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Abehavioral
+R3
+R4
+Z46 DEx4 work 10 bitshift16 0 22 =F3<c>0@T^:39jKR7Q;GM0
+!i122 136
+l15
+Z47 L14 22
+Z48 VoaPJ@XN_O3K:ISfHd40GW3
+Z49 !s100 g4<^ATRVGFl=``;>P^3^c2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Ebitshift2
+R1
+R3
+R4
+!i122 136
+R5
+Z50 8proj/src/components/bitShift2.vhd
+Z51 Fproj/src/components/bitShift2.vhd
+l0
+L5 1
+V43:DnlIZ<KfHoEjlD=Z_X1
+!s100 hORTeVg8Q0ZCY7h_fl`OI2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Abehavioral
+R3
+R4
+Z52 DEx4 work 9 bitshift2 0 22 43:DnlIZ<KfHoEjlD=Z_X1
+!i122 136
+l17
+Z53 L16 22
+Z54 VP@YHfziK5SAI^6PndZ4c33
+Z55 !s100 hn@R[gh^9E3@:X7MaWFZn2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Ebitshift4
+R1
+R3
+R4
+!i122 136
+R5
+Z56 8proj/src/components/bitShift4.vhd
+Z57 Fproj/src/components/bitShift4.vhd
+l0
+L5 1
+Ve_W6=oRfkJ9[QDB6?2BIc0
+!s100 <[^[DK:TFWoSkMEMMm;VW2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Abehavioral
+R3
+R4
+Z58 DEx4 work 9 bitshift4 0 22 e_W6=oRfkJ9[QDB6?2BIc0
+!i122 136
+l17
+Z59 L15 23
+Z60 VEb?nIP4I`z2;=ibG^LOV=1
+Z61 !s100 c1X^]Ddb[@We]D`n61VBV0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Ebitshift8
+R1
+R3
+R4
+!i122 136
+R5
+Z62 8proj/src/components/bitShift8.vhd
+Z63 Fproj/src/components/bitShift8.vhd
+l0
+L5 1
+VfQjP=m<[<M>Z35LDgJ`Z92
+!s100 Oj_eHWbORK@CV=cTT@eWY2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Abehavioral
+R3
+R4
+Z64 DEx4 work 9 bitshift8 0 22 fQjP=m<[<M>Z35LDgJ`Z92
+!i122 136
+l17
+R59
+Z65 VIzUkCB3dJmX2Wl4[6Yz:`3
+Z66 !s100 Qf`<W@BI_E>4LMQeHPJ;M0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Econtrolunit
+R1
+R3
+R4
+!i122 136
+R5
+Z67 8proj/src/components/controlflow.vhd
+Z68 Fproj/src/components/controlflow.vhd
+l0
+L4 1
+V]917?EUM3]>?k6aA9o4kJ0
+!s100 8RbWKk1cUBXYJzf4HBFCd3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Abehavior
+R3
+R4
+Z69 DEx4 work 11 controlunit 0 22 ]917?EUM3]>?k6aA9o4kJ0
+!i122 136
+l25
+Z70 L24 109
+Z71 V03SC@aBM[EDoln_gE;nTV3
+Z72 !s100 PoC0G4S=XYkVUc<0CGN;Q1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Edecoder_5to32
+R1
+R3
+R4
+!i122 136
+R5
+Z73 8proj/src/components/decoder_5to32.vhd
+Z74 Fproj/src/components/decoder_5to32.vhd
+l0
+L5 1
+VYSlTbW[5ZflOLBEO4DY2n0
+!s100 S3E=1AGIHS11L5Hd0gdQ00
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z75 DEx4 work 13 decoder_5to32 0 22 YSlTbW[5ZflOLBEO4DY2n0
+!i122 136
+l14
+Z76 L13 37
+Z77 V>JG[`WaFBCaP6`hSPDO:a2
+Z78 !s100 YG@6iQ]gXf9g2l^n3;5_T1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Edffg
+R1
+R3
+R4
+!i122 136
+R5
+Z79 8proj/src/components/dffg.vhd
+Z80 Fproj/src/components/dffg.vhd
+l0
+R27
+V>PZ[eHl^ZDc^T627=nThL3
+!s100 T4gcXQGMCgKJbn8XhBM;b0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Amixed
+R3
+R4
+Z81 DEx4 work 4 dffg 0 22 >PZ[eHl^ZDc^T627=nThL3
+!i122 136
+l37
+Z82 L33 29
+Z83 VKI^@FPEc]eSB[32H4XI822
+Z84 !s100 iOdlTUid@@]UimFK_53^C1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Eextender
+R1
+R2
+R3
+R4
+!i122 136
+R5
+Z85 8proj/src/components/Extender.vhd
+Z86 Fproj/src/components/Extender.vhd
+l0
+L5 1
+V;90ofXFcdeD;mh338LIJ83
+!s100 MYz`760P9cnT`A0<ImO7N0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R2
+R3
+R4
+Z87 DEx4 work 8 extender 0 22 ;90ofXFcdeD;mh338LIJ83
+!i122 136
+l18
+Z88 L14 26
+Z89 V5J:LZ`meD;<e`Nj@D0iAT0
+Z90 !s100 l4C2`T5G:Yi^b=VI?n]<I1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Efulladder
+R1
+R3
+R4
+!i122 136
+R5
+Z91 8proj/src/components/smallerComps/fullAdder.vhd
+Z92 Fproj/src/components/smallerComps/fullAdder.vhd
+l0
+L18 1
+VD`N7^h4FFCJ43EQ38dG541
+!s100 ;Nf8Xb<=J6[30D;^0Qj8`1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Astructure
+R3
+R4
+Z93 DEx4 work 9 fulladder 0 22 D`N7^h4FFCJ43EQ38dG541
+!i122 136
+l63
+Z94 L28 77
+Z95 V4dKDfFi868kZi2=iFAW_m0
+Z96 !s100 inI9]J8kEBjAeLMGfgUHk0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Einv32bit
+Z97 w1734140776
+R3
+R4
+!i122 136
+R5
+Z98 8proj/src/components/32bitBasics/inv32bit.vhd
+Z99 Fproj/src/components/32bitBasics/inv32bit.vhd
+l0
+L4 1
+VSmZzz`a@NNdM]EB7]<_K83
+!s100 WY8^oVZnM9bX:>nzK6hhz3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z100 DEx4 work 8 inv32bit 0 22 SmZzz`a@NNdM]EB7]<_K83
+!i122 136
+l12
+Z101 L11 6
+Z102 V27L:cc06NG9[8eg<cTA8S2
+Z103 !s100 ;g8@:]FHI1NL=9gQdb_8z3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Einvg
+R1
+R3
+R4
+!i122 136
+R5
+Z104 8proj/src/components/smallerComps/invg.vhd
+Z105 Fproj/src/components/smallerComps/invg.vhd
+l0
+R27
+VEIV8[cYGC3d^KTkcGjzd81
+!s100 _XK?_^5z0Rm1<k12?;5R?2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z106 DEx4 work 4 invg 0 22 EIV8[cYGC3d^KTkcGjzd81
+!i122 136
+l31
+Z107 L30 6
+Z108 VgCOFGMYmXN`?<=SMTD_mC1
+Z109 !s100 bk7I76o8e1LURdoZEQb8H0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Emem
+R1
+R2
+R3
+R4
+!i122 136
+R5
+Z110 8proj/src/TopLevel/mem.vhd
+Z111 Fproj/src/TopLevel/mem.vhd
+l0
+L8 1
+V`DCP5]PX0@1FzLJ]HFPC51
+!s100 fRlcaiTJZJ1H;nZh;8=LI3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Artl
+R2
+R3
+R4
+Z112 DEx4 work 3 mem 0 22 `DCP5]PX0@1FzLJ]HFPC51
+!i122 136
+l37
+Z113 L27 24
+Z114 V7=z6;Jh7Kho4J>IEcD31I0
+Z115 !s100 OI8_3><BhDkT3l3n8`OXd3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Emips_processor
+R1
+Z116 DPx4 work 10 mips_types 0 22 oYfPm2QM1H8f6=eL1zcKE0
+R2
+R3
+R4
+!i122 136
+R5
+Z117 8proj/src/TopLevel/MIPS_Processor.vhd
+Z118 Fproj/src/TopLevel/MIPS_Processor.vhd
+l0
+L26 1
+Vg9BbOfLOKFo;4nNLSF?i01
+!s100 6?Wg=<Ske5SFhWS<O0VQb3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Astructure
+R116
+R2
+R3
+R4
+Z119 DEx4 work 14 mips_processor 0 22 g9BbOfLOKFo;4nNLSF?i01
+!i122 136
+l207
+Z120 L39 379
+Z121 V2CI]1zCeOBSUXcH0m;@BF3
+Z122 !s100 ^fc;@<=okDiA@iVUDKOoT1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Pmips_types
+R3
+R4
+!i122 136
+R1
+R5
+Z123 8proj/src/MIPS_types.vhd
+Z124 Fproj/src/MIPS_types.vhd
+l0
+L15 13
+VoYfPm2QM1H8f6=eL1zcKE0
+!s100 9LKPn?UhVC15^8Xc1`G4g2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Bbody
+R116
+R3
+R4
+!i122 136
+l0
+Z125 L29 3
+Z126 V;G1NhTD[ei9Fo]C3ZnFL@1
+Z127 !s100 ZNa@oSJaSGzJZZUQAmX1U2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Emux2t1
+R1
+R3
+R4
+!i122 136
+R5
+Z128 8proj/src/components/mux2t1.vhd
+Z129 Fproj/src/components/mux2t1.vhd
+l0
+L4 1
+V6<JAYMWXlm2n11Q87ogW?3
+!s100 0fJ>ldn[h:bZ@nQBkV7481
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Abehavior
+R3
+R4
+Z130 DEx4 work 6 mux2t1 0 22 6<JAYMWXlm2n11Q87ogW?3
+!i122 136
+l14
+Z131 L13 5
+Z132 Vge:^<D7OMhPhcHUh^4>nO1
+Z133 !s100 STllO3EjgYN[mZfcC90^W0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Emux2t1_n
+R1
+R3
+R4
+!i122 136
+R5
+Z134 8proj/src/components/mux2t1_N.vhd
+Z135 Fproj/src/components/mux2t1_N.vhd
+l0
+L21 1
+VMc8Ce^FfKH3^@e0]>U@4a1
+!s100 a8b75l9QH119Si`4JcQ1J0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Astructural
+R3
+R4
+Z136 DEx4 work 8 mux2t1_n 0 22 Mc8Ce^FfKH3^@e0]>U@4a1
+!i122 136
+l39
+Z137 L30 21
+Z138 VZN9<A@:Ed@c7fc;5^P2=91
+Z139 !s100 W>5MMWO2LBg`K8[P>h>Ye1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+En_bit_register
+R1
+R3
+R4
+!i122 136
+R5
+Z140 8proj/src/components/N_bit_register.vhd
+Z141 Fproj/src/components/N_bit_register.vhd
+l0
+L4 1
+Vb[1bnCi`5FDL:eHnORz4Z3
+!s100 4GNTaIID?lNj6:F>Mjg8Q0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Astructural
+R3
+R4
+Z142 DEx4 work 14 n_bit_register 0 22 b[1bnCi`5FDL:eHnORz4Z3
+!i122 136
+l29
+Z143 L17 26
+Z144 V=R8cDW7fl?0^`[UfjElOE0
+Z145 !s100 =IGfE3GBa^H_6f8N<[kJ33
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Enbitaddsub
+R1
+R2
+R3
+R4
+!i122 136
+R5
+Z146 8proj/src/components/NBitAddSub.vhd
+Z147 Fproj/src/components/NBitAddSub.vhd
+l0
+Z148 L11 1
+VoKgX?HA?:EfU50WJfjmfd3
+!s100 J9VfdOdG8noG^6zkS3:em2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Amixed
+R2
+R3
+R4
+Z149 DEx4 work 10 nbitaddsub 0 22 oKgX?HA?:EfU50WJfjmfd3
+!i122 136
+l54
+Z150 L23 78
+Z151 V2b_36_kCjnzF;cQaXbHYO2
+Z152 !s100 gkNV05<<D`1WRAM=M^G``3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Astructural
+R2
+R3
+R4
+R149
+!i122 59
+l54
+L23 85
+V8Vc:KPCY^YJI5jfc<F;_e0
+!s100 ]Ij7HaYaUnKILF<Uh0Q0?3
+R8
+33
+!s110 1731464931
+!i10b 1
+!s108 1731464931.000000
+!s90 -2008|-work|internal/ModelSimContainer/work|proj/src/MIPS_types.vhd|internal/testpy/tb.vhd|proj/src/MIPS_types.vhd|proj/src/components/bitShift4.vhd|proj/src/components/controlflow.vhd|proj/src/components/ALU.vhd|proj/src/components/mux2t1_N.vhd|proj/src/components/NBitAddSub.vhd|proj/src/components/bitShift2.vhd|proj/src/components/barrelshift.vhd|proj/src/components/ProgramCounter.vhd|proj/src/components/org2.vhd|proj/src/components/dffg.vhd|proj/src/components/xorg2.vhd|proj/src/components/decoder_5to32.vhd|proj/src/components/bitShift16.vhd|proj/src/components/bitShift8.vhd|proj/src/components/bitShift1.vhd|proj/src/components/RegisterFile.vhd|proj/src/components/N_bit_register.vhd|proj/src/components/mux2t1.vhd|proj/src/components/shift_left_2.vhd|proj/src/components/Extender.vhd|proj/src/components/smallerComps/invg.vhd|proj/src/components/smallerComps/fullAdder.vhd|proj/src/components/smallerComps/andg2.vhd|proj/src/components/32bitBasics/and32bit.vhd|proj/src/components/32bitBasics/inv32bit.vhd|proj/src/components/32bitBasics/xor32bit.vhd|proj/src/components/32bitBasics/or32bit.vhd|proj/src/components/32bitBasics/nor32bit.vhd|proj/src/TopLevel/MIPS_Processor.vhd|proj/src/TopLevel/mem.vhd|
+!s107 proj/src/TopLevel/mem.vhd|proj/src/TopLevel/MIPS_Processor.vhd|proj/src/components/32bitBasics/nor32bit.vhd|proj/src/components/32bitBasics/or32bit.vhd|proj/src/components/32bitBasics/xor32bit.vhd|proj/src/components/32bitBasics/inv32bit.vhd|proj/src/components/32bitBasics/and32bit.vhd|proj/src/components/smallerComps/andg2.vhd|proj/src/components/smallerComps/fullAdder.vhd|proj/src/components/smallerComps/invg.vhd|proj/src/components/Extender.vhd|proj/src/components/shift_left_2.vhd|proj/src/components/mux2t1.vhd|proj/src/components/N_bit_register.vhd|proj/src/components/RegisterFile.vhd|proj/src/components/bitShift1.vhd|proj/src/components/bitShift8.vhd|proj/src/components/bitShift16.vhd|proj/src/components/decoder_5to32.vhd|proj/src/components/xorg2.vhd|proj/src/components/dffg.vhd|proj/src/components/org2.vhd|proj/src/components/ProgramCounter.vhd|proj/src/components/barrelshift.vhd|proj/src/components/bitShift2.vhd|proj/src/components/NBitAddSub.vhd|proj/src/components/mux2t1_N.vhd|proj/src/components/ALU.vhd|proj/src/components/controlflow.vhd|proj/src/components/bitShift4.vhd|internal/testpy/tb.vhd|proj/src/MIPS_types.vhd|
+!i113 0
+R12
+R13
+w1731464920
+R0
+Enor32bit
+R1
+R3
+R4
+!i122 136
+R5
+Z153 8proj/src/components/32bitBasics/nor32bit.vhd
+Z154 Fproj/src/components/32bitBasics/nor32bit.vhd
+l0
+L4 1
+VY=MEfzkiC7Ol[ZTCR;jAH3
+!s100 iCE1H:ok;X`:kEjd3=_P73
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z155 DEx4 work 8 nor32bit 0 22 Y=MEfzkiC7Ol[ZTCR;jAH3
+!i122 136
+l13
+Z156 L12 7
+Z157 VhUHNzmdM`FSPDG3;CkXML2
+Z158 !s100 ;0LaOXGPIOP>mJcOBVB]i3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Eor32bit
+R1
+R3
+R4
+!i122 136
+R5
+Z159 8proj/src/components/32bitBasics/or32bit.vhd
+Z160 Fproj/src/components/32bitBasics/or32bit.vhd
+l0
+L4 1
+VDJj04FI7gg4@_m^A670XF2
+!s100 RUHY^FEaZPE<^Hna>B]>]3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z161 DEx4 work 7 or32bit 0 22 DJj04FI7gg4@_m^A670XF2
+!i122 136
+l13
+R22
+Z162 VbDgLI7FzD19ZWD5=gQSY22
+Z163 !s100 =UEX5=DLZ_XinY6BPdM^=1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Eorg2
+R1
+R3
+R4
+!i122 136
+R5
+Z164 8proj/src/components/org2.vhd
+Z165 Fproj/src/components/org2.vhd
+l0
+R27
+V?NH`3h?82EVlQHGfZGfFO0
+!s100 bGQ1F9eW^Q17OoL9h4g7z2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z166 DEx4 work 4 org2 0 22 ?NH`3h?82EVlQHGfZGfFO0
+!i122 136
+l32
+R29
+Z167 V<Wo>dNlmZ7b3Bf:M>4HRk1
+Z168 !s100 h5_AzR3TdRA0a_K=dQ>mI2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Eprogramcounter
+R1
+R3
+R4
+!i122 136
+R5
+Z169 8proj/src/components/ProgramCounter.vhd
+Z170 Fproj/src/components/ProgramCounter.vhd
+l0
+L4 1
+VUJWIS6dzH`fHG@aIDI[5E1
+!s100 iW0oQR_jAb0hj04Vn@?iV1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Amixed
+R3
+R4
+Z171 DEx4 work 14 programcounter 0 22 UJWIS6dzH`fHG@aIDI[5E1
+!i122 136
+l24
+Z172 L13 24
+Z173 V>UoUn7H8UA0[GA?F1dceP2
+Z174 !s100 jY^I0nJ_UjMgLG:3AQARH0
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Eregisterfile
+R1
+R2
+R3
+R4
+!i122 136
+R5
+Z175 8proj/src/components/RegisterFile.vhd
+Z176 Fproj/src/components/RegisterFile.vhd
+l0
+L6 1
+V;Q003_aHTHK^1M^KkCKa93
+!s100 ZZLzzl3Fj56^5F8B;CU1o2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Astructural
+R2
+R3
+R4
+Z177 DEx4 work 12 registerfile 0 22 ;Q003_aHTHK^1M^KkCKa93
+!i122 136
+l49
+Z178 L20 72
+Z179 VfJhbWSMXF56=C>N^IkHi>1
+Z180 !s100 g9MniLYdF1daM;[YXF>I40
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Eshift_left_2
+R1
+R2
+R3
+R4
+!i122 136
+R5
+Z181 8proj/src/components/shift_left_2.vhd
+Z182 Fproj/src/components/shift_left_2.vhd
+l0
+R148
+V8Z^>NKf5e1<ZE6h>mPnW81
+!s100 2?Y^_km_=o`KgkM:dmEc@1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Abehavior
+R2
+R3
+R4
+Z183 DEx4 work 12 shift_left_2 0 22 8Z^>NKf5e1<ZE6h>mPnW81
+!i122 136
+l19
+Z184 L18 8
+Z185 V8g;_Ti8`_oK5;cR`h?3HW3
+Z186 !s100 YjgVb06J`FWo@ckz^4h1O2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Etb
+Z187 w1732296080
+Z188 DPx3 std 3 env 0 22 g[fj8WJKOa<0Y`zWY3UD70
+Z189 DPx4 ieee 16 std_logic_textio 0 22 8]8<fKiYoHe;_IDO3kmNH2
+R3
+R4
+!i122 136
+R5
+Z190 8internal/testpy/tb.vhd
+Z191 Finternal/testpy/tb.vhd
+l0
+L24 1
+VVnzHcnmWmi<jE?5a3XOiF3
+!s100 ;QHYbWb3iZ[[A?fo=9D=X3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Amixed
+R188
+R189
+R3
+R4
+Z192 DEx4 work 2 tb 0 22 VnzHcnmWmi<jE?5a3XOiF3
+!i122 136
+l56
+Z193 L31 127
+Z194 V3V:2NY3ci;`5dI10feeXj3
+Z195 !s100 F[Y334O^Y7fG<3ETPj[Oc3
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Exor32bit
+R1
+R3
+R4
+!i122 136
+R5
+Z196 8proj/src/components/32bitBasics/xor32bit.vhd
+Z197 Fproj/src/components/32bitBasics/xor32bit.vhd
+l0
+L4 1
+VMGZ7A^VWMTJ^`Mh_CQ^Qn2
+!s100 j?i<36f:6XBi6MV[gUc[N2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z198 DEx4 work 8 xor32bit 0 22 MGZ7A^VWMTJ^`Mh_CQ^Qn2
+!i122 136
+l13
+R22
+Z199 VHN[LZh>:QzQOX]RI88MFo3
+Z200 !s100 do`anQQz@NQ;AOh`CQan73
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Exorg2
+R1
+R3
+R4
+!i122 136
+R5
+Z201 8proj/src/components/xorg2.vhd
+Z202 Fproj/src/components/xorg2.vhd
+l0
+R27
+V5Q>VWC4f7j5KH:`2lLMTR0
+!s100 [hI[mXFH4_j16U;>U1Lfn2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13
+Adataflow
+R3
+R4
+Z203 DEx4 work 5 xorg2 0 22 5Q>VWC4f7j5KH:`2lLMTR0
+!i122 136
+l32
+R29
+Z204 VfMT1QQS6a=jd=[j:an4<c2
+Z205 !s100 Z6[FAPS4fBLB`F?OO<AY72
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R18
+!i113 0
+R12
+R13

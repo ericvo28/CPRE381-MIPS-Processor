@@ -1,0 +1,118 @@
+Reading pref.tcl
+
+# 2024.2
+
+# vsim -postsimdataflow -debugdb -c -voptargs=""+acc"" tb -do "modelsim_framework.do" -gOUTPUT_TRACE=ms.trace 
+# Start time: 20:01:20 on Dec 13,2024
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vsim-8611) Generating debug db.
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vopt-4301) Memory core inferred for signal 'ram' width=32, depth=1024, type=RAM at location proj/src/TopLevel/mem.vhd:35
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading std.env(body)
+# Loading work.tb(mixed)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mips_types(body)
+# Loading work.mips_processor(mixed)#1
+# Loading work.mux2t1_n(structural)#1
+# Loading work.mux2t1(behavior)#1
+# Loading work.programcounter(mixed)#1
+# Loading work.dffg(mixed)#1
+# Loading work.mem(rtl)#1
+# Loading work.fetchdecode(structural)#1
+# Loading work.controlunit(behavior)#1
+# Loading work.syscall_handler(behavioral)#1
+# Loading work.mux2t1_n(structural)#2
+# Loading work.registerfile(structural)#1
+# Loading work.decoder_5to32(dataflow)#1
+# Loading work.n_bit_register(structural)#1
+# Loading work.mux2t1_n(structural)#3
+# Loading work.extender(dataflow)#1
+# Loading work.bitshift2(behavioral)#1
+# Loading work.nbitadder(structural)#1
+# Loading work.fulladder(structure)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.decodeexecute(structural)#1
+# Loading work.alu(structural)#1
+# Loading work.nbitaddsub(mixed)#1
+# Loading work.and32bit(dataflow)#1
+# Loading work.or32bit(dataflow)#1
+# Loading work.xor32bit(dataflow)#1
+# Loading work.nor32bit(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.bitshift1(behavioral)#1
+# Loading work.bitshift4(behavioral)#1
+# Loading work.bitshift8(behavioral)#1
+# Loading work.bitshift16(behavioral)#1
+# Loading work.barrel_shifter(structural)#2
+# Loading work.bitshift1(behavioral)#2
+# Loading work.bitshift2(behavioral)#2
+# Loading work.bitshift4(behavioral)#2
+# Loading work.bitshift8(behavioral)#2
+# Loading work.bitshift16(behavioral)#2
+# Loading work.executememory(structural)#1
+# Loading work.memorywriteback(structural)#1
+# ** Warning: (vsim-8683) Uninitialized out port /tb/MyMips/IFIDAdder/o_Cout has no driver.
+# This port will contribute value (U) to the signal network.
+# ** Note: (vsim-8900) Creating design debug database vsim.dbg.
+# do modelsim_framework.do
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/DMem
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/ALU_Inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/ALU_Inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/Reg_File
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/Reg_File
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/SysHandler
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/SysHandler
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/IMem
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 2  Instance: /tb/MyMips/Reg_File
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 2  Instance: /tb/MyMips/Reg_File
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 5 ns  Iteration: 3  Instance: /tb/MyMips/Reg_File
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 5 ns  Iteration: 3  Instance: /tb/MyMips/Reg_File
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 12640 ns  Iteration: 5  Instance: /tb/MyMips/Reg_File
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 12640 ns  Iteration: 5  Instance: /tb/MyMips/Reg_File
+# ** Note: Data structure takes 60348256 bytes of memory
+#          Process time 0.27 seconds
+#          stop
+#    Time: 12680 ns  Iteration: 1  Instance: /tb
+# Break in Process P_DUMP_STATE at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/internal/testpy/tb.vhd line 150
+# Stopped at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/internal/testpy/tb.vhd line 150
+# End time: 20:01:22 on Dec 13,2024, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 16
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.

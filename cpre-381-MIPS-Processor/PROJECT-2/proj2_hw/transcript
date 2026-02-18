@@ -1,0 +1,166 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+vlib work
+vcom -reportprogress 300 -work work /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:31:09 on Nov 21,2024
+# vcom -reportprogress 300 -work work /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity HazardDetectionUnit
+# -- Compiling architecture Behavioral of HazardDetectionUnit
+# End time: 14:31:09 on Nov 21,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit_tb.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:31:09 on Nov 21,2024
+# vcom -reportprogress 300 -work work /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit_tb.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity HazardDetectionUnit_tb
+# -- Compiling architecture Behavioral of HazardDetectionUnit_tb
+# End time: 14:31:10 on Nov 21,2024, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vsim work.hazarddetectionunit_tb
+# vsim work.hazarddetectionunit_tb 
+# Start time: 14:31:20 on Nov 21,2024
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Error (suppressible): /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit_tb.vhd(45): (vopt-1270) Bad default binding for component instance "uut: HazardDetectionUnit".
+#  (Component port "EXMEMRegWrite" is not on the entity "work.HazardDetectionUnit".)
+#  (Entity is selected because it is in the same library as the design unit that contains the component.)
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# End time: 14:31:21 on Nov 21,2024, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+vsim work.hazarddetectionunit
+# vsim work.hazarddetectionunit 
+# Start time: 14:31:31 on Nov 21,2024
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.hazarddetectionunit(behavioral)#1
+add wave -position insertpoint  \
+sim:/hazarddetectionunit/IDEXMemRead \
+sim:/hazarddetectionunit/IDEXRd \
+sim:/hazarddetectionunit/IDEXRt \
+sim:/hazarddetectionunit/IFIDRs \
+sim:/hazarddetectionunit/IFIDRt \
+sim:/hazarddetectionunit/IFIDWrite \
+sim:/hazarddetectionunit/PCWrite \
+sim:/hazarddetectionunit/Stall
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+quit -sim
+# End time: 14:32:08 on Nov 21,2024, Elapsed time: 0:00:37
+# Errors: 0, Warnings: 0
+vsim work.hazarddetectionunit_tb
+# vsim work.hazarddetectionunit_tb 
+# Start time: 14:32:13 on Nov 21,2024
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Error (suppressible): /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit_tb.vhd(45): (vopt-1270) Bad default binding for component instance "uut: HazardDetectionUnit".
+#  (Component port "EXMEMRegWrite" is not on the entity "work.HazardDetectionUnit".)
+#  (Entity is selected because it is in the same library as the design unit that contains the component.)
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# End time: 14:32:13 on Nov 21,2024, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:33:34 on Nov 21,2024
+# vcom -reportprogress 300 -work work /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity HazardDetectionUnit
+# -- Compiling architecture Behavioral of HazardDetectionUnit
+# End time: 14:33:34 on Nov 21,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit_tb.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:33:38 on Nov 21,2024
+# vcom -reportprogress 300 -work work /home/apallan/cpre-3810-project-1/PROJECT-2/proj2_hw/HazardDetectionUnit/HazardDetectionUnit_tb.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity HazardDetectionUnit_tb
+# -- Compiling architecture Behavioral of HazardDetectionUnit_tb
+# End time: 14:33:38 on Nov 21,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim work.hazarddetectionunit_tb
+# vsim work.hazarddetectionunit_tb 
+# Start time: 14:33:42 on Nov 21,2024
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.hazarddetectionunit_tb(behavioral)#1
+add wave -position insertpoint  \
+sim:/hazarddetectionunit_tb/EXMEMRd \
+sim:/hazarddetectionunit_tb/EXMEMRegWrite \
+sim:/hazarddetectionunit_tb/IDEXRd \
+sim:/hazarddetectionunit_tb/IDEXRegWrite \
+sim:/hazarddetectionunit_tb/IFIDRs \
+sim:/hazarddetectionunit_tb/IFIDRt \
+sim:/hazarddetectionunit_tb/IFIDWrite \
+sim:/hazarddetectionunit_tb/PCWrite \
+sim:/hazarddetectionunit_tb/Stall
+run
+# ** Note: Test Case 1: No Hazard
+#    Time: 10 ns  Iteration: 0  Instance: /hazarddetectionunit_tb
+# ** Note: Test Case 2: Hazard between ID/EX and IF/ID (IDEXRd = IFIDRs)
+#    Time: 20 ns  Iteration: 0  Instance: /hazarddetectionunit_tb
+# ** Note: Test Case 3: Hazard between ID/EX and IF/ID (IDEXRd = IFIDRt)
+#    Time: 30 ns  Iteration: 0  Instance: /hazarddetectionunit_tb
+# ** Note: Test Case 4: Hazard between EX/MEM and IF/ID (EXMEMRd = IFIDRs)
+#    Time: 40 ns  Iteration: 0  Instance: /hazarddetectionunit_tb
+# ** Note: Test Case 5: No Hazard when RegWrite is '0'
+#    Time: 50 ns  Iteration: 0  Instance: /hazarddetectionunit_tb
+# ** Note: Test Case 6: Hazard with both IDEX and EXMEM
+#    Time: 60 ns  Iteration: 0  Instance: /hazarddetectionunit_tb
+# ** Note: Test Case 7: No Hazard with different registers
+#    Time: 70 ns  Iteration: 0  Instance: /hazarddetectionunit_tb
+# ** Note: Testbench completed successfully
+#    Time: 80 ns  Iteration: 0  Instance: /hazarddetectionunit_tb
+run
+run
+run
+run
+run
+run
+quit -sim
+# End time: 14:38:58 on Nov 21,2024, Elapsed time: 0:05:16
+# Errors: 0, Warnings: 0
+# Break key hit

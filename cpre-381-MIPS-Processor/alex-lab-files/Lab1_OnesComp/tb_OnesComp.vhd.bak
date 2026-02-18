@@ -1,0 +1,113 @@
+
+library IEEE;
+use IEEE.std_logic_1164.all;
+use IEEE.std_logic_textio.all;
+library std;
+use std.env.all;
+use std.textio.all;
+
+entity tb_OnesComp is	
+    generic(gCLK_HPER   : time := 10 ns);   -- Generic for half of the clock cycle period
+end tb_OnesComp;
+
+architecture structural of tb_OnesComp is
+
+    constant cCLK_PER  : time := gCLK_HPER * 2; -- Full clock cycle period
+
+    component OnesComp is
+        generic(N  :  integer  := 32);
+        Port (i_D0  :  in std_logic_vector  (N-1 downto 0);
+              o_O  : out std_logic_vector (N-1 downto 0));
+    end component;
+
+    signal CLK, reset  :  std_logic := '0';
+    signal d0 : std_logic_vector (32-1 downto 0);
+    signal o  : std_logic_vector (32-1 downto 0);
+
+begin
+
+    -- Instantiate the Unit Under Test (UUT)
+    DUT0 : OnesComp
+        generic MAP(N => 32)
+        port MAP(i_D0  =>  d0,
+                 o_O  =>  o);
+
+    -- Test process
+    P_TEST_CASES : process
+    begin
+        -- Test case 1: All zeros input
+        d0 <= "00000000000000000000000000000000";  -- Input: 32-bit all zeros
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "11111111111111111111111111111111"  -- Expected Output: 32-bit all ones
+          report "Test case 1 failed: All zeros input!" severity error;
+
+        -- Test case 2: All ones input
+        d0 <= "11111111111111111111111111111111";  -- Input: 32-bit all ones
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "00000000000000000000000000000000"  -- Expected Output: 32-bit all zeros
+          report "Test case 2 failed: All ones input!" severity error;
+
+        -- Test case 3: Alternating bits (0-1 pattern)
+        d0 <= "10101010101010101010101010101010";  -- Input: Alternating bits (0-1)
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "01010101010101010101010101010101"  -- Expected Output: Inverted alternating bits
+          report "Test case 3 failed: Alternating 0-1 pattern!" severity error;
+
+        -- Test case 4: Alternating bits (1-0 pattern)
+        d0 <= "01010101010101010101010101010101";  -- Input: Alternating bits (1-0)
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "10101010101010101010101010101010"  -- Expected Output: Inverted alternating bits
+          report "Test case 4 failed: Alternating 1-0 pattern!" severity error;
+
+        -- Test case 5: Random pattern (Half 1s, Half 0s)
+        d0 <= "11111111111111110000000000000000";  -- Input: Half ones, half zeros
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "00000000000000001111111111111111"  -- Expected Output: Inverted half
+          report "Test case 5 failed: Half 1s, Half 0s!" severity error;
+
+        -- Test case 6: Random pattern (Mixed random bits)
+        d0 <= "11001100110011001100110011001100";  -- Input: Random pattern
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "00110011001100110011001100110011"  -- Expected Output: Inverted random pattern
+          report "Test case 6 failed: Random pattern!" severity error;
+
+        -- Test case 7: Single 1 at MSB
+        d0 <= "10000000000000000000000000000000";  -- Input: MSB set to 1, rest zeros
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "01111111111111111111111111111111"  -- Expected Output: MSB inverted
+          report "Test case 7 failed: Single 1 at MSB!" severity error;
+
+        -- Test case 8: Single 1 at LSB
+        d0 <= "00000000000000000000000000000001";  -- Input: LSB set to 1, rest zeros
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "11111111111111111111111111111110"  -- Expected Output: LSB inverted
+          report "Test case 8 failed: Single 1 at LSB!" severity error;
+
+        -- Test case 9: All 0s except middle bit
+        d0 <= "00000000000000001000000000000000";  -- Input: Middle bit set to 1, rest zeros
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "11111111111111110111111111111111"  -- Expected Output: Inverted middle bit
+          report "Test case 9 failed: Single middle bit set!" severity error;
+
+        -- Test case 10: No change between clock cycles (Stability Test)
+        d0 <= "11110000111100001111000011110000";  -- Input: Random 4-bit alternating pattern
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "00001111000011110000111100001111"  -- Expected Output: Inverted pattern
+          report "Test case 10 failed: Random alternating 4-bit pattern!" severity error;
+
+        -- Test case 11: Input stays the same, Output should remain the same
+        wait for cCLK_PER;                        -- Wait for another clock cycle, without changing the input
+        assert o = "00001111000011110000111100001111"  -- Expected Output: Output should remain stable
+          report "Test case 11 failed: Output stability test!" severity error;
+
+        -- Test case 12: Changing input during clock cycle
+        d0 <= "00000000000000000000000000000001";  -- Change input in the middle
+        wait for cCLK_PER;                        -- Wait for one clock cycle
+        assert o = "11111111111111111111111111111110"  -- Expected Output: Inverted new input
+          report "Test case 12 failed: Change in input during clock cycle!" severity error;
+
+        -- Stop simulation after the tests
+        wait;
+    end process;
+
+end structural;

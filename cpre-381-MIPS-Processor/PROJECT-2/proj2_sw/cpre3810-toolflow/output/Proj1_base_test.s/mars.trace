@@ -1,0 +1,88 @@
+[inst #1] addi $8,$0,5
+Register Write to Reg: 0x08 Val: 0x00000005
+[inst #2] addi $9,$0,10
+Register Write to Reg: 0x09 Val: 0x0000000A
+[inst #3] addi $10,$0,-15
+Register Write to Reg: 0x0A Val: 0xFFFFFFF1
+[inst #4] addi $11,$0,20
+Register Write to Reg: 0x0B Val: 0x00000014
+[inst #5] add $12,$8,$9
+Register Write to Reg: 0x0C Val: 0x0000000F
+[inst #6] sub $13,$9,$8
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #7] addu $14,$8,$11
+Register Write to Reg: 0x0E Val: 0x00000019
+[inst #8] subu $15,$11,$8
+Register Write to Reg: 0x0F Val: 0x0000000F
+[inst #9] addi $24,$8,100
+Register Write to Reg: 0x18 Val: 0x00000069
+[inst #10] addiu $25,$8,100
+Register Write to Reg: 0x19 Val: 0x00000069
+[inst #11] and $16,$9,$11
+Register Write to Reg: 0x10 Val: 0x00000000
+[inst #12] andi $17,$9,15
+Register Write to Reg: 0x11 Val: 0x0000000A
+[inst #13] or $18,$9,$11
+Register Write to Reg: 0x12 Val: 0x0000001E
+[inst #14] ori $19,$9,15
+Register Write to Reg: 0x13 Val: 0x0000000F
+[inst #15] xor $20,$9,$11
+Register Write to Reg: 0x14 Val: 0x0000001E
+[inst #16] xori $21,$9,15
+Register Write to Reg: 0x15 Val: 0x00000005
+[inst #17] nor $22,$9,$11
+Register Write to Reg: 0x16 Val: 0xFFFFFFE1
+[inst #18] sll $23,$8,2
+Register Write to Reg: 0x17 Val: 0x00000014
+[inst #19] srl $26,$11,2
+Register Write to Reg: 0x1A Val: 0x00000005
+[inst #20] sra $27,$10,2
+Register Write to Reg: 0x1B Val: 0xFFFFFFFC
+[inst #21] slt $10,$8,$9
+Register Write to Reg: 0x0A Val: 0x00000001
+[inst #22] slti $11,$8,10
+Register Write to Reg: 0x0B Val: 0x00000001
+[inst #23] sltu $12,$8,$9
+Register Write to Reg: 0x0C Val: 0x00000001
+[inst #24] sltiu $13,$8,10
+Register Write to Reg: 0x0D Val: 0x00000001
+[inst #25] beq $8,$8,2
+[inst #26] bne $8,$9,2
+[inst #27] j 4194444
+[inst #28] sll $0,$0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #29] jal 4194472
+Register Write to Reg: 0x1F Val: 0x00400094
+[inst #30] addi $2,$0,1
+Register Write to Reg: 0x02 Val: 0x00000001
+[inst #31] jr $31
+[inst #32] sll $0,$0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #33] jal 4194484
+Register Write to Reg: 0x1F Val: 0x0040009C
+[inst #34] addi $2,$0,2
+Register Write to Reg: 0x02 Val: 0x00000002
+[inst #35] jr $31
+[inst #36] sll $0,$0,0
+Register Write to Reg: 0x00 Val: 0x00000000
+[inst #37] j 4194496
+[inst #38] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #39] nop 
+[inst #40] nop 
+[inst #41] ori $8,$1,24
+Register Write to Reg: 0x08 Val: 0x10010018
+[inst #42] nop 
+[inst #43] nop 
+[inst #44] sw $9,0($8)
+Memory Write to Addr: 0x10010018 Val: 0x0000000A
+[inst #45] lw $10,0($8)
+Register Write to Reg: 0x0A Val: 0x0000000A
+[inst #46] lui $11,4660
+Register Write to Reg: 0x0B Val: 0x12340000
+[inst #47] nop 
+[inst #48] nop 
+[inst #49] addu $12,$11,$0
+Register Write to Reg: 0x0C Val: 0x12340000
+[inst #50] halt 
+

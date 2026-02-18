@@ -1,0 +1,31 @@
+library IEEE;
+use IEEE.std_logic_1164.all;
+
+entity nor32bit is
+
+  port(i_A          : in std_logic_vector(31 downto 0);
+       i_B          : in std_logic_vector(31 downto 0);
+       o_F          : out std_logic_vector(31 downto 0));
+
+end nor32bit;
+
+architecture dataflow of nor32bit is
+
+
+  component inv32bit is
+     port(i_A          : in std_logic_vector(31 downto 0);
+          o_F          : out std_logic_vector(31 downto 0));
+  end component;
+
+signal o_outcome : std_logic_vector(31 downto 0);
+
+begin
+
+  o_outcome <= i_A or i_B;
+
+  GInv : inv32bit
+    port map(
+      i_A => o_outcome,
+      o_F => o_F
+    );
+end dataflow;

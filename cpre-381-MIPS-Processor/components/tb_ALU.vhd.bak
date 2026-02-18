@@ -1,0 +1,270 @@
+library IEEE;
+use IEEE.std_logic_1164.all;
+use IEEE.numeric_std.all;
+
+entity ALU_tb is
+  -- Testbench has no ports
+end ALU_tb;
+
+architecture behavioral of ALU_tb is
+
+  -- Component declaration for ALU
+  component ALU is
+    Generic (N: integer := 32);  -- Parameter to define the bit-width (default is 32 bits).
+    port(
+      i_Clk : in std_logic;
+      i_A   : in std_logic_vector(N-1 downto 0);  -- Operand A input.
+      i_B   : in std_logic_vector(N-1 downto 0);  -- Operand B input.
+      ALUOp : in std_logic_vector(3 downto 0);    -- Select operation
+      o_Sum : out std_logic_vector(N-1 downto 0); -- Output 
+      o_zero : out std_logic                     -- Zero flag
+    );   
+  end component;
+
+  -- Clock period definition
+  constant clk_period : time := 10 ns;
+
+  -- Signals to connect to ALU
+  signal i_Clk_tb  : std_logic := '0';
+  signal i_A_tb    : std_logic_vector(31 downto 0);
+  signal i_B_tb    : std_logic_vector(31 downto 0);
+  signal ALUOp_tb  : std_logic_vector(3 downto 0);
+  signal o_Sum_tb  : std_logic_vector(31 downto 0);
+  signal o_zero_tb : std_logic;
+
+begin
+
+  -- Instantiate the ALU
+  uut: ALU
+    port map(
+      i_Clk  => i_Clk_tb,
+      i_A    => i_A_tb,
+      i_B    => i_B_tb,
+      ALUOp  => ALUOp_tb,
+      o_Sum  => o_Sum_tb,
+      o_zero => o_zero_tb
+    );
+
+  -- Clock process definitions
+  clk_process : process
+  begin
+    i_Clk_tb <= '0';
+    wait for clk_period/2;
+    i_Clk_tb <= '1';
+    wait for clk_period/2;
+  end process;
+
+  -- Stimulus process
+  stimulus_process : process
+    variable expected_result : std_logic_vector(31 downto 0);
+    variable expected_zero   : std_logic;
+  begin
+    -- Wait for global reset
+    wait for clk_period * 2;
+
+    ------------------------------------------------------------------------
+    -- Test ADD instruction (ALUOp = "0000")
+    ------------------------------------------------------------------------
+    i_A_tb   <= x"00000005";  -- 5
+    i_B_tb   <= x"00000003";  -- 3
+    ALUOp_tb <= "0000";       -- ALUOp for ADD
+    wait for clk_period;
+
+    expected_result := std_logic_vector(unsigned(i_A_tb) + unsigned(i_B_tb));  -- Expected: 8
+    expected_zero   := '0';
+
+    assert o_Sum_tb = expected_result
+      report "ADD instruction failed: Expected " & integer'image(to_integer(unsigned(expected_result))) &
+             ", got " & integer'image(to_integer(unsigned(o_Sum_tb)))
+      severity error;
+
+    assert o_zero_tb = expected_zero
+      report "Zero flag incorrect for ADD instruction"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test SUB instruction (ALUOp = "0110")
+    ------------------------------------------------------------------------
+    i_A_tb   <= x"00000005";  -- 5
+    i_B_tb   <= x"00000005";  -- 5
+    ALUOp_tb <= "0110";       -- ALUOp for SUB
+    wait for clk_period;
+
+    expected_result := std_logic_vector(unsigned(i_A_tb) - unsigned(i_B_tb));  -- Expected: 0
+    expected_zero   := '1';
+
+    assert o_Sum_tb = expected_result
+      report "SUB instruction failed: Expected " & integer'image(to_integer(unsigned(expected_result))) &
+             ", got " & integer'image(to_integer(unsigned(o_Sum_tb)))
+      severity error;
+
+    assert o_zero_tb = expected_zero
+      report "Zero flag incorrect for SUB instruction"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test AND instruction (ALUOp = "0001")
+    ------------------------------------------------------------------------
+    i_A_tb   <= x"0F0F0F0F";
+    i_B_tb   <= x"00FF00FF";
+    ALUOp_tb <= "0001";       -- ALUOp for AND
+    wait for clk_period;
+
+    expected_result := i_A_tb and i_B_tb;  -- Bitwise AND
+    expected_zero   := '0';
+
+    assert o_Sum_tb = expected_result
+      report "AND instruction failed"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test OR instruction (ALUOp = "0010")
+    ------------------------------------------------------------------------
+    i_A_tb   <= x"0F0F0F0F";
+    i_B_tb   <= x"00FF00FF";
+    ALUOp_tb <= "0010";       -- ALUOp for OR
+    wait for clk_period;
+
+    expected_result := i_A_tb or i_B_tb;   -- Bitwise OR
+    expected_zero   := '0';
+
+    assert o_Sum_tb = expected_result
+      report "OR instruction failed"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test XOR instruction (ALUOp = "0011")
+    ------------------------------------------------------------------------
+    i_A_tb   <= x"FFFF0000";
+    i_B_tb   <= x"00FF00FF";
+    ALUOp_tb <= "0011";       -- ALUOp for XOR
+    wait for clk_period;
+
+    expected_result := i_A_tb xor i_B_tb;  -- Bitwise XOR
+    expected_zero   := '0';
+
+    assert o_Sum_tb = expected_result
+      report "XOR instruction failed"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test NOR instruction (ALUOp = "0111")
+    ------------------------------------------------------------------------
+    i_A_tb   <= x"0F0F0F0F";
+    i_B_tb   <= x"00FF00FF";
+    ALUOp_tb <= "0111";       -- ALUOp for NOR
+    wait for clk_period;
+
+    expected_result := not (i_A_tb or i_B_tb);  -- Bitwise NOR
+    expected_zero   := '0';
+
+    assert o_Sum_tb = expected_result
+      report "NOR instruction failed"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test SLL instruction (ALUOp = "0100")
+    -- Note: Shift amount is taken from i_B(10 downto 6)
+    ------------------------------------------------------------------------
+    i_A_tb        <= x"00000001";          -- Value to shift
+    i_B_tb(10 downto 6) <= "00100";       -- Shift amount: 4
+    i_B_tb(31 downto 11) <= (others => '0');
+    i_B_tb(5 downto 0)   <= (others => '0');
+    ALUOp_tb      <= "0100";              -- ALUOp for SLL
+    wait for clk_period;
+
+    expected_result := std_logic_vector(shift_left(unsigned(i_A_tb), 4));  -- Expected: 16
+    expected_zero   := '0';
+
+    assert o_Sum_tb = expected_result
+      report "SLL instruction failed"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test SRL instruction (ALUOp = "0101")
+    ------------------------------------------------------------------------
+    i_A_tb        <= x"00000010";          -- Value to shift
+    i_B_tb(10 downto 6) <= "00001";       -- Shift amount: 1
+    i_B_tb(31 downto 11) <= (others => '0');
+    i_B_tb(5 downto 0)   <= (others => '0');
+    ALUOp_tb      <= "0101";              -- ALUOp for SRL
+    wait for clk_period;
+
+    expected_result := std_logic_vector(shift_right(unsigned(i_A_tb), 1));  -- Expected: 8
+    expected_zero   := '0';
+
+    assert o_Sum_tb = expected_result
+      report "SRL instruction failed"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test SRA instruction (ALUOp = "1000")
+    ------------------------------------------------------------------------
+    i_A_tb        <= x"80000000";          -- Negative number in two's complement
+    i_B_tb(10 downto 6) <= "00001";       -- Shift amount: 1
+    i_B_tb(31 downto 11) <= (others => '0');
+    i_B_tb(5 downto 0)   <= (others => '0');
+    ALUOp_tb      <= "1000";              -- ALUOp for SRA
+    wait for clk_period;
+
+    expected_result := std_logic_vector(shift_right(signed(i_A_tb), 1));  -- Arithmetic shift
+    expected_zero   := '0';
+
+    assert o_Sum_tb = expected_result
+      report "SRA instruction failed"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test LUI instruction (ALUOp = "1001")
+    ------------------------------------------------------------------------
+    i_B_tb(15 downto 0)  <= x"1234";      -- Immediate value
+    i_B_tb(31 downto 16) <= (others => '0');
+    i_A_tb <= (others => '0');            -- Unused for LUI
+    ALUOp_tb <= "1001";                   -- ALUOp for LUI
+    wait for clk_period;
+
+    expected_result(31 downto 16) := i_B_tb(15 downto 0);  -- Load upper 16 bits
+    expected_result(15 downto 0)  := (others => '0');
+    expected_zero := '0';
+
+    assert o_Sum_tb = expected_result
+      report "LUI instruction failed"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test Zero flag for non-zero result
+    ------------------------------------------------------------------------
+    i_A_tb   <= x"00000001";
+    i_B_tb   <= x"00000001";
+    ALUOp_tb <= "0000";       -- ALUOp for ADD
+    wait for clk_period;
+
+    expected_zero := '0';
+
+    assert o_zero_tb = expected_zero
+      report "Zero flag incorrect for non-zero result"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- Test Zero flag for zero result
+    ------------------------------------------------------------------------
+    i_A_tb   <= x"FFFFFFFF";
+    i_B_tb   <= x"00000001";
+    ALUOp_tb <= "0000";       -- ALUOp for ADD (Overflow case)
+    wait for clk_period;
+
+    expected_zero := '0';  -- Result is 0x00000000 (due to overflow)
+
+    assert o_zero_tb = '0'
+      report "Zero flag incorrect for overflow result"
+      severity error;
+
+    ------------------------------------------------------------------------
+    -- End of test
+    ------------------------------------------------------------------------
+    report "ALU testbench completed successfully";
+    wait;
+  end process;
+
+end behavioral;
+

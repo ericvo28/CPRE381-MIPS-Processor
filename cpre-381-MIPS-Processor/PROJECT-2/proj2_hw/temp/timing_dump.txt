@@ -1,0 +1,685 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Wed Dec  4 10:44:31 2024
+Info: Command: quartus_sta --sdc=toolflow.sdc toolflow --do_report_timing
+Info: qsta_default_script.tcl version: #1
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Warning (335093): The Timing Analyzer is analyzing 1 combinational loops as latches. For more details, run the Check Timing command in the Timing Analyzer or view the "User-Specified and Inferred Latches" table in the Analysis & Synthesis report.
+Info (332104): Reading SDC File: 'toolflow.sdc'
+Warning (332060): Node: mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0~portb_address_reg0 was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch s_CtrlWB[3] is being clocked by mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0~portb_address_reg0
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -3.067
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -3.067             -77.671 iCLK 
+Info (332146): Worst-case hold slack is 0.431
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.431               0.000 iCLK 
+Info (332146): Worst-case recovery slack is 16.322
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    16.322               0.000 iCLK 
+Info (332146): Worst-case removal slack is 2.569
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     2.569               0.000 iCLK 
+Info (332146): Worst-case minimum pulse width slack is 9.602
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.602               0.000 iCLK 
+Info (332115): Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -3.067
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is -3.067 (VIOLATED)
+    Info (332115): ===================================================================
+    Info (332115): From Node    : ExecuteMemory:EXMEM|dffg:\G_NBit_REG_Instr:26:RegI|s_Q
+    Info (332115): To Node      : DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      5.722      5.722  R        clock network delay
+    Info (332115):      5.954      0.232     uTco  ExecuteMemory:EXMEM|dffg:\G_NBit_REG_Instr:26:RegI|s_Q
+    Info (332115):      5.954      0.000 FF  CELL  EXMEM|\G_NBit_REG_Instr:26:RegI|s_Q|q
+    Info (332115):      6.344      0.390 FF    IC  ForwardingUnit_inst|Equal2~0|datab
+    Info (332115):      6.750      0.406 FR  CELL  ForwardingUnit_inst|Equal2~0|combout
+    Info (332115):      7.142      0.392 RR    IC  ForwardingUnit_inst|s_EXMEMrd[1]~4|datac
+    Info (332115):      7.412      0.270 RF  CELL  ForwardingUnit_inst|s_EXMEMrd[1]~4|combout
+    Info (332115):      8.091      0.679 FF    IC  ForwardingUnit_inst|Equal10~0|dataa
+    Info (332115):      8.497      0.406 FR  CELL  ForwardingUnit_inst|Equal10~0|combout
+    Info (332115):      8.702      0.205 RR    IC  ForwardingUnit_inst|o_ForwardMuxA[1]~1|datad
+    Info (332115):      8.841      0.139 RF  CELL  ForwardingUnit_inst|o_ForwardMuxA[1]~1|combout
+    Info (332115):      9.145      0.304 FF    IC  ForwardingUnit_inst|o_ForwardMuxB[1]|datab
+    Info (332115):      9.501      0.356 FF  CELL  ForwardingUnit_inst|o_ForwardMuxB[1]|combout
+    Info (332115):      9.790      0.289 FF    IC  ForwardMUXB_inst|\G_NBit_MUX:17:MUXI|o_O~2|dataa
+    Info (332115):     10.214      0.424 FF  CELL  ForwardMUXB_inst|\G_NBit_MUX:17:MUXI|o_O~2|combout
+    Info (332115):     11.188      0.974 FF    IC  ForwardMUXB_inst|\G_NBit_MUX:1:MUXI|o_O~0|datac
+    Info (332115):     11.469      0.281 FF  CELL  ForwardMUXB_inst|\G_NBit_MUX:1:MUXI|o_O~0|combout
+    Info (332115):     11.697      0.228 FF    IC  ForwardMUXB_inst|\G_NBit_MUX:1:MUXI|o_O~1|datad
+    Info (332115):     11.847      0.150 FR  CELL  ForwardMUXB_inst|\G_NBit_MUX:1:MUXI|o_O~1|combout
+    Info (332115):     12.593      0.746 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:1:AdderI|g_Or|o_F~0|datab
+    Info (332115):     12.981      0.388 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:1:AdderI|g_Or|o_F~0|combout
+    Info (332115):     13.209      0.228 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:3:AdderI|g_Or|o_F~0|datad
+    Info (332115):     13.364      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:3:AdderI|g_Or|o_F~0|combout
+    Info (332115):     13.593      0.229 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:4:AdderI|g_Or|o_F~0|datad
+    Info (332115):     13.748      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:4:AdderI|g_Or|o_F~0|combout
+    Info (332115):     13.982      0.234 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:6:AdderI|g_Or|o_F~0|datad
+    Info (332115):     14.137      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:6:AdderI|g_Or|o_F~0|combout
+    Info (332115):     14.366      0.229 RR    IC  ALU_Inst|Mux23~1|datad
+    Info (332115):     14.521      0.155 RR  CELL  ALU_Inst|Mux23~1|combout
+    Info (332115):     14.748      0.227 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:8:AdderI|g_Or|o_F~0|datad
+    Info (332115):     14.903      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:8:AdderI|g_Or|o_F~0|combout
+    Info (332115):     15.130      0.227 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:10:AdderI|g_Or|o_F~0|datad
+    Info (332115):     15.285      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:10:AdderI|g_Or|o_F~0|combout
+    Info (332115):     15.512      0.227 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:11:AdderI|g_Or|o_F~0|datad
+    Info (332115):     15.667      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:11:AdderI|g_Or|o_F~0|combout
+    Info (332115):     15.894      0.227 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:13:AdderI|g_Or|o_F~0|datad
+    Info (332115):     16.049      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:13:AdderI|g_Or|o_F~0|combout
+    Info (332115):     16.276      0.227 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:14:AdderI|g_Or|o_F~0|datad
+    Info (332115):     16.431      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:14:AdderI|g_Or|o_F~0|combout
+    Info (332115):     16.661      0.230 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:16:AdderI|g_Or|o_F~0|datad
+    Info (332115):     16.816      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:16:AdderI|g_Or|o_F~0|combout
+    Info (332115):     17.042      0.226 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:17:AdderI|g_Or|o_F~0|datac
+    Info (332115):     17.329      0.287 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:17:AdderI|g_Or|o_F~0|combout
+    Info (332115):     18.276      0.947 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:19:AdderI|g_Or|o_F~0|datad
+    Info (332115):     18.431      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:19:AdderI|g_Or|o_F~0|combout
+    Info (332115):     18.643      0.212 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:20:AdderI|g_Or|o_F~0|datad
+    Info (332115):     18.798      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:20:AdderI|g_Or|o_F~0|combout
+    Info (332115):     19.024      0.226 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:22:AdderI|g_Or|o_F~0|datad
+    Info (332115):     19.179      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:22:AdderI|g_Or|o_F~0|combout
+    Info (332115):     19.391      0.212 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:23:AdderI|g_Or|o_F~0|datad
+    Info (332115):     19.546      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:23:AdderI|g_Or|o_F~0|combout
+    Info (332115):     19.773      0.227 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:25:AdderI|g_Or|o_F~0|datad
+    Info (332115):     19.928      0.155 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:25:AdderI|g_Or|o_F~0|combout
+    Info (332115):     20.610      0.682 RR    IC  ALU_Inst|Mux5~6|datac
+    Info (332115):     20.880      0.270 RF  CELL  ALU_Inst|Mux5~6|combout
+    Info (332115):     21.108      0.228 FF    IC  ALU_Inst|Mux5~7|datad
+    Info (332115):     21.258      0.150 FR  CELL  ALU_Inst|Mux5~7|combout
+    Info (332115):     21.463      0.205 RR    IC  ALU_Inst|Mux5~8|datad
+    Info (332115):     21.618      0.155 RR  CELL  ALU_Inst|Mux5~8|combout
+    Info (332115):     21.822      0.204 RR    IC  ALU_Inst|Mux5~9|datad
+    Info (332115):     21.977      0.155 RR  CELL  ALU_Inst|Mux5~9|combout
+    Info (332115):     22.180      0.203 RR    IC  ALU_Inst|Mux5~10|datad
+    Info (332115):     22.335      0.155 RR  CELL  ALU_Inst|Mux5~10|combout
+    Info (332115):     23.240      0.905 RR    IC  ALU_Inst|Mux5~11|datad
+    Info (332115):     23.395      0.155 RR  CELL  ALU_Inst|Mux5~11|combout
+    Info (332115):     24.137      0.742 RR    IC  ForwardBranchRs_inst|\G_NBit_MUX:26:MUXI|o_O~1|datad
+    Info (332115):     24.292      0.155 RR  CELL  ForwardBranchRs_inst|\G_NBit_MUX:26:MUXI|o_O~1|combout
+    Info (332115):     24.964      0.672 RR    IC  Equal4~45|datad
+    Info (332115):     25.103      0.139 RF  CELL  Equal4~45|combout
+    Info (332115):     25.371      0.268 FF    IC  Equal4~46|datab
+    Info (332115):     25.702      0.331 FF  CELL  Equal4~46|combout
+    Info (332115):     25.935      0.233 FF    IC  Equal4~47|datac
+    Info (332115):     26.216      0.281 FF  CELL  Equal4~47|combout
+    Info (332115):     26.443      0.227 FF    IC  s_BranchTaken~1|datad
+    Info (332115):     26.593      0.150 FR  CELL  s_BranchTaken~1|combout
+    Info (332115):     26.820      0.227 RR    IC  IDEX|\G_NBit_REG_PCNext:8:RegI|s_Q~2|datad
+    Info (332115):     26.975      0.155 RR  CELL  IDEX|\G_NBit_REG_PCNext:8:RegI|s_Q~2|combout
+    Info (332115):     28.107      1.132 RR    IC  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~0|datad
+    Info (332115):     28.246      0.139 RF  CELL  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~0|combout
+    Info (332115):     28.473      0.227 FF    IC  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~1|datad
+    Info (332115):     28.623      0.150 FR  CELL  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~1|combout
+    Info (332115):     28.623      0.000 RR    IC  IDEX|\G_NBit_REG_PCNext:14:RegI|s_Q|d
+    Info (332115):     28.710      0.087 RR  CELL  DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     25.491      5.491  R        clock network delay
+    Info (332115):     25.645      0.154           clock pessimism removed
+    Info (332115):     25.625     -0.020           clock uncertainty
+    Info (332115):     25.643      0.018     uTsu  DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Data Arrival Time  :    28.710
+    Info (332115): Data Required Time :    25.643
+    Info (332115): Slack              :    -3.067 (VIOLATED)
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.431
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.431 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : DecodeExecute:IDEX|dffg:\G_NBit_REG_RegDst:3:RegI|s_Q
+    Info (332115): To Node      : ExecuteMemory:EXMEM|dffg:\G_NBit_REG_RegDst:3:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      5.508      5.508  R        clock network delay
+    Info (332115):      5.740      0.232     uTco  DecodeExecute:IDEX|dffg:\G_NBit_REG_RegDst:3:RegI|s_Q
+    Info (332115):      5.740      0.000 RR  CELL  IDEX|\G_NBit_REG_RegDst:3:RegI|s_Q|q
+    Info (332115):      5.985      0.245 RR    IC  EXMEM|\G_NBit_REG_RegDst:3:RegI|s_Q~feeder|datad
+    Info (332115):      6.134      0.149 RR  CELL  EXMEM|\G_NBit_REG_RegDst:3:RegI|s_Q~feeder|combout
+    Info (332115):      6.134      0.000 RR    IC  EXMEM|\G_NBit_REG_RegDst:3:RegI|s_Q|d
+    Info (332115):      6.203      0.069 RR  CELL  ExecuteMemory:EXMEM|dffg:\G_NBit_REG_RegDst:3:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      5.740      5.740  R        clock network delay
+    Info (332115):      5.586     -0.154           clock pessimism removed
+    Info (332115):      5.586      0.000           clock uncertainty
+    Info (332115):      5.772      0.186      uTh  ExecuteMemory:EXMEM|dffg:\G_NBit_REG_RegDst:3:RegI|s_Q
+    Info (332115): Data Arrival Time  :     6.203
+    Info (332115): Data Required Time :     5.772
+    Info (332115): Slack              :     0.431 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 16.322
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -recovery
+    Info (332115): -stdout
+Info (332115): Path #1: Recovery slack is 16.322 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115): To Node      : FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:1:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      6.217      6.217  R        clock network delay
+    Info (332115):      6.449      0.232     uTco  DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115):      6.449      0.000 FF  CELL  IDEX|\G_NBit_REG_CtrlEX:7:RegI|s_Q|q
+    Info (332115):      6.777      0.328 FF    IC  s_IRRst~0|datad
+    Info (332115):      6.902      0.125 FF  CELL  s_IRRst~0|combout
+    Info (332115):      8.557      1.655 FF    IC  IFID|\G_NBit_REG_ADDER:1:RegI|s_Q|clrn
+    Info (332115):      9.338      0.781 FR  CELL  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:1:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     25.508      5.508  R        clock network delay
+    Info (332115):     25.662      0.154           clock pessimism removed
+    Info (332115):     25.642     -0.020           clock uncertainty
+    Info (332115):     25.660      0.018     uTsu  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:1:RegI|s_Q
+    Info (332115): Data Arrival Time  :     9.338
+    Info (332115): Data Required Time :    25.660
+    Info (332115): Slack              :    16.322 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 2.569
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -removal
+    Info (332115): -stdout
+Info (332115): Path #1: Removal slack is 2.569 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115): To Node      : FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      5.966      5.966  R        clock network delay
+    Info (332115):      6.198      0.232     uTco  DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115):      6.198      0.000 RR  CELL  IDEX|\G_NBit_REG_CtrlEX:7:RegI|s_Q|q
+    Info (332115):      6.444      0.246 RR    IC  s_IRRst~0|datad
+    Info (332115):      6.593      0.149 RR  CELL  s_IRRst~0|combout
+    Info (332115):      7.609      1.016 RR    IC  IFID|\G_NBit_REG_ADDER:3:RegI|s_Q|clrn
+    Info (332115):      8.338      0.729 RF  CELL  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      5.737      5.737  R        clock network delay
+    Info (332115):      5.583     -0.154           clock pessimism removed
+    Info (332115):      5.583      0.000           clock uncertainty
+    Info (332115):      5.769      0.186      uTh  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Data Arrival Time  :     8.338
+    Info (332115): Data Required Time :     5.769
+    Info (332115): Slack              :     2.569 
+    Info (332115): ===================================================================
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Warning (332060): Node: mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0~portb_address_reg0 was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch s_CtrlWB[3] is being clocked by mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0~portb_address_reg0
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -1.322
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -1.322             -23.400 iCLK 
+Info (332146): Worst-case hold slack is 0.396
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.396               0.000 iCLK 
+Info (332146): Worst-case recovery slack is 16.634
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    16.634               0.000 iCLK 
+Info (332146): Worst-case removal slack is 2.361
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     2.361               0.000 iCLK 
+Info (332146): Worst-case minimum pulse width slack is 9.624
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.624               0.000 iCLK 
+Info (332115): Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -1.322
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is -1.322 (VIOLATED)
+    Info (332115): ===================================================================
+    Info (332115): From Node    : ExecuteMemory:EXMEM|dffg:\G_NBit_REG_Instr:26:RegI|s_Q
+    Info (332115): To Node      : DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      5.269      5.269  R        clock network delay
+    Info (332115):      5.482      0.213     uTco  ExecuteMemory:EXMEM|dffg:\G_NBit_REG_Instr:26:RegI|s_Q
+    Info (332115):      5.482      0.000 FF  CELL  EXMEM|\G_NBit_REG_Instr:26:RegI|s_Q|q
+    Info (332115):      5.833      0.351 FF    IC  ForwardingUnit_inst|Equal2~0|datab
+    Info (332115):      6.194      0.361 FR  CELL  ForwardingUnit_inst|Equal2~0|combout
+    Info (332115):      6.563      0.369 RR    IC  ForwardingUnit_inst|s_EXMEMrd[1]~4|datac
+    Info (332115):      6.826      0.263 RR  CELL  ForwardingUnit_inst|s_EXMEMrd[1]~4|combout
+    Info (332115):      7.475      0.649 RR    IC  ForwardingUnit_inst|Equal10~0|dataa
+    Info (332115):      7.867      0.392 RF  CELL  ForwardingUnit_inst|Equal10~0|combout
+    Info (332115):      8.075      0.208 FF    IC  ForwardingUnit_inst|o_ForwardMuxA[1]~1|datad
+    Info (332115):      8.209      0.134 FR  CELL  ForwardingUnit_inst|o_ForwardMuxA[1]~1|combout
+    Info (332115):      8.456      0.247 RR    IC  ForwardingUnit_inst|o_ForwardMuxB[1]|datab
+    Info (332115):      8.769      0.313 RR  CELL  ForwardingUnit_inst|o_ForwardMuxB[1]|combout
+    Info (332115):      8.996      0.227 RR    IC  ForwardMUXB_inst|\G_NBit_MUX:17:MUXI|o_O~2|dataa
+    Info (332115):      9.376      0.380 RR  CELL  ForwardMUXB_inst|\G_NBit_MUX:17:MUXI|o_O~2|combout
+    Info (332115):     10.295      0.919 RR    IC  ForwardMUXB_inst|\G_NBit_MUX:1:MUXI|o_O~0|datac
+    Info (332115):     10.560      0.265 RR  CELL  ForwardMUXB_inst|\G_NBit_MUX:1:MUXI|o_O~0|combout
+    Info (332115):     10.748      0.188 RR    IC  ForwardMUXB_inst|\G_NBit_MUX:1:MUXI|o_O~1|datad
+    Info (332115):     10.892      0.144 RR  CELL  ForwardMUXB_inst|\G_NBit_MUX:1:MUXI|o_O~1|combout
+    Info (332115):     11.603      0.711 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:1:AdderI|g_Or|o_F~0|datab
+    Info (332115):     11.954      0.351 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:1:AdderI|g_Or|o_F~0|combout
+    Info (332115):     12.164      0.210 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:3:AdderI|g_Or|o_F~0|datad
+    Info (332115):     12.308      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:3:AdderI|g_Or|o_F~0|combout
+    Info (332115):     12.519      0.211 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:4:AdderI|g_Or|o_F~0|datad
+    Info (332115):     12.663      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:4:AdderI|g_Or|o_F~0|combout
+    Info (332115):     12.878      0.215 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:6:AdderI|g_Or|o_F~0|datad
+    Info (332115):     13.022      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:6:AdderI|g_Or|o_F~0|combout
+    Info (332115):     13.233      0.211 RR    IC  ALU_Inst|Mux23~1|datad
+    Info (332115):     13.377      0.144 RR  CELL  ALU_Inst|Mux23~1|combout
+    Info (332115):     13.587      0.210 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:8:AdderI|g_Or|o_F~0|datad
+    Info (332115):     13.731      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:8:AdderI|g_Or|o_F~0|combout
+    Info (332115):     13.940      0.209 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:10:AdderI|g_Or|o_F~0|datad
+    Info (332115):     14.084      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:10:AdderI|g_Or|o_F~0|combout
+    Info (332115):     14.293      0.209 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:11:AdderI|g_Or|o_F~0|datad
+    Info (332115):     14.437      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:11:AdderI|g_Or|o_F~0|combout
+    Info (332115):     14.646      0.209 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:13:AdderI|g_Or|o_F~0|datad
+    Info (332115):     14.790      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:13:AdderI|g_Or|o_F~0|combout
+    Info (332115):     14.999      0.209 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:14:AdderI|g_Or|o_F~0|datad
+    Info (332115):     15.143      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:14:AdderI|g_Or|o_F~0|combout
+    Info (332115):     15.356      0.213 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:16:AdderI|g_Or|o_F~0|datad
+    Info (332115):     15.500      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:16:AdderI|g_Or|o_F~0|combout
+    Info (332115):     15.708      0.208 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:17:AdderI|g_Or|o_F~0|datac
+    Info (332115):     15.973      0.265 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:17:AdderI|g_Or|o_F~0|combout
+    Info (332115):     16.854      0.881 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:19:AdderI|g_Or|o_F~0|datad
+    Info (332115):     16.998      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:19:AdderI|g_Or|o_F~0|combout
+    Info (332115):     17.193      0.195 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:20:AdderI|g_Or|o_F~0|datad
+    Info (332115):     17.337      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:20:AdderI|g_Or|o_F~0|combout
+    Info (332115):     17.545      0.208 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:22:AdderI|g_Or|o_F~0|datad
+    Info (332115):     17.689      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:22:AdderI|g_Or|o_F~0|combout
+    Info (332115):     17.884      0.195 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:23:AdderI|g_Or|o_F~0|datad
+    Info (332115):     18.028      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:23:AdderI|g_Or|o_F~0|combout
+    Info (332115):     18.238      0.210 RR    IC  ALU_Inst|GAdd|\G_NBit_ADDER:25:AdderI|g_Or|o_F~0|datad
+    Info (332115):     18.382      0.144 RR  CELL  ALU_Inst|GAdd|\G_NBit_ADDER:25:AdderI|g_Or|o_F~0|combout
+    Info (332115):     19.026      0.644 RR    IC  ALU_Inst|Mux5~6|datac
+    Info (332115):     19.291      0.265 RR  CELL  ALU_Inst|Mux5~6|combout
+    Info (332115):     19.479      0.188 RR    IC  ALU_Inst|Mux5~7|datad
+    Info (332115):     19.623      0.144 RR  CELL  ALU_Inst|Mux5~7|combout
+    Info (332115):     19.812      0.189 RR    IC  ALU_Inst|Mux5~8|datad
+    Info (332115):     19.956      0.144 RR  CELL  ALU_Inst|Mux5~8|combout
+    Info (332115):     20.144      0.188 RR    IC  ALU_Inst|Mux5~9|datad
+    Info (332115):     20.288      0.144 RR  CELL  ALU_Inst|Mux5~9|combout
+    Info (332115):     20.475      0.187 RR    IC  ALU_Inst|Mux5~10|datad
+    Info (332115):     20.619      0.144 RR  CELL  ALU_Inst|Mux5~10|combout
+    Info (332115):     21.471      0.852 RR    IC  ALU_Inst|Mux5~11|datad
+    Info (332115):     21.615      0.144 RR  CELL  ALU_Inst|Mux5~11|combout
+    Info (332115):     22.311      0.696 RR    IC  ForwardBranchRs_inst|\G_NBit_MUX:26:MUXI|o_O~1|datad
+    Info (332115):     22.455      0.144 RR  CELL  ForwardBranchRs_inst|\G_NBit_MUX:26:MUXI|o_O~1|combout
+    Info (332115):     23.088      0.633 RR    IC  Equal4~45|datad
+    Info (332115):     23.232      0.144 RR  CELL  Equal4~45|combout
+    Info (332115):     23.449      0.217 RR    IC  Equal4~46|datab
+    Info (332115):     23.777      0.328 RR  CELL  Equal4~46|combout
+    Info (332115):     23.962      0.185 RR    IC  Equal4~47|datac
+    Info (332115):     24.225      0.263 RR  CELL  Equal4~47|combout
+    Info (332115):     24.413      0.188 RR    IC  s_BranchTaken~1|datad
+    Info (332115):     24.557      0.144 RR  CELL  s_BranchTaken~1|combout
+    Info (332115):     24.766      0.209 RR    IC  IDEX|\G_NBit_REG_PCNext:8:RegI|s_Q~2|datad
+    Info (332115):     24.910      0.144 RR  CELL  IDEX|\G_NBit_REG_PCNext:8:RegI|s_Q~2|combout
+    Info (332115):     25.965      1.055 RR    IC  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~0|datad
+    Info (332115):     26.109      0.144 RR  CELL  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~0|combout
+    Info (332115):     26.297      0.188 RR    IC  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~1|datad
+    Info (332115):     26.441      0.144 RR  CELL  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~1|combout
+    Info (332115):     26.441      0.000 RR    IC  IDEX|\G_NBit_REG_PCNext:14:RegI|s_Q|d
+    Info (332115):     26.521      0.080 RR  CELL  DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     25.063      5.063  R        clock network delay
+    Info (332115):     25.200      0.137           clock pessimism removed
+    Info (332115):     25.180     -0.020           clock uncertainty
+    Info (332115):     25.199      0.019     uTsu  DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Data Arrival Time  :    26.521
+    Info (332115): Data Required Time :    25.199
+    Info (332115): Slack              :    -1.322 (VIOLATED)
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.396
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.396 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : ExecuteMemory:EXMEM|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115): To Node      : MemoryWriteback:MEMWB|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      5.089      5.089  R        clock network delay
+    Info (332115):      5.302      0.213     uTco  ExecuteMemory:EXMEM|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115):      5.302      0.000 RR  CELL  EXMEM|\G_NBit_REG_CtrlWB:0:RegI|s_Q|q
+    Info (332115):      5.526      0.224 RR    IC  MEMWB|\G_NBit_REG_CtrlWB:0:RegI|s_Q~feeder|datad
+    Info (332115):      5.665      0.139 RR  CELL  MEMWB|\G_NBit_REG_CtrlWB:0:RegI|s_Q~feeder|combout
+    Info (332115):      5.665      0.000 RR    IC  MEMWB|\G_NBit_REG_CtrlWB:0:RegI|s_Q|d
+    Info (332115):      5.727      0.062 RR  CELL  MemoryWriteback:MEMWB|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      5.297      5.297  R        clock network delay
+    Info (332115):      5.160     -0.137           clock pessimism removed
+    Info (332115):      5.160      0.000           clock uncertainty
+    Info (332115):      5.331      0.171      uTh  MemoryWriteback:MEMWB|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115): Data Arrival Time  :     5.727
+    Info (332115): Data Required Time :     5.331
+    Info (332115): Slack              :     0.396 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 16.634
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -recovery
+    Info (332115): -stdout
+Info (332115): Path #1: Recovery slack is 16.634 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115): To Node      : FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:1:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      5.728      5.728  R        clock network delay
+    Info (332115):      5.941      0.213     uTco  DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115):      5.941      0.000 RR  CELL  IDEX|\G_NBit_REG_CtrlEX:7:RegI|s_Q|q
+    Info (332115):      6.176      0.235 RR    IC  s_IRRst~0|datad
+    Info (332115):      6.320      0.144 RR  CELL  s_IRRst~0|combout
+    Info (332115):      7.890      1.570 RR    IC  IFID|\G_NBit_REG_ADDER:1:RegI|s_Q|clrn
+    Info (332115):      8.580      0.690 RF  CELL  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:1:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     25.078      5.078  R        clock network delay
+    Info (332115):     25.215      0.137           clock pessimism removed
+    Info (332115):     25.195     -0.020           clock uncertainty
+    Info (332115):     25.214      0.019     uTsu  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:1:RegI|s_Q
+    Info (332115): Data Arrival Time  :     8.580
+    Info (332115): Data Required Time :    25.214
+    Info (332115): Slack              :    16.634 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 2.361
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -removal
+    Info (332115): -stdout
+Info (332115): Path #1: Removal slack is 2.361 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115): To Node      : FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      5.503      5.503  R        clock network delay
+    Info (332115):      5.716      0.213     uTco  DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115):      5.716      0.000 FF  CELL  IDEX|\G_NBit_REG_CtrlEX:7:RegI|s_Q|q
+    Info (332115):      6.002      0.286 FF    IC  s_IRRst~0|datad
+    Info (332115):      6.107      0.105 FF  CELL  s_IRRst~0|combout
+    Info (332115):      7.017      0.910 FF    IC  IFID|\G_NBit_REG_ADDER:3:RegI|s_Q|clrn
+    Info (332115):      7.680      0.663 FR  CELL  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      5.285      5.285  R        clock network delay
+    Info (332115):      5.148     -0.137           clock pessimism removed
+    Info (332115):      5.148      0.000           clock uncertainty
+    Info (332115):      5.319      0.171      uTh  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Data Arrival Time  :     7.680
+    Info (332115): Data Required Time :     5.319
+    Info (332115): Slack              :     2.361 
+    Info (332115): ===================================================================
+Info: Analyzing Fast 1200mV 0C Model
+Warning (332060): Node: mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0~portb_address_reg0 was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch s_CtrlWB[3] is being clocked by mem:IMem|altsyncram:ram_rtl_0|altsyncram_02e1:auto_generated|ram_block1a0~portb_address_reg0
+Info (332146): Worst-case setup slack is 3.712
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     3.712               0.000 iCLK 
+Info (332146): Worst-case hold slack is 0.188
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.188               0.000 iCLK 
+Info (332146): Worst-case recovery slack is 18.021
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    18.021               0.000 iCLK 
+Info (332146): Worst-case removal slack is 1.224
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     1.224               0.000 iCLK 
+Info (332146): Worst-case minimum pulse width slack is 9.106
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.106               0.000 iCLK 
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 3.712
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 3.712 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : RegisterFile:Reg_File|N_bit_register:\gen_regs:21:reg_inst|dffg:\gen_dff:3:dff_inst|s_Q
+    Info (332115): To Node      : DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Launch Clock : iCLK (INVERTED)
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     10.000     10.000           launch edge time
+    Info (332115):     13.475      3.475  F        clock network delay
+    Info (332115):     13.580      0.105     uTco  RegisterFile:Reg_File|N_bit_register:\gen_regs:21:reg_inst|dffg:\gen_dff:3:dff_inst|s_Q
+    Info (332115):     13.580      0.000 FF  CELL  Reg_File|\gen_regs:21:reg_inst|\gen_dff:3:dff_inst|s_Q|q
+    Info (332115):     14.280      0.700 FF    IC  Reg_File|Mux60~4|datad
+    Info (332115):     14.343      0.063 FF  CELL  Reg_File|Mux60~4|combout
+    Info (332115):     14.474      0.131 FF    IC  Reg_File|Mux60~5|datab
+    Info (332115):     14.667      0.193 FF  CELL  Reg_File|Mux60~5|combout
+    Info (332115):     15.510      0.843 FF    IC  Reg_File|Mux60~8|datad
+    Info (332115):     15.573      0.063 FF  CELL  Reg_File|Mux60~8|combout
+    Info (332115):     15.709      0.136 FF    IC  Reg_File|Mux60~11|dataa
+    Info (332115):     15.902      0.193 FF  CELL  Reg_File|Mux60~11|combout
+    Info (332115):     16.011      0.109 FF    IC  Reg_File|Mux60~16|datac
+    Info (332115):     16.144      0.133 FF  CELL  Reg_File|Mux60~16|combout
+    Info (332115):     16.275      0.131 FF    IC  Reg_File|Mux60~19|datab
+    Info (332115):     16.468      0.193 FF  CELL  Reg_File|Mux60~19|combout
+    Info (332115):     16.587      0.119 FF    IC  ForwardBranchRt_inst|\G_NBit_MUX:3:MUXI|o_O~0|datad
+    Info (332115):     16.650      0.063 FF  CELL  ForwardBranchRt_inst|\G_NBit_MUX:3:MUXI|o_O~0|combout
+    Info (332115):     16.760      0.110 FF    IC  Equal4~2|datac
+    Info (332115):     16.879      0.119 FR  CELL  Equal4~2|combout
+    Info (332115):     16.982      0.103 RR    IC  Equal4~4|datab
+    Info (332115):     17.179      0.197 RF  CELL  Equal4~4|combout
+    Info (332115):     17.401      0.222 FF    IC  Equal4~20|dataa
+    Info (332115):     17.574      0.173 FF  CELL  Equal4~20|combout
+    Info (332115):     17.776      0.202 FF    IC  Equal4~47|datad
+    Info (332115):     17.839      0.063 FF  CELL  Equal4~47|combout
+    Info (332115):     17.946      0.107 FF    IC  s_BranchTaken~1|datad
+    Info (332115):     18.009      0.063 FF  CELL  s_BranchTaken~1|combout
+    Info (332115):     18.128      0.119 FF    IC  IDEX|\G_NBit_REG_PCNext:8:RegI|s_Q~2|datad
+    Info (332115):     18.191      0.063 FF  CELL  IDEX|\G_NBit_REG_PCNext:8:RegI|s_Q~2|combout
+    Info (332115):     18.826      0.635 FF    IC  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~0|datad
+    Info (332115):     18.889      0.063 FF  CELL  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~0|combout
+    Info (332115):     18.995      0.106 FF    IC  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~1|datad
+    Info (332115):     19.058      0.063 FF  CELL  Mux_JR|\G_NBit_MUX:14:MUXI|o_O~1|combout
+    Info (332115):     19.058      0.000 FF    IC  IDEX|\G_NBit_REG_PCNext:14:RegI|s_Q|d
+    Info (332115):     19.108      0.050 FF  CELL  DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     22.756      2.756  R        clock network delay
+    Info (332115):     22.833      0.077           clock pessimism removed
+    Info (332115):     22.813     -0.020           clock uncertainty
+    Info (332115):     22.820      0.007     uTsu  DecodeExecute:IDEX|dffg:\G_NBit_REG_PCNext:14:RegI|s_Q
+    Info (332115): Data Arrival Time  :    19.108
+    Info (332115): Data Required Time :    22.820
+    Info (332115): Slack              :     3.712 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.188
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.188 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : ExecuteMemory:EXMEM|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115): To Node      : MemoryWriteback:MEMWB|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      2.782      2.782  R        clock network delay
+    Info (332115):      2.887      0.105     uTco  ExecuteMemory:EXMEM|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115):      2.887      0.000 RR  CELL  EXMEM|\G_NBit_REG_CtrlWB:0:RegI|s_Q|q
+    Info (332115):      2.999      0.112 RR    IC  MEMWB|\G_NBit_REG_CtrlWB:0:RegI|s_Q~feeder|datad
+    Info (332115):      3.064      0.065 RR  CELL  MEMWB|\G_NBit_REG_CtrlWB:0:RegI|s_Q~feeder|combout
+    Info (332115):      3.064      0.000 RR    IC  MEMWB|\G_NBit_REG_CtrlWB:0:RegI|s_Q|d
+    Info (332115):      3.095      0.031 RR  CELL  MemoryWriteback:MEMWB|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      2.900      2.900  R        clock network delay
+    Info (332115):      2.823     -0.077           clock pessimism removed
+    Info (332115):      2.823      0.000           clock uncertainty
+    Info (332115):      2.907      0.084      uTh  MemoryWriteback:MEMWB|dffg:\G_NBit_REG_CtrlWB:0:RegI|s_Q
+    Info (332115): Data Arrival Time  :     3.095
+    Info (332115): Data Required Time :     2.907
+    Info (332115): Slack              :     0.188 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 18.021
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -recovery
+    Info (332115): -stdout
+Info (332115): Path #1: Recovery slack is 18.021 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115): To Node      : mem:IMem|ram~43
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.123      3.123  R        clock network delay
+    Info (332115):      3.228      0.105     uTco  DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115):      3.228      0.000 FF  CELL  IDEX|\G_NBit_REG_CtrlEX:7:RegI|s_Q|q
+    Info (332115):      3.385      0.157 FF    IC  s_IRRst~0|datad
+    Info (332115):      3.448      0.063 FF  CELL  s_IRRst~0|combout
+    Info (332115):      4.304      0.856 FF    IC  IMem|ram~43|clrn
+    Info (332115):      4.695      0.391 FR  CELL  mem:IMem|ram~43
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     22.697      2.697  R        clock network delay
+    Info (332115):     22.729      0.032           clock pessimism removed
+    Info (332115):     22.709     -0.020           clock uncertainty
+    Info (332115):     22.716      0.007     uTsu  mem:IMem|ram~43
+    Info (332115): Data Arrival Time  :     4.695
+    Info (332115): Data Required Time :    22.716
+    Info (332115): Slack              :    18.021 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 1.224
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -removal
+    Info (332115): -stdout
+Info (332115): Path #1: Removal slack is 1.224 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115): To Node      : FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      2.997      2.997  R        clock network delay
+    Info (332115):      3.102      0.105     uTco  DecodeExecute:IDEX|dffg:\G_NBit_REG_CtrlEX:7:RegI|s_Q
+    Info (332115):      3.102      0.000 RR  CELL  IDEX|\G_NBit_REG_CtrlEX:7:RegI|s_Q|q
+    Info (332115):      3.217      0.115 RR    IC  s_IRRst~0|datad
+    Info (332115):      3.282      0.065 RR  CELL  s_IRRst~0|combout
+    Info (332115):      3.752      0.470 RR    IC  IFID|\G_NBit_REG_ADDER:3:RegI|s_Q|clrn
+    Info (332115):      4.118      0.366 RF  CELL  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      2.887      2.887  R        clock network delay
+    Info (332115):      2.810     -0.077           clock pessimism removed
+    Info (332115):      2.810      0.000           clock uncertainty
+    Info (332115):      2.894      0.084      uTh  FetchDecode:IFID|dffg:\G_NBit_REG_ADDER:3:RegI|s_Q
+    Info (332115): Data Arrival Time  :     4.118
+    Info (332115): Data Required Time :     2.894
+    Info (332115): Slack              :     1.224 
+    Info (332115): ===================================================================
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 7 warnings
+    Info: Peak virtual memory: 949 megabytes
+    Info: Processing ended: Wed Dec  4 10:44:34 2024
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:03

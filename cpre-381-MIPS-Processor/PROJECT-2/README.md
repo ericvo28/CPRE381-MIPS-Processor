@@ -1,0 +1,3 @@
+A lot of the components are shared accross the two processors. Please put the components we need in this directory, and I will move them to the processors themselves when it is time. If possible, it would be great to have a list of what components are ready to be implemented in the processors, because once I put them in the processors there will be 3 copies of each component in the `PROJECT-2` directory and that will be annoying to make changes to. You can use this file to list the components.
+
+~Alex 10/30/2024

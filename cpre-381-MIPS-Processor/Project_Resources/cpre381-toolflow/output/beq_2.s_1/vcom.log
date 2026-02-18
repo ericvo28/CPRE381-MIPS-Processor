@@ -1,0 +1,87 @@
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+Start time: 19:44:30 on Nov 13,2024
+vcom -2008 -work internal/ModelSimContainer/work proj/src/MIPS_types.vhd internal/testpy/tb.vhd proj/src/MIPS_types.vhd proj/src/components/bitShift4.vhd proj/src/components/controlflow.vhd proj/src/components/ALU.vhd proj/src/components/mux2t1_N.vhd proj/src/components/NBitAddSub.vhd proj/src/components/bitShift2.vhd proj/src/components/barrelshift.vhd proj/src/components/ProgramCounter.vhd proj/src/components/org2.vhd proj/src/components/dffg.vhd proj/src/components/xorg2.vhd proj/src/components/decoder_5to32.vhd proj/src/components/bitShift16.vhd proj/src/components/bitShift8.vhd proj/src/components/bitShift1.vhd proj/src/components/RegisterFile.vhd proj/src/components/N_bit_register.vhd proj/src/components/mux2t1.vhd proj/src/components/shift_left_2.vhd proj/src/components/Extender.vhd proj/src/components/smallerComps/invg.vhd proj/src/components/smallerComps/fullAdder.vhd proj/src/components/smallerComps/andg2.vhd proj/src/components/32bitBasics/and32bit.vhd proj/src/components/32bitBasics/inv32bit.vhd proj/src/components/32bitBasics/xor32bit.vhd proj/src/components/32bitBasics/or32bit.vhd proj/src/components/32bitBasics/nor32bit.vhd proj/src/TopLevel/MIPS_Processor.vhd proj/src/TopLevel/mem.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling package MIPS_types
+-- Compiling package body MIPS_types
+-- Loading package MIPS_types
+-- Loading package std_logic_textio
+-- Loading package ENV
+-- Compiling entity tb
+-- Compiling architecture mixed of tb
+** Warning: proj/src/MIPS_types.vhd(15): (vcom-1615) Existing package 'MIPS_types' at line 15 will be overwritten.
+-- Compiling package MIPS_types
+** Warning: proj/src/MIPS_types.vhd(29): (vcom-1615) Existing package body 'MIPS_types(body)' at line 29 will be overwritten.
+-- Compiling package body MIPS_types
+-- Loading package MIPS_types
+-- Compiling entity bitShift4
+-- Compiling architecture behavioral of bitShift4
+-- Compiling entity controlunit
+-- Compiling architecture Behavior of controlunit
+-- Loading package NUMERIC_STD
+-- Compiling entity ALU
+-- Compiling architecture structural of ALU
+-- Compiling entity mux2t1_N
+-- Compiling architecture structural of mux2t1_N
+-- Compiling entity NbitAddSub
+-- Compiling architecture mixed of NbitAddSub
+-- Compiling entity bitShift2
+-- Compiling architecture behavioral of bitShift2
+-- Compiling entity barrel_shifter
+-- Compiling architecture structural of barrel_shifter
+-- Compiling entity ProgramCounter
+-- Compiling architecture mixed of ProgramCounter
+-- Compiling entity org2
+-- Compiling architecture dataflow of org2
+-- Compiling entity dffg
+-- Compiling architecture mixed of dffg
+-- Compiling entity xorg2
+-- Compiling architecture dataflow of xorg2
+-- Compiling entity decoder_5to32
+-- Compiling architecture dataflow of decoder_5to32
+-- Compiling entity bitShift16
+-- Compiling architecture behavioral of bitShift16
+-- Compiling entity bitShift8
+-- Compiling architecture behavioral of bitShift8
+-- Compiling entity bitShift1
+-- Compiling architecture behavioral of bitShift1
+-- Compiling entity RegisterFile
+-- Compiling architecture Structural of RegisterFile
+** Warning: proj/src/components/RegisterFile.vhd(59): (vcom-1514) Range choice direction (downto) does not determine aggregate index range direction (to).
+-- Compiling entity N_bit_register
+-- Compiling architecture structural of N_bit_register
+-- Compiling entity mux2t1
+-- Compiling architecture behavior of mux2t1
+-- Compiling entity shift_left_2
+-- Compiling architecture behavior of shift_left_2
+-- Compiling entity Extender
+-- Compiling architecture dataflow of Extender
+** Warning: proj/src/components/smallerComps/invg.vhd(23): (vcom-1615) Existing entity 'invg' at /home/caalicea/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/32bitBasics/inv32bit.vhd(4) will be overwritten.
+-- Compiling entity invg
+** Warning: proj/src/components/smallerComps/invg.vhd(30): (vcom-1615) Existing architecture 'invg(dataflow)' at /home/caalicea/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/32bitBasics/inv32bit.vhd(11) will be overwritten.
+-- Compiling architecture dataflow of invg
+-- Compiling entity fullAdder
+-- Compiling architecture structure of fullAdder
+-- Compiling entity andg2
+-- Compiling architecture dataflow of andg2
+-- Compiling entity and32bit
+-- Compiling architecture dataflow of and32bit
+** Warning: proj/src/components/32bitBasics/inv32bit.vhd(4): (vcom-1615) Existing entity 'invg' at proj/src/components/smallerComps/invg.vhd(23) will be overwritten.
+-- Compiling entity invg
+** Warning: proj/src/components/32bitBasics/inv32bit.vhd(11): (vcom-1615) Existing architecture 'invg(dataflow)' at proj/src/components/smallerComps/invg.vhd(30) will be overwritten.
+-- Compiling architecture dataflow of invg
+-- Compiling entity xor32bit
+-- Compiling architecture dataflow of xor32bit
+-- Compiling entity or32bit
+-- Compiling architecture dataflow of or32bit
+-- Compiling entity nor32bit
+-- Compiling architecture dataflow of nor32bit
+-- Loading package MIPS_types
+-- Compiling entity MIPS_Processor
+-- Compiling architecture structure of MIPS_Processor
+-- Compiling entity mem
+-- Compiling architecture rtl of mem
+End time: 19:44:30 on Nov 13,2024, Elapsed time: 0:00:00
+Errors: 0, Warnings: 7

@@ -1,0 +1,16 @@
+.data
+.text
+.globl main
+main:
+    addi $1, $0, 1     # load 1 into $1 to initialize a value for the test
+    add $1, $1, $1   
+    add $3, $1, $1       
+    add $5, $3, $3   
+    add $7, $5, $5      
+    add $9, $7, $7     
+    add $11, $9, $9    
+    add $13, $11, $11   
+    add $14, $13, $13   
+
+    # Exit program
+    halt

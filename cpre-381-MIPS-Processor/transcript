@@ -1,0 +1,225 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+add wave -position insertpoint vsim:/tb/MyMips/Mux_JalReg/*
+add wave -position insertpoint vsim:/tb/MyMips/Mux_Jal/*
+add wave -position insertpoint  \
+vsim:/tb/MyMips/IFID/o_Instr
+add wave -position insertpoint  \
+vsim:/tb/MyMips/IFID/o_Adder
+add wave -position insertpoint  \
+vsim:/tb/MyMips/s_PCPlus8
+add wave -position insertpoint  \
+vsim:/tb/MyMips/Reg_File/reg_outs(31)
+add wave -position insertpoint  \
+vsim:/tb/MyMips/s_Jump
+add wave -position insertpoint  \
+vsim:/tb/MyMips/s_Branch
+# ** Error: (vish-7) Failed to open info file "/home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/containers/sim_container_0/work/_info" in read mode.
+# No such file or directory. (errno = ENOENT)
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:02:16 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): (vcom-1441) Process(ALL) is not defined for this version of the language.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(30): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(35): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(40): Symbol "G_NBit_REG" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(40): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(41): Symbol "RegI" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(45): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(48): near "=>": (vcom-1576) expecting == or '+' or '-' or '&'.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(52): VHDL Compiler exiting
+# End time: 15:02:16 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 8, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:06:45 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): (vcom-1441) Process(ALL) is not defined for this version of the language.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(30): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(35): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(40): Symbol "G_NBit_REG" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(40): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(41): Symbol "RegI" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(45): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(48): near "=>": (vcom-1576) expecting == or '+' or '-' or '&'.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(52): VHDL Compiler exiting
+# End time: 15:06:45 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 8, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:06:48 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): Illegal concurrent statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(38): Symbol "G_NBit_REG" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(46): near "=>": (vcom-1576) expecting == or '+' or '-' or '&'.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(49): VHDL Compiler exiting
+# End time: 15:06:48 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:07:40 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): (vcom-1136) Unknown identifier "i_WE".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): Expression is not a signal.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): (vcom-1136) Unknown identifier "i_D".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): Expression is not a signal.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): (vcom-1136) Unknown identifier "o_Q".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): Expression is not a signal.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(30): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(35): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(40): Symbol "G_NBit_REG" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(40): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(41): Symbol "RegI" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(45): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(48): near "=>": (vcom-1576) expecting == or '+' or '-' or '&'.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(52): VHDL Compiler exiting
+# End time: 15:07:40 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 13, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:09:05 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): Cannot read output "PCout".
+# 	VHDL 2008 allows reading outputs.
+# 	This facility is enabled by compiling with -2008.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(30): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(35): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(40): Symbol "G_NBit_REG" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(40): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(41): Symbol "RegI" has already been declared in this region.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(45): Illegal sequential statement.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(48): near "=>": (vcom-1576) expecting == or '+' or '-' or '&'.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(52): VHDL Compiler exiting
+# End time: 15:09:05 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 8, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:14:10 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): near "signal": syntax error
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(29): Cannot read output "PCout".
+# 	VHDL 2008 allows reading outputs.
+# 	This facility is enabled by compiling with -2008.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(33): near "=>": (vcom-1576) expecting == or '+' or '-' or '&'.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(36): near "=>": (vcom-1576) expecting == or '+' or '-' or '&'.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(45): (vcom-1136) Unknown identifier "s_rst".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(47): (vcom-1136) Unknown identifier "s_pcin".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(47): (vcom-1436) Actual expression (indexed name) of formal "i_D" is not globally static.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(52): VHDL Compiler exiting
+# End time: 15:14:10 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 7, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:15:04 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(26): near "signal": syntax error
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(29): Cannot read output "PCout".
+# 	VHDL 2008 allows reading outputs.
+# 	This facility is enabled by compiling with -2008.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(33): Illegal target for signal assignment.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(33): (vcom-1136) Unknown identifier "s_rst".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(34): Illegal target for signal assignment.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(34): (vcom-1136) Unknown identifier "s_pcin".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(36): Illegal target for signal assignment.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(36): (vcom-1136) Unknown identifier "s_rst".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(37): Illegal target for signal assignment.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(37): (vcom-1136) Unknown identifier "s_pcin".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(45): (vcom-1136) Unknown identifier "s_rst".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(47): (vcom-1136) Unknown identifier "s_pcin".
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(47): (vcom-1436) Actual expression (indexed name) of formal "i_D" is not globally static.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(52): VHDL Compiler exiting
+# End time: 15:15:04 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 13, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:16:45 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(30): Cannot read output "PCout".
+# 	VHDL 2008 allows reading outputs.
+# 	This facility is enabled by compiling with -2008.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(35): Signal [mode IN port] "PCin" is type ieee.std_logic_1164.STD_LOGIC_VECTOR; expecting type ieee.std_logic_1164.STD_LOGIC.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(38): Bit string literal found where non-array type ieee.std_logic_1164.STD_LOGIC was expected.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(48): (vcom-1348) Prefix (signal "s_pcin") of indexed name is not an array.
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(48): Indexed name is type (error); expecting type ieee.std_logic_1164.STD_LOGIC.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(53): VHDL Compiler exiting
+# End time: 15:16:45 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 5, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:17:08 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# ** Error: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(30): Cannot read output "PCout".
+# 	VHDL 2008 allows reading outputs.
+# 	This facility is enabled by compiling with -2008.
+# ** Note: /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd(53): VHDL Compiler exiting
+# End time: 15:17:08 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 15:17:31 on Dec 01,2024
+# vcom -reportprogress 300 -work work /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/ProgramCounter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ProgramCounter
+# -- Compiling architecture mixed of ProgramCounter
+# End time: 15:17:31 on Dec 01,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

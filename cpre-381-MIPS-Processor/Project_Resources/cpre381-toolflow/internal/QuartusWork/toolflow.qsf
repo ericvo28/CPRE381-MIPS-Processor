@@ -1,0 +1,47 @@
+
+#
+# CprE 381 Generated Quartus Settings File
+#
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 21.1.1
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "19:07:08  JANUARY 28, 2019"
+set_global_assignment -name LAST_QUARTUS_VERSION "21.1.1 Standard Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name TOP_LEVEL_ENTITY MIPS_Processor
+set_global_assignment -name VHDL_INPUT_VERSION VHDL_2008
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/MIPS_types.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/TopLevel/MIPS_Processor.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/TopLevel/mem.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/32bitBasics/and32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/32bitBasics/inv32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/32bitBasics/nor32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/32bitBasics/or32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/32bitBasics/xor32bit.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/ALU.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/Extender.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/NBitAddSub.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/N_bit_register.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/ProgramCounter.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/RegisterFile.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/barrelshift.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/bitShift1.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/bitShift16.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/bitShift2.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/bitShift4.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/bitShift8.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/controlflow.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/decoder_5to32.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/dffg.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/mux2t1.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/mux2t1_N.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/org2.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/shift_left_2.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/smallerComps/andg2.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/smallerComps/fullAdder.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/smallerComps/invg.vhd"
+set_global_assignment -name VHDL_FILE "/home/apallan/cpre-3810-project-1/Project_Resources/cpre381-toolflow/proj/src/components/xorg2.vhd"

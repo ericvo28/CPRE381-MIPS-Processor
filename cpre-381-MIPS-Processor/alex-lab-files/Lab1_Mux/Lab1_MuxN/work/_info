@@ -1,0 +1,151 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/apallan/cpre381/Lab1_Mux_dataflow
+T_opt
+!s110 1726286793
+VD9mkm@g7fJFWWIK7E[DY>1
+04 11 8 work tb_mux2t1_n behavior 1
+=1-7486e228c89d-66e50bc9-9319d-8139
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+tCvgOpt 0
+n@_opt
+OL;O;2024.2;79
+R1
+Emux2t1
+Z2 w1726286988
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 7
+Z5 d/home/apallan/cpre381/Lab1_MuxN
+Z6 8/home/apallan/cpre381/Lab1_MuxN/mux2t1.vhd
+Z7 F/home/apallan/cpre381/Lab1_MuxN/mux2t1.vhd
+l0
+L4 1
+Vc^=gm;FVCoZdOI:5F:T@h1
+!s100 0fJ>ldn[h:bZ@nQBkV7481
+Z8 OL;C;2024.2;79
+32
+Z9 !s110 1726286992
+!i10b 1
+Z10 !s108 1726286992.000000
+Z11 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_MuxN/mux2t1.vhd|
+!s107 /home/apallan/cpre381/Lab1_MuxN/mux2t1.vhd|
+!i113 0
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Abehavior
+R3
+R4
+DEx4 work 6 mux2t1 0 22 c^=gm;FVCoZdOI:5F:T@h1
+!i122 7
+l14
+L13 5
+VCU5YXei7MASL5ITUj[c133
+!s100 STllO3EjgYN[mZfcC90^W0
+R8
+32
+R9
+!i10b 1
+R10
+R11
+Z14 !s107 /home/apallan/cpre381/Lab1_MuxN/mux2t1.vhd|
+!i113 0
+R12
+R13
+Emux2t1_n
+Z15 w1579724842
+R3
+R4
+!i122 5
+R5
+Z16 8/home/apallan/cpre381/Lab1_MuxN/mux2t1_N.vhd
+Z17 F/home/apallan/cpre381/Lab1_MuxN/mux2t1_N.vhd
+l0
+L21 1
+VmkfA?_>m[NNHOSN0c[Fo@1
+!s100 a8b75l9QH119Si`4JcQ1J0
+R8
+32
+R9
+!i10b 1
+Z18 !s108 1726286991.000000
+Z19 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_MuxN/mux2t1_N.vhd|
+Z20 !s107 /home/apallan/cpre381/Lab1_MuxN/mux2t1_N.vhd|
+!i113 0
+R12
+R13
+Astructural
+R3
+R4
+DEx4 work 8 mux2t1_n 0 22 mkfA?_>m[NNHOSN0c[Fo@1
+!i122 5
+l39
+L30 21
+Vm1NdN>M>eeiaAFIM^6c8A1
+!s100 W>5MMWO2LBg`K8[P>h>Ye1
+R8
+32
+R9
+!i10b 1
+R18
+R19
+R20
+!i113 0
+R12
+R13
+Etb_mux2t1_n
+Z21 w1726286773
+R3
+R4
+!i122 6
+R5
+Z22 8/home/apallan/cpre381/Lab1_MuxN/tb_mux2t1_N.vhd
+Z23 F/home/apallan/cpre381/Lab1_MuxN/tb_mux2t1_N.vhd
+l0
+L4 1
+V?SG6ORB;nbeaBfF@^:J>:3
+!s100 VCe>bCo2YlOAXcaIBOF<J3
+R8
+32
+R9
+!i10b 1
+R10
+Z24 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_MuxN/tb_mux2t1_N.vhd|
+Z25 !s107 /home/apallan/cpre381/Lab1_MuxN/tb_mux2t1_N.vhd|
+!i113 0
+R12
+R13
+Abehavior
+R3
+R4
+DEx4 work 11 tb_mux2t1_n 0 22 ?SG6ORB;nbeaBfF@^:J>:3
+!i122 6
+l26
+L7 83
+V5=ReV1Ga5O]_]1XS1B4I91
+!s100 WaM<il[i>ADZ8RofP^fHN2
+R8
+32
+R9
+!i10b 1
+R10
+R24
+R25
+!i113 0
+R12
+R13

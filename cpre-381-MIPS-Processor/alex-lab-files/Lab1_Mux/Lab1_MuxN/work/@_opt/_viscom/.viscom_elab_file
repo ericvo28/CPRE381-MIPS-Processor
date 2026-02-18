@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 7029024 work.tb_mux2t1_n -quiet -auto_acc_if_foreign -work work -allow_unnamed -o _opt -id 1-7486e228c89d-66e50bc9-9319d-8139 +__design_bin_path+/home/apallan/cpre381/Lab1_MuxN

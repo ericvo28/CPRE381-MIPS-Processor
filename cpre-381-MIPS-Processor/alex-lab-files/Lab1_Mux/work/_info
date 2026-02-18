@@ -1,0 +1,279 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+d/home/apallan/cpre381/Lab1
+T_opt
+!s110 1726285849
+Vf;eXHZTDDlEfY=9]hgW6]0
+04 10 8 work tb_mux2to1 behavior 1
+=1-7486e228c89d-66e50819-9f1c5-7c42
+R1
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+tCvgOpt 0
+n@_opt
+OL;O;2024.2;79
+Eandg2
+Z2 w1575899276
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 12
+Z5 d/home/apallan/cpre381/Lab1_Mux
+Z6 8/home/apallan/cpre381/Lab1_Mux/andg2.vhd
+Z7 F/home/apallan/cpre381/Lab1_Mux/andg2.vhd
+l0
+Z8 L23 1
+VlRF1X2AR494<^2b5EczMG2
+!s100 YT?bGzEmcFo:DlnoC^B4_0
+Z9 OL;C;2024.2;79
+32
+Z10 !s110 1726285841
+!i10b 1
+Z11 !s108 1726285841.000000
+Z12 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_Mux/andg2.vhd|
+Z13 !s107 /home/apallan/cpre381/Lab1_Mux/andg2.vhd|
+!i113 0
+Z14 o-work work -2002 -explicit
+Z15 tExplicit 1 CvgOpt 0
+Adataflow
+R3
+R4
+DEx4 work 5 andg2 0 22 lRF1X2AR494<^2b5EczMG2
+!i122 12
+l32
+Z16 L31 6
+V;W?oPbX<ObC2SkM60=NoE2
+!s100 I`@Z@UBObS]<7m8bPgKUS1
+R9
+32
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 0
+R14
+R15
+Einvg
+R2
+R3
+R4
+!i122 13
+R5
+Z17 8/home/apallan/cpre381/Lab1_Mux/invg.vhd
+Z18 F/home/apallan/cpre381/Lab1_Mux/invg.vhd
+l0
+R8
+Vi?8K<J8fz^65hSl<BCJfc2
+!s100 _XK?_^5z0Rm1<k12?;5R?2
+R9
+32
+R10
+!i10b 1
+R11
+Z19 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_Mux/invg.vhd|
+Z20 !s107 /home/apallan/cpre381/Lab1_Mux/invg.vhd|
+!i113 0
+R14
+R15
+Adataflow
+R3
+R4
+DEx4 work 4 invg 0 22 i?8K<J8fz^65hSl<BCJfc2
+!i122 13
+l31
+L30 6
+V59WL2G3_iU9D3YcIf[eGI1
+!s100 bk7I76o8e1LURdoZEQb8H0
+R9
+32
+R10
+!i10b 1
+R11
+R19
+R20
+!i113 0
+R14
+R15
+Emux2to1
+Z21 w1726284488
+R3
+R4
+!i122 14
+R5
+Z22 8/home/apallan/cpre381/Lab1_Mux/mux2to1.vhd
+Z23 F/home/apallan/cpre381/Lab1_Mux/mux2to1.vhd
+l0
+L5 1
+Vi:^Wb0HN3@;zb:L^_nF:>1
+!s100 ==IAXdg1Qm;hc>0838nk10
+R9
+32
+R10
+!i10b 1
+R11
+Z24 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_Mux/mux2to1.vhd|
+Z25 !s107 /home/apallan/cpre381/Lab1_Mux/mux2to1.vhd|
+!i113 0
+R14
+R15
+Astructural
+R3
+R4
+DEx4 work 7 mux2to1 0 22 i:^Wb0HN3@;zb:L^_nF:>1
+!i122 14
+l46
+L15 65
+V[i;Ag1LeF?DXh4J75:XV[0
+!s100 W3cNYN>@DfSYSVNgUJ^`?3
+R9
+32
+R10
+!i10b 1
+R11
+R24
+R25
+!i113 0
+R14
+R15
+Eorg2
+R2
+R3
+R4
+!i122 15
+R5
+Z26 8/home/apallan/cpre381/Lab1_Mux/org2.vhd
+Z27 F/home/apallan/cpre381/Lab1_Mux/org2.vhd
+l0
+R8
+VB2]3[a<V5f9`9eUg6`KhC1
+!s100 bGQ1F9eW^Q17OoL9h4g7z2
+R9
+32
+R10
+!i10b 1
+R11
+Z28 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_Mux/org2.vhd|
+Z29 !s107 /home/apallan/cpre381/Lab1_Mux/org2.vhd|
+!i113 0
+R14
+R15
+Adataflow
+R3
+R4
+DEx4 work 4 org2 0 22 B2]3[a<V5f9`9eUg6`KhC1
+!i122 15
+l32
+R16
+VkAR2[YaYRaj6fWNP]W0nE3
+!s100 h5_AzR3TdRA0a_K=dQ>mI2
+R9
+32
+R10
+!i10b 1
+R11
+R28
+R29
+!i113 0
+R14
+R15
+Etb_mux2to1
+Z30 w1726285838
+Z31 DPx4 ieee 16 std_logic_textio 0 22 8]8<fKiYoHe;_IDO3kmNH2
+R3
+R4
+!i122 16
+R5
+Z32 8/home/apallan/cpre381/Lab1_Mux/tb_mux2to1.vhd
+Z33 F/home/apallan/cpre381/Lab1_Mux/tb_mux2to1.vhd
+l0
+L7 1
+VQ61aO4mPVZd6[JV355_Cm0
+!s100 ?E_F?Z5In8b8NY0dm:mm`2
+R9
+32
+R10
+!i10b 1
+R11
+Z34 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_Mux/tb_mux2to1.vhd|
+Z35 !s107 /home/apallan/cpre381/Lab1_Mux/tb_mux2to1.vhd|
+!i113 0
+R14
+R15
+Abehavior
+R31
+R3
+R4
+DEx4 work 10 tb_mux2to1 0 22 Q61aO4mPVZd6[JV355_Cm0
+!i122 16
+l29
+L11 93
+V24AA=Hh8;KdGiSizBHCz62
+!s100 LH1jj2RNANJ?O:J2GU_i@0
+R9
+32
+R10
+!i10b 1
+R11
+R34
+R35
+!i113 0
+R14
+R15
+Exorg2
+R2
+R3
+R4
+!i122 17
+R5
+Z36 8/home/apallan/cpre381/Lab1_Mux/xorg2.vhd
+Z37 F/home/apallan/cpre381/Lab1_Mux/xorg2.vhd
+l0
+R8
+V]nRm43OKZ32f958@JoPK80
+!s100 [hI[mXFH4_j16U;>U1Lfn2
+R9
+32
+R10
+!i10b 1
+R11
+Z38 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/apallan/cpre381/Lab1_Mux/xorg2.vhd|
+Z39 !s107 /home/apallan/cpre381/Lab1_Mux/xorg2.vhd|
+!i113 0
+R14
+R15
+Adataflow
+R3
+R4
+DEx4 work 5 xorg2 0 22 ]nRm43OKZ32f958@JoPK80
+!i122 17
+l32
+R16
+Vgh7bYI5aJE]odJ7>7;=<U3
+!s100 Z6[FAPS4fBLB`F?OO<AY72
+R9
+32
+R10
+!i10b 1
+R11
+R38
+R39
+!i113 0
+R14
+R15

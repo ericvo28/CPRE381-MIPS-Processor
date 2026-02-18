@@ -1,0 +1,26 @@
+// File Format:
+// 
+// The text file can contain whitespace characters, comments (C-style),
+// and binary ($readmemb) or hexadecimal ($readmemh) data values.  Both
+// types of data values can contain x or X, z or Z, and the underscore
+// character.
+// 
+// The data values are assigned to memory words from left to right,
+// beginning at start_addr or the left array bound (the default).  The
+// next address to load may be specified in the file itself using @hhhhhh, 
+// where h is a hexadecimal character.  Spaces between the @ and the address 
+// character are not allowed.  It shall be an error if there are too many 
+// words in the file or if an address is outside the bounds of the array.
+// 
+FFFFFFFF // Loads at address 0 (corresponds to -1)
+00000002 // Loads at address 1
+FFFFFFFD // Loads at address 2 (corresponds to -3)
+00000004 // Loads at address 3
+00000005 // Loads at address 4
+00000006 // Loads at address 5
+FFFFFFF9 // Loads at address 6 (corresponds to -7)
+FFFFFFF8 // Loads at address 7 (corresponds to -8)
+00000009 // Loads at address 8
+FFFFFFF6 // Loads at address 9 (corresponds to -10)
+
+

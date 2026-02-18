@@ -1,0 +1,145 @@
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+Start time: 20:01:17 on Dec 13,2024
+vcom -2008 -work internal/ModelSimContainer/work proj/src/MIPS_types.vhd internal/testpy/tb.vhd proj/src/MIPS_types.vhd proj/src/Components/DecodeExecute.vhd proj/src/Components/bitShift4.vhd proj/src/Components/Syscall_Handler.vhd proj/src/Components/Extender.vhd proj/src/Components/mux2t1.vhd proj/src/Components/fetchV2.vhd proj/src/Components/bitShift2.vhd proj/src/Components/FetchDecode.vhd proj/src/Components/bitShift16.vhd proj/src/Components/tb_controlflow.vhd proj/src/Components/ProgramCounter.vhd proj/src/Components/tb_fetchV2.vhd proj/src/Components/NBitAddSub.vhd proj/src/Components/shift_left_2.vhd proj/src/Components/bitShift8.vhd proj/src/Components/bitShift1.vhd proj/src/Components/dffg.vhd proj/src/Components/org2.vhd proj/src/Components/RegisterFile.vhd proj/src/Components/barrelshift.vhd proj/src/Components/xorg2.vhd proj/src/Components/tb_ALU.vhd proj/src/Components/ALU.vhd proj/src/Components/decoder_5to32.vhd proj/src/Components/N_bit_register.vhd proj/src/Components/ExecuteMemory.vhd proj/src/Components/MemoryWriteback.vhd proj/src/Components/NbitAdder.vhd proj/src/Components/controlflow.vhd proj/src/Components/mux2t1_N.vhd proj/src/Components/smallerComps/andg2.vhd proj/src/Components/smallerComps/fullAdder.vhd proj/src/Components/smallerComps/invg.vhd proj/src/Components/32bitBasics/xor32bit.vhd proj/src/Components/32bitBasics/or32bit.vhd proj/src/Components/32bitBasics/nor32bit.vhd proj/src/Components/32bitBasics/and32bit.vhd proj/src/Components/32bitBasics/inv32bit.vhd proj/src/Components/Barrelshifter/bitShift8.vhd proj/src/Components/Barrelshifter/barrelshift.vhd proj/src/Components/Barrelshifter/bitShift1.vhd proj/src/Components/Barrelshifter/bitShift4.vhd proj/src/Components/Barrelshifter/bitShift16.vhd proj/src/Components/Barrelshifter/tb_barrelshift.vhd proj/src/Components/Barrelshifter/bitShift2.vhd proj/src/TopLevel/MIPS_Processor.vhd proj/src/TopLevel/mem.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling package MIPS_types
+-- Compiling package body MIPS_types
+-- Loading package MIPS_types
+-- Loading package std_logic_textio
+-- Loading package ENV
+-- Compiling entity tb
+-- Compiling architecture mixed of tb
+** Warning: proj/src/MIPS_types.vhd(15): (vcom-1615) Existing package 'MIPS_types' at line 15 will be overwritten.
+-- Compiling package MIPS_types
+** Warning: proj/src/MIPS_types.vhd(29): (vcom-1615) Existing package body 'MIPS_types(body)' at line 29 will be overwritten.
+-- Compiling package body MIPS_types
+-- Loading package MIPS_types
+-- Compiling entity DecodeExecute
+-- Compiling architecture structural of DecodeExecute
+** Warning: proj/src/Components/bitShift4.vhd(5): (vcom-1615) Existing entity 'bitShift4' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift4.vhd(5) will be overwritten.
+-- Compiling entity bitShift4
+** Warning: proj/src/Components/bitShift4.vhd(15): (vcom-1615) Existing architecture 'bitShift4(behavioral)' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift4.vhd(15) will be overwritten.
+-- Compiling architecture behavioral of bitShift4
+-- Loading package NUMERIC_STD
+-- Compiling entity Syscall_Handler
+-- Compiling architecture behavioral of Syscall_Handler
+-- Compiling entity Extender
+-- Compiling architecture dataflow of Extender
+-- Compiling entity mux2t1
+-- Compiling architecture behavior of mux2t1
+-- Compiling entity fetchV2
+-- Compiling architecture mixed of fetchV2
+** Warning: proj/src/Components/bitShift2.vhd(5): (vcom-1615) Existing entity 'bitShift2' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift2.vhd(5) will be overwritten.
+-- Compiling entity bitShift2
+** Warning: proj/src/Components/bitShift2.vhd(16): (vcom-1615) Existing architecture 'bitShift2(behavioral)' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift2.vhd(16) will be overwritten.
+-- Compiling architecture behavioral of bitShift2
+-- Compiling entity FetchDecode
+-- Compiling architecture structural of FetchDecode
+** Warning: proj/src/Components/bitShift16.vhd(4): (vcom-1615) Existing entity 'bitShift16' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift16.vhd(4) will be overwritten.
+-- Compiling entity bitShift16
+** Warning: proj/src/Components/bitShift16.vhd(14): (vcom-1615) Existing architecture 'bitShift16(behavioral)' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift16.vhd(14) will be overwritten.
+-- Compiling architecture behavioral of bitShift16
+-- Compiling entity tb_controlflow
+-- Compiling architecture behavior of tb_controlflow
+-- Compiling entity ProgramCounter
+-- Compiling architecture mixed of ProgramCounter
+-- Compiling entity tb_fetchV2
+-- Compiling architecture behavior of tb_fetchV2
+-- Compiling entity NbitAddSub
+-- Compiling architecture mixed of NbitAddSub
+-- Compiling entity shift_left_2
+-- Compiling architecture behavior of shift_left_2
+** Warning: proj/src/Components/bitShift8.vhd(5): (vcom-1615) Existing entity 'bitShift8' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift8.vhd(5) will be overwritten.
+-- Compiling entity bitShift8
+** Warning: proj/src/Components/bitShift8.vhd(15): (vcom-1615) Existing architecture 'bitShift8(behavioral)' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift8.vhd(15) will be overwritten.
+-- Compiling architecture behavioral of bitShift8
+** Warning: proj/src/Components/bitShift1.vhd(5): (vcom-1615) Existing entity 'bitShift1' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift1.vhd(5) will be overwritten.
+-- Compiling entity bitShift1
+** Warning: proj/src/Components/bitShift1.vhd(15): (vcom-1615) Existing architecture 'bitShift1(behavioral)' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/bitShift1.vhd(15) will be overwritten.
+-- Compiling architecture behavioral of bitShift1
+-- Compiling entity dffg
+-- Compiling architecture mixed of dffg
+-- Compiling entity org2
+-- Compiling architecture dataflow of org2
+-- Compiling entity RegisterFile
+-- Compiling architecture Structural of RegisterFile
+** Warning: proj/src/Components/RegisterFile.vhd(59): (vcom-1514) Range choice direction (downto) does not determine aggregate index range direction (to).
+** Warning: proj/src/Components/barrelshift.vhd(5): (vcom-1615) Existing entity 'barrel_shifter' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/barrelshift.vhd(5) will be overwritten.
+-- Compiling entity barrel_shifter
+** Warning: proj/src/Components/barrelshift.vhd(17): (vcom-1615) Existing architecture 'barrel_shifter(structural)' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/Barrelshifter/barrelshift.vhd(17) will be overwritten.
+-- Compiling architecture structural of barrel_shifter
+-- Compiling entity xorg2
+-- Compiling architecture dataflow of xorg2
+-- Compiling entity tb_ALU
+-- Compiling architecture behavior of tb_ALU
+-- Compiling entity ALU
+-- Compiling architecture structural of ALU
+-- Compiling entity decoder_5to32
+-- Compiling architecture dataflow of decoder_5to32
+-- Compiling entity N_bit_register
+-- Compiling architecture structural of N_bit_register
+-- Compiling entity ExecuteMemory
+-- Compiling architecture structural of ExecuteMemory
+-- Compiling entity MemoryWriteback
+-- Compiling architecture structural of MemoryWriteback
+-- Compiling entity NbitAdder
+-- Compiling architecture structural of NbitAdder
+-- Compiling entity controlunit
+-- Compiling architecture Behavior of controlunit
+-- Compiling entity mux2t1_N
+-- Compiling architecture structural of mux2t1_N
+-- Compiling entity andg2
+-- Compiling architecture dataflow of andg2
+-- Compiling entity fullAdder
+-- Compiling architecture structure of fullAdder
+** Warning: proj/src/Components/smallerComps/invg.vhd(23): (vcom-1615) Existing entity 'invg' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/inv32bit.vhd(4) will be overwritten.
+-- Compiling entity invg
+** Warning: proj/src/Components/smallerComps/invg.vhd(30): (vcom-1615) Existing architecture 'invg(dataflow)' at /home/rgroman/Documents/381_Project/cpre-3810-project-1/PROJECT-2/proj2_sw/cpre3810-toolflow/proj/src/Components/32bitBasics/inv32bit.vhd(11) will be overwritten.
+-- Compiling architecture dataflow of invg
+-- Compiling entity xor32bit
+-- Compiling architecture dataflow of xor32bit
+-- Compiling entity or32bit
+-- Compiling architecture dataflow of or32bit
+-- Compiling entity nor32bit
+-- Compiling architecture dataflow of nor32bit
+-- Compiling entity and32bit
+-- Compiling architecture dataflow of and32bit
+** Warning: proj/src/Components/32bitBasics/inv32bit.vhd(4): (vcom-1615) Existing entity 'invg' at proj/src/Components/smallerComps/invg.vhd(23) will be overwritten.
+-- Compiling entity invg
+** Warning: proj/src/Components/32bitBasics/inv32bit.vhd(11): (vcom-1615) Existing architecture 'invg(dataflow)' at proj/src/Components/smallerComps/invg.vhd(30) will be overwritten.
+-- Compiling architecture dataflow of invg
+** Warning: proj/src/Components/Barrelshifter/bitShift8.vhd(5): (vcom-1615) Existing entity 'bitShift8' at proj/src/Components/bitShift8.vhd(5) will be overwritten.
+-- Compiling entity bitShift8
+** Warning: proj/src/Components/Barrelshifter/bitShift8.vhd(15): (vcom-1615) Existing architecture 'bitShift8(behavioral)' at proj/src/Components/bitShift8.vhd(15) will be overwritten.
+-- Compiling architecture behavioral of bitShift8
+** Warning: proj/src/Components/Barrelshifter/barrelshift.vhd(5): (vcom-1615) Existing entity 'barrel_shifter' at proj/src/Components/barrelshift.vhd(5) will be overwritten.
+-- Compiling entity barrel_shifter
+** Warning: proj/src/Components/Barrelshifter/barrelshift.vhd(17): (vcom-1615) Existing architecture 'barrel_shifter(structural)' at proj/src/Components/barrelshift.vhd(17) will be overwritten.
+-- Compiling architecture structural of barrel_shifter
+** Warning: proj/src/Components/Barrelshifter/bitShift1.vhd(5): (vcom-1615) Existing entity 'bitShift1' at proj/src/Components/bitShift1.vhd(5) will be overwritten.
+-- Compiling entity bitShift1
+** Warning: proj/src/Components/Barrelshifter/bitShift1.vhd(15): (vcom-1615) Existing architecture 'bitShift1(behavioral)' at proj/src/Components/bitShift1.vhd(15) will be overwritten.
+-- Compiling architecture behavioral of bitShift1
+** Warning: proj/src/Components/Barrelshifter/bitShift4.vhd(5): (vcom-1615) Existing entity 'bitShift4' at proj/src/Components/bitShift4.vhd(5) will be overwritten.
+-- Compiling entity bitShift4
+** Warning: proj/src/Components/Barrelshifter/bitShift4.vhd(15): (vcom-1615) Existing architecture 'bitShift4(behavioral)' at proj/src/Components/bitShift4.vhd(15) will be overwritten.
+-- Compiling architecture behavioral of bitShift4
+** Warning: proj/src/Components/Barrelshifter/bitShift16.vhd(4): (vcom-1615) Existing entity 'bitShift16' at proj/src/Components/bitShift16.vhd(4) will be overwritten.
+-- Compiling entity bitShift16
+** Warning: proj/src/Components/Barrelshifter/bitShift16.vhd(14): (vcom-1615) Existing architecture 'bitShift16(behavioral)' at proj/src/Components/bitShift16.vhd(14) will be overwritten.
+-- Compiling architecture behavioral of bitShift16
+-- Compiling entity tb_barrel_shifter
+-- Compiling architecture behavior of tb_barrel_shifter
+** Warning: proj/src/Components/Barrelshifter/bitShift2.vhd(5): (vcom-1615) Existing entity 'bitShift2' at proj/src/Components/bitShift2.vhd(5) will be overwritten.
+-- Compiling entity bitShift2
+** Warning: proj/src/Components/Barrelshifter/bitShift2.vhd(16): (vcom-1615) Existing architecture 'bitShift2(behavioral)' at proj/src/Components/bitShift2.vhd(16) will be overwritten.
+-- Compiling architecture behavioral of bitShift2
+-- Loading package MIPS_types
+-- Compiling entity MIPS_Processor
+-- Compiling architecture mixed of MIPS_Processor
+-- Compiling entity mem
+-- Compiling architecture rtl of mem
+End time: 20:01:17 on Dec 13,2024, Elapsed time: 0:00:00
+Errors: 0, Warnings: 31
